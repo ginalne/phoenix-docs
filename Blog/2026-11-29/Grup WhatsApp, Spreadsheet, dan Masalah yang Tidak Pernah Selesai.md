@@ -23,4 +23,4 @@ Yang bisa dilakukan Phoenix: Tunjukkan bagaimana organisasi dapat menghubungkan 
 
 Hindari: Menyalahkan WhatsApp atau spreadsheet sebagai produk yang buruk. Jangan mengarang pengalaman komunitas tertentu, statistik kesalahan komunikasi, atau klaim bahwa semua koordinasi dapat dilakukan tanpa percakapan.
 
-Gambar sampul dan tag: sample-blog-7.webp; Komunitas, Koordinasi, Produktivitas.
+Tag: Komunitas, Koordinasi, Produktivitas.
