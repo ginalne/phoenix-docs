@@ -16,7 +16,7 @@ tags:
 ---
 # Bagaimana data komunitas diteruskan dari generasi ke generasi
 ![[Blog/2026-11-28/organization-database-in-one-place.png|penyerahan data ke kepengurusan baru]]
-*Perubahan kepengurusan komunitas. Photo: ChatGPT AI generated
+*Perubahan kepengurusan komunitas. Photo: ChatGPT AI generated*
 
 Bayangkan Anda baru terpilih sebagai ketua di komunitas yang sudah berdiri sepuluh tahun. Dari pengurus sebelumnya, Anda mewarisi sebuah drive berisi file Excel, presentasi, dan dokumen Word dari tahun ke tahun.
 
