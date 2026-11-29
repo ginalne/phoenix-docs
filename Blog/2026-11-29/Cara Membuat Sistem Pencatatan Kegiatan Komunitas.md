@@ -23,4 +23,4 @@ Yang bisa dilakukan Phoenix: Buat panduan praktis untuk merancang sistem pencata
 
 Hindari: Mengasumsikan semua komunitas memiliki kebutuhan yang sama. Jangan membuat tutorial berdasarkan fitur Phoenix yang belum tersedia. Jangan mengklaim bahwa sistem contoh telah digunakan atau diuji oleh organisasi nyata.
 
-Gambar sampul dan tag: sample-blog-8.webp; Tutorial, Kegiatan, Komunitas.
+Tag: Tutorial, Kegiatan, Komunitas.
