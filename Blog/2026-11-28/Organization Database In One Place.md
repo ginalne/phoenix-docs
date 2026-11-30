@@ -1,18 +1,23 @@
 ---
-status: release
-title: "Bagaimana data komunitas diteruskan dari generasi ke generasi"
-description: "Sebuah cerita pendek tentang regenerasi komunitas setiap kali kepengurusan berubah, dan apa yang berubah setelah data layanan berada di satu struktur yang bisa disesuaikan"
-cta: Ingin melihat bagaimana Phoenix bisa mengikuti perubahan di komunitas Anda?
-readMinutes: 4
-author:
-  name: Phoenix Team
-  role: Communication
-  bio: Stories and updates from the people building Phoenix
-updated: 2026-11-28
-user: community
-tags:
-  Database
-  Regeneration
+   status: draft
+   title: "Bagaimana data komunitas diteruskan dari generasi ke generasi"
+   description: "Sebuah cerita pendek tentang regenerasi komunitas setiap kali kepengurusan berubah, dan apa yang berubah setelah data layanan berada di satu struktur yang bisa disesuaikan"
+   pageDecoration:
+      icon: x
+      tree:
+        priority: 0
+   cta: Ingin melihat bagaimana Phoenix bisa mengikuti perubahan di komunitas Anda?
+   readMinutes: 4
+   author:
+     name: Phoenix Team
+     role: Communication
+     bio: Stories and updates from the people building Phoenix
+   updated: 2026-11-28
+   user: community
+   tags:
+      draft
+      Automation
+      Regeneration
 ---
 # Bagaimana data komunitas diteruskan dari generasi ke generasi
 ![[Blog/2026-11-28/organization-database-in-one-place.png|penyerahan data ke kepengurusan baru]]
