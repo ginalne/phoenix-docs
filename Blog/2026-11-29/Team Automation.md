@@ -21,6 +21,10 @@ tags:
 
 Hampir setiap tim yang sudah mulai memakai otomatisasi punya satu alur yang semua orang tahu keberadaannya, tetapi hanya satu orang yang berani membukanya. Alur itu bekerja diam-diam setiap hari, dan selama tidak ada yang rusak, tidak ada yang bertanya. Masalahnya baru terasa ketika prosesnya berubah, atau ketika ada yang keluar jalur dan semua orang menoleh ke orang yang sama.
 
+<!--
+@yohanes300, ini apa? dan hub dengan yang bawah?
+-->
+
 ## Dari satu kebutuhan kecil menjadi urat nadi
 
 Bayangkan sebuah tim operasional yang lelah mengirim pengingat satu per satu. Salah satu anggotanya, yang paling akrab dengan alat otomatisasi, membuat satu alur: begitu status pesanan berubah, pesan pengingat terkirim ke bagian yang berkepentingan. Sederhana, berguna, dan semua orang senang.
