@@ -16,6 +16,7 @@ tags:
   Produktivitas
 ---
 # Grup WhatsApp, Spreadsheet, dan Masalah yang Tidak Pernah Selesai
+
 ![[Blog/2026-11-29/chat-group-and-spreadsheet.png|pengurus komunitas memeriksa ponsel dan lembar catatan di atas meja]]
 *Mencari keputusan yang dulu pernah disepakati. Photo: ChatGPT AI generated*
 
