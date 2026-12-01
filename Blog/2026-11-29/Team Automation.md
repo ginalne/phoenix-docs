@@ -17,7 +17,7 @@ tags:
 ---
 # Mengapa Otomatisasi Sulit Dipelihara oleh Tim yang Membuatnya?
 ![[Blog/2026-11-30/team-automation.png|tim operasional menelusuri alur kerja bersama di depan layar]]
-*Menelusuri alur kerja bersama. Photo: ChatGPT AI generated*
+*Menelusuri alur kerja bersama. Photo: ChatGPT AI generated* -- @harbimartin
 
 Hampir setiap tim yang sudah mulai memakai otomatisasi punya satu alur yang semua orang tahu keberadaannya, tetapi hanya satu orang yang berani membukanya. Alur itu bekerja diam-diam setiap hari, dan selama tidak ada yang rusak, tidak ada yang bertanya. Masalahnya baru terasa ketika prosesnya berubah, atau ketika ada yang keluar jalur dan semua orang menoleh ke orang yang sama.
 
