@@ -11,7 +11,7 @@
 ---
 # Delay Block
 
->**note** Delay Block merupakan salah satu [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] pada kategori [[Docs/Modul Logic/Flow/Flow Block/Chrono/Pengenalan|Flow Block Chrono]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Delay Block merupakan salah satu [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] pada kategori [[Docs/Modul Logic/Flow/Flow Block/Chrono/Pengenalan|Flow Block Chrono]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Delay Block adalah Flow Block yang menunda aliran selama waktu yang ditentukan. Setelah waktu tunggu selesai, block mengeluarkan [[^output|Finish]] sehingga block berikutnya dapat dilanjutkan.
 

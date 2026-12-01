@@ -9,7 +9,7 @@
 ---
 # Flow Block Modular
 
->**note** Flow Block Modular merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Modular merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Modular adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang digunakan untuk **mengeksekusi proses yang kompleks**, seperti memanggil permintaan HTTP atau menghubungi provider jasa tertentu. Dengan block Modular, Flow dapat terhubung ke sistem dan layanan di luar Phoenix, lalu hasilnya diteruskan ke block lain untuk diolah atau disimpan.
 

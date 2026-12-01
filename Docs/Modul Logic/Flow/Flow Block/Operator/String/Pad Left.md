@@ -9,7 +9,7 @@
 ---
 # Pad Left Operator Block
 
->**note** Pad Left Block merupakan salah satu Flow Block kelompok String pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Pad Left Block merupakan salah satu Flow Block kelompok String pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Pad Left Block adalah Flow Block Operator yang menambahkan [[^input|Pad String]] di sebelah kiri [[^input|String]] sampai panjang String sesuai dengan [[^input|Length]]. Block ini berguna untuk menyusun nomor atau kode dengan panjang tetap, misalnya nomor urut yang diawali angka nol.
 

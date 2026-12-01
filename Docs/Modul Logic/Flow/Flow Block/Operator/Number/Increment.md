@@ -9,7 +9,7 @@
 ---
 # Increment Operator Block
 
->**note** Increment Block merupakan salah satu Flow Block kelompok Number pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Increment Block merupakan salah satu Flow Block kelompok Number pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Increment Block adalah Flow Block Operator yang menambahkan [[^input|Data]] dengan langkah yang ditentukan pada [[^input|Adders]], lalu mengeluarkan hasilnya lewat [[^output|Result]]. Block ini berguna untuk menghitung nomor urut, penghitung, atau nilai yang bertambah pada setiap eksekusi Flow.
 

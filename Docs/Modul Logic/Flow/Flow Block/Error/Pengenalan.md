@@ -9,7 +9,7 @@
 ---
 # Flow Block Error
 
->**note** Flow Block Error merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Error merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Error adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang digunakan untuk **mengelola atau menangani error**, atau sekadar mengatur bagaimana error ditampilkan. Ketika proses dalam alur gagal, error dicatat di [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]] dengan status [[^flowstate/Error]] atau [[^flowstate/Fatal Error]]. Dengan block Error, Anda dapat menimbulkan error secara sengaja dengan pesan yang ditentukan sendiri, sehingga penyebab kegagalan lebih mudah dipahami.
 
