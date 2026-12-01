@@ -7,42 +7,47 @@
     tags:
       draft
 ---
-Create a premium blog thumbnail image for Phoenix, a modern organizational operations platform.
+Create a premium editorial blog thumbnail for Phoenix, a modern organizational operations platform.
 
-Article title (for visual context only):
-![[Blog/2026-11-29/chat-group-and-spreadsheet.png|pengurus komunitas memeriksa ponsel dan lembar catatan di atas meja]]
-*Mencari keputusan yang dulu pernah disepakati.
+**Article title (visual context only):**
+{{ARTICLE_TITLE}}
 
-Create a professional, realistic editorial photograph that visually communicates the main idea of the article.
+**Article context:**
+{{ARTICLE_CONTEXT}}
 
-The scene should tell a clear story about how people, organizations, or communities work together using a unified digital system.
+### Creative direction
 
-Choose a natural, relatable environment appropriate to the article's subject, such as a modern office, community workspace, classroom, meeting room, or collaborative environment.
+Create a conceptual editorial illustration that communicates the central idea of the article through visual metaphors, objects, symbols, and imaginative compositions.
 
-The image should feel like a genuine moment captured by an experienced commercial editorial photographer, not a staged stock photograph.
-Include a refined, floating software interface preview in the upper-right area of the composition.
+Do not default to photography, people, office environments, or software interfaces.
 
-The interface should visually represent the article's subject. For example:
-- Event organization: a calendar with upcoming community events.
-- Project management: a structured project board.
-- Data organization: a clean table or information dashboard.
-- Workflow automation: a simple connected workflow.
-- Community collaboration: a shared workspace or activity overview.
-The interface must look like a polished, believable SaaS application. Use clean spacing, subtle shadows, rounded corners, restrained typography, and a light background.
+Instead, interpret the article and choose the most meaningful visual representation. The image might feature:
+- People, Environment or relevant materials.
+- Related visualization.
+- Conceptual representations of technology, collaboration, information, or organizational challenges.
 
-Brand color: Phoenix orange #ff9000.
+The composition should feel like a sophisticated editorial artwork commissioned by a professional blog publication.
 
-Use this color consistently for important interface accents, highlighted dates, active states, buttons, or subtle decorative elements. Keep the overall palette natural, balanced, and professional.
+### Brand identity
+
+Phoenix brand color: #ff9000.
+
+Use orange as a recognizable accent, supported by a restrained palette of warm white, cream, charcoal, muted blue, and natural earthy colors.
+
+The orange should highlight important visual elements without overwhelming the composition.
+
+### Composition
+
 - Wide landscape format, 16:9 aspect ratio.
-- Suitable for a Phoenix blog article preview or thumbnail.
-- Main photographic subject should remain clearly visible.
-- Interface preview should be positioned in the upper-right portion of the image.
-- Maintain a balanced composition with sufficient visual breathing room.
-- Use a natural depth of field and realistic lighting.
-- Keep the scene visually focused, avoiding unnecessary decorative objects.
-Premium commercial editorial photography.
-Realistic full-frame DSLR or mirrorless camera appearance.
-Natural daylight, soft shadows, authentic skin textures, realistic materials, and carefully balanced colors.
+- Strong central visual metaphor.
+- Visually recognizable at small thumbnail sizes.
+- Balanced composition with intentional negative space.
+- Rich details without unnecessary clutter.
+- No mandatory placement of UI elements or decorative panels.
+
+### Important creative rules
+
+The image must be driven by the article's meaning, not by a predefined template.
 
 The result should resemble a high-quality photograph commissioned for a professional software company's editorial blog.
 - Do NOT include the Phoenix logo.

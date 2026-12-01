@@ -15,7 +15,7 @@ tags:
   Software Development
 ---
 # Mengapa Saya Membangun Phoenix sebagai Platform Operasional?
-![[Blog/2026-11-30/phoenix-operational-platform.png|data, tampilan, dan alur kerja organisasi yang saling terhubung]]
+![[Blog/2026-11-29/phoenix-operational-platform.png|data, tampilan, dan alur kerja organisasi yang saling terhubung]]
 *Data, tampilan, dan alur kerja yang saling terhubung. Photo: ChatGPT AI generated*
 
 Hampir setiap organisasi yang sedang tumbuh pernah mendengar kalimat ini di rapat: “Sistemnya belum bisa begitu, jadi kita ikuti dulu saja.”
