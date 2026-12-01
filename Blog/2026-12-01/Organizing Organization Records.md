@@ -1,20 +1,20 @@
 ---
-status: release
-title: "Bagaimana Menyusun Data Organisasi agar Mudah Dicari dan Digunakan Kembali?"
-description: "Sebuah cerita pendek tentang satu permintaan data lama yang menghabiskan satu sore, dan apa yang berubah setelah informasi organisasi dicatat sekali lalu saling dihubungkan"
-cta: Ingin melihat bagaimana data organisasi Anda bisa tersusun dan saling terhubung di Phoenix?
-readMinutes: 8
-author:
-  name: Phoenix Team
-  role: Communication
-  bio: Stories and updates from the people building Phoenix
-updated: 2026-12-01
-user: community
-tags:
-  Data
-  Management
-  Administration
-  Guide
+    status: release
+    title: "Bagaimana Menyusun Data Organisasi agar Mudah Dicari dan Digunakan Kembali?"
+    description: "Sebuah cerita pendek tentang satu permintaan data lama yang menghabiskan satu sore, dan apa yang berubah setelah informasi organisasi dicatat sekali lalu saling dihubungkan"
+    cta: Ingin melihat bagaimana data organisasi Anda bisa tersusun dan saling terhubung di Phoenix?
+    readMinutes: 8
+    author:
+      name: Phoenix Team
+      role: Communication
+      bio: Stories and updates from the people building Phoenix
+    updated: 2026-12-01
+    user: community
+    tags:
+      Data
+      Management
+      Administration
+      Guide
 ---
 # Bagaimana Menyusun Data Organisasi agar Mudah Dicari dan Digunakan Kembali?
 ![[Blog/2026-12-01/organizing-organization-records.png|staf administrasi menata berkas dan catatan organisasi di meja kerja]]

@@ -1,19 +1,19 @@
 ---
-status: release
-title: "Mengapa Banyak Tugas Terlupakan Meskipun Semua Orang Sudah Bekerja?"
-description: "Sebuah cerita pendek tentang satu tugas kecil yang jatuh di antara orang-orang yang sama-sama sibuk, dan apa yang berubah setelah setiap kesepakatan punya pemilik, tenggat, dan status yang bisa dilihat bersama"
-cta: Ingin melihat bagaimana Phoenix membantu tim Anda memantau setiap kesepakatan?
-readMinutes: 7
-author:
-  name: Phoenix Team
-  role: Communication
-  bio: Stories and updates from the people building Phoenix
-updated: 2026-12-01
-user: enterprise
-tags:
-  Tasks
-  Productivity
-  Teamwork
+    status: release
+    title: "Mengapa Banyak Tugas Terlupakan Meskipun Semua Orang Sudah Bekerja?"
+    description: "Sebuah cerita pendek tentang satu tugas kecil yang jatuh di antara orang-orang yang sama-sama sibuk, dan apa yang berubah setelah setiap kesepakatan punya pemilik, tenggat, dan status yang bisa dilihat bersama"
+    cta: Ingin melihat bagaimana Phoenix membantu tim Anda memantau setiap kesepakatan?
+    readMinutes: 7
+    author:
+      name: Phoenix Team
+      role: Communication
+      bio: Stories and updates from the people building Phoenix
+    updated: 2026-12-01
+    user: enterprise
+    tags:
+      Tasks
+      Productivity
+      Teamwork
 ---
 # Mengapa Banyak Tugas Terlupakan Meskipun Semua Orang Sudah Bekerja?
 ![[Blog/2026-12-01/forgotten-task-between-busy-team.png|anggota tim sibuk di meja masing-masing, sementara satu catatan tugas tergeletak di tengah tanpa ada yang mengambil]]
