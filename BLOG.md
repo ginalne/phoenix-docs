@@ -10,9 +10,8 @@
 Create a premium blog thumbnail image for Phoenix, a modern organizational operations platform.
 
 Article title (for visual context only):
-"Why public services need a structure that can adapt" with image description:
-`![[Blog/2026-11-28/public-service-counter.png]|petugas dan warga di loket layanan publik]]`
-*Pengumpulan data publik.
+![[Blog/2026-11-29/chat-group-and-spreadsheet.png|pengurus komunitas memeriksa ponsel dan lembar catatan di atas meja]]
+*Mencari keputusan yang dulu pernah disepakati.
 
 Create a professional, realistic editorial photograph that visually communicates the main idea of the article.
 
@@ -20,7 +19,7 @@ The scene should tell a clear story about how people, organizations, or communit
 
 Choose a natural, relatable environment appropriate to the article's subject, such as a modern office, community workspace, classroom, meeting room, or collaborative environment.
 
-Show authentic human interaction, realistic expressions, and natural body language. The image should feel like a genuine moment captured by an experienced commercial editorial photographer, not a staged stock photograph.
+The image should feel like a genuine moment captured by an experienced commercial editorial photographer, not a staged stock photograph.
 Include a refined, floating software interface preview in the upper-right area of the composition.
 
 The interface should visually represent the article's subject. For example:
@@ -55,4 +54,3 @@ The result should resemble a high-quality photograph commissioned for a professi
 - Do NOT make the interface dominate the photograph.
 - Do NOT use a cartoon, illustration, low-poly, or 3D-rendered style.
 - Do NOT create an overly busy composition.
-Final objective: A clean, premium, realistic blog thumbnail that communicates the article's subject through a relatable human scene and a subtle Phoenix software interface preview, using #ff9000 as the recognizable brand accent.
