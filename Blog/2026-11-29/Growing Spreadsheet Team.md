@@ -11,7 +11,7 @@ author:
 updated: 2026-11-29
 user: community
 tags:
-  Data Management
+  Management
   Spreadsheet
   Organization
 ---

@@ -11,8 +11,8 @@
     updated: 2026-12-01
     user: enterprise
     tags:
-      Knowledge Management
-      Operational Continuity
+      Management
+      Operational
       Organization
 ---
 # Apa yang Terjadi Ketika Satu-satunya Orang yang Memahami Sistem Meninggalkan Organisasi?
