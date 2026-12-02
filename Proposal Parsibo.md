@@ -237,7 +237,7 @@ Pembayaran dilakukan sesuai milestone yang disepakati dan ketentuan faktur.
 - Penagihan subscription dimulai setelah layanan resmi dinyatakan live dan diterima oleh Komunitas Parsibo untuk penggunaan operasional, sesuai kesepakatan kedua pihak. Tanggal live dan penerimaan dicatat secara tertulis.
 - Faktur subscription dikirim [X] hari sebelum awal periode dan jatuh tempo [X] hari setelah diterima.
 - Implementation Fee dan subscription ditagih terpisah untuk komponen yang berbeda, sehingga tidak ada penagihan ganda.
-
+ 
 ## 9. Dukungan & Pemeliharaan
 
 Dukungan pasca-implementasi disediakan sebagai bagian dari Monthly SaaS Subscription selama subscription aktif.
