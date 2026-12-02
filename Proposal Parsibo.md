@@ -1,10 +1,10 @@
 # PROPOSAL JASA
 
-## Technical & Financial Service Proposal
+## Proposal Jasa Teknis & Keuangan
 
-**Phoenix — Digital Ecosystem & Workflow Solutions**
+**Phoenix — Ekosistem Digital & Solusi Workflow**
 
-**Software Implementation and Hosted SaaS Subscription Service**
+**Implementasi Software dan Layanan Hosted SaaS Subscription**
 
 ---
 
@@ -17,7 +17,7 @@
 | **Nomor Dokumen** | PHX-PP-2026-0001 |
 | **Tanggal** | 11 November 2026 |
 | **Berlaku Sampai** | 31 Desember 2026 |
-| **Confidentiality** | Confidential |
+| **Kerahasiaan** | Rahasia |
 
 ---
 
@@ -31,7 +31,7 @@
 | Disusun oleh | Harbi Martin |
 | Ditujukan kepada | Komunitas Parsibo |
 | Status dokumen | Untuk ditinjau |
-| Klasifikasi | Confidential |
+| Klasifikasi | Rahasia |
 
 ---
 
@@ -101,7 +101,7 @@ Pengembangan lebih luas, seperti penambahan kelompok keluarga lain, dilakukan se
 
 ## 5. Ruang Lingkup Jasa
 
-### 5.1 Implementasi Awal (One-time)
+### 5.1 Implementasi Awal (Sekali Bayar)
 
 Pekerjaan implementasi awal dibayar melalui Implementation Fee dan meliputi:
 
@@ -121,13 +121,13 @@ Setelah implementasi selesai dan layanan dinyatakan live, Phoenix menyediakan la
 
 | No. | Layanan | Deskripsi |
 |---|---|---|
-| 1 | Software access and usage rights | Hak penggunaan Phoenix selama subscription aktif |
-| 2 | Cloud hosting and infrastructure | Phoenix di-host dan dikelola oleh Phoenix — Ginalne, diakses Komunitas Parsibo melalui internet |
-| 3 | Database and storage | Penyimpanan data komunitas |
-| 4 | Routine backup | Pencadangan data secara berkala |
-| 5 | System monitoring | Pemantauan kondisi sistem |
-| 6 | Routine maintenance | Pemeliharaan rutin sistem |
-| 7 | Basic technical support | Bantuan teknis dasar (lihat Bagian 9) |
+| 1 | Akses dan hak penggunaan software | Hak penggunaan Phoenix selama subscription aktif |
+| 2 | Hosting cloud dan infrastruktur | Phoenix di-host dan dikelola oleh Phoenix — Ginalne, diakses Komunitas Parsibo melalui internet |
+| 3 | Database dan penyimpanan | Penyimpanan data komunitas |
+| 4 | Pencadangan rutin | Pencadangan data secara berkala |
+| 5 | Pemantauan sistem | Pemantauan kondisi sistem |
+| 6 | Pemeliharaan rutin | Pemeliharaan rutin sistem |
+| 7 | Dukungan teknis dasar | Bantuan teknis dasar (lihat Bagian 9) |
 
 ## 6. Hasil Kerja Proyek
 
@@ -145,13 +145,13 @@ Hasil implementasi berupa konfigurasi dan pengaturan sistem yang berjalan di ata
 
 ---
 
-## 7. Investment & Pricing
+## 7. Investasi & Harga
 
 > Biaya terdiri dari dua kategori: Implementation Fee (sekali bayar) dan Monthly SaaS Subscription Fee (berulang). Estimasi Implementation Fee didasarkan pada 37 hari kerja (man-days) dengan tarif Rp 300.000 per hari.
 
-### 7.1 One-time Implementation Fee
+### 7.1 Implementation Fee Sekali Bayar
 
-| No. | Description | Estimasi Usaha | Amount |
+| No. | Deskripsi | Estimasi Usaha | Jumlah |
 |---|---|---|---|
 | 1 | Requirement Analysis | 4 hari | Rp 1.200.000 |
 | 2 | System Planning | 4 hari | Rp 1.200.000 |
@@ -170,7 +170,7 @@ Jika pajak tidak berlaku, total Implementation Fee adalah Rp 11.100.000.
 
 Subscription adalah pembayaran atas layanan akses dan penggunaan Phoenix selama periode berlangganan, bukan pembelian software. Biaya ini dibayarkan Komunitas Parsibo agar Phoenix tetap aktif, dapat diakses, dan beroperasi setelah implementasi selesai.
 
-| Item | Amount |
+| Item | Jumlah |
 |---|---|
 | Monthly SaaS Subscription Fee | [MONTHLY SAAS SUBSCRIPTION FEE] per bulan |
 
@@ -178,13 +178,13 @@ Subscription adalah pembayaran atas layanan akses dan penggunaan Phoenix selama 
 
 | Komponen | Keterangan |
 |---|---|
-| Software access and usage rights | Hak penggunaan Phoenix selama subscription aktif |
-| Cloud hosting and infrastructure | Hosting dan infrastruktur dikelola oleh Phoenix — Ginalne |
-| Database and storage | Penyimpanan data komunitas |
-| Routine backup | Pencadangan data berkala [frekuensi dikonfirmasi] |
-| System monitoring | Pemantauan kondisi sistem |
-| Routine maintenance | Pemeliharaan rutin sistem |
-| Basic technical support | Bantuan teknis dasar (lihat Bagian 9) |
+| Akses dan hak penggunaan software | Hak penggunaan Phoenix selama subscription aktif |
+| Hosting cloud dan infrastruktur | Hosting dan infrastruktur dikelola oleh Phoenix — Ginalne |
+| Database dan penyimpanan | Penyimpanan data komunitas |
+| Pencadangan rutin | Pencadangan data berkala [frekuensi dikonfirmasi] |
+| Pemantauan sistem | Pemantauan kondisi sistem |
+| Pemeliharaan rutin | Pemeliharaan rutin sistem |
+| Dukungan teknis dasar | Bantuan teknis dasar (lihat Bagian 9) |
 
 **Tidak termasuk dalam subscription:**
 
@@ -209,7 +209,7 @@ Pajak, jika berlaku, ditambahkan pada masing-masing tagihan.
 
 Komunitas Parsibo adalah mitra awal Phoenix (Founding Community Partner). Harga pada proposal ini merupakan kesepakatan komersial khusus untuk mitra awal. Layanan tetap berbayar, harga khusus tidak otomatis berlaku untuk periode atau klien lain, dan tidak mengubah kewajiban berlangganan maupun kepemilikan software. Masa berlaku harga khusus subscription: [KONFIRMASI].
 
-### 7.5 Additional Costs
+### 7.5 Biaya Tambahan
 
 Item berikut tidak termasuk kecuali disebutkan secara eksplisit dalam proposal ini:
 
@@ -219,15 +219,15 @@ Item berikut tidak termasuk kecuali disebutkan secara eksplisit dalam proposal i
 - Penambahan kelompok keluarga, peran, atau pengguna di luar batas pilot.
 - Biaya perjalanan dan akomodasi, jika diperlukan.
 
-## 8. Payment Terms
+## 8. Ketentuan Pembayaran
 
 ### 8.1 Implementation Fee
 
-| Milestone | Payment | Amount (belum termasuk pajak) |
+| Milestone | Pembayaran | Jumlah (belum termasuk pajak) |
 |---|---|---|
-| Project Confirmation | 40% | Rp 4.440.000 |
-| Development Completion | 30% | Rp 3.330.000 |
-| Final Delivery | 30% | Rp 3.330.000 |
+| Konfirmasi Proyek | 40% | Rp 4.440.000 |
+| Selesai Pengembangan | 30% | Rp 3.330.000 |
+| Serah Terima Akhir | 30% | Rp 3.330.000 |
 
 Pembayaran dilakukan sesuai milestone yang disepakati dan ketentuan faktur.
 
@@ -238,34 +238,34 @@ Pembayaran dilakukan sesuai milestone yang disepakati dan ketentuan faktur.
 - Faktur subscription dikirim [X] hari sebelum awal periode dan jatuh tempo [X] hari setelah diterima.
 - Implementation Fee dan subscription ditagih terpisah untuk komponen yang berbeda, sehingga tidak ada penagihan ganda.
 
-## 9. Support & Maintenance
+## 9. Dukungan & Pemeliharaan
 
 Dukungan pasca-implementasi disediakan sebagai bagian dari Monthly SaaS Subscription selama subscription aktif.
 
-| Support Area | Description | Termasuk Subscription |
+| Area Dukungan | Deskripsi | Termasuk Subscription |
 |---|---|---|
-| Technical Support | Bantuan dasar untuk kendala teknis penggunaan | Ya |
-| System Maintenance | Pemeliharaan rutin dan pemantauan sistem | Ya |
-| Bug Fixes | Perbaikan cacat pada fitur yang sudah disepakati dan diimplementasikan | Ya |
-| Consultation | Panduan dasar penggunaan sistem | Ya (dasar) |
-| Enhancement | Fitur baru, perubahan alur kerja, dan peningkatan di luar ruang lingkup | Tidak, biaya terpisah |
+| Dukungan Teknis | Bantuan dasar untuk kendala teknis penggunaan | Ya |
+| Pemeliharaan Sistem | Pemeliharaan rutin dan pemantauan sistem | Ya |
+| Perbaikan Bug | Perbaikan cacat pada fitur yang sudah disepakati dan diimplementasikan | Ya |
+| Konsultasi | Panduan dasar penggunaan sistem | Ya (dasar) |
+| Peningkatan | Fitur baru, perubahan alur kerja, dan peningkatan di luar ruang lingkup | Tidak, biaya terpisah |
 
-**Rencana Dukungan:** Meeting online dan offline
+**Rencana Dukungan:** Pertemuan online dan offline
 
-Pengembangan fitur baru berbeda dari basic support. Estimasi usaha dan biaya disampaikan terlebih dahulu, dan pekerjaan dimulai setelah disetujui kedua pihak. Acuan tarif pekerjaan tambahan: [KONFIRMASI].
+Pengembangan fitur baru berbeda dari dukungan dasar. Estimasi usaha dan biaya disampaikan terlebih dahulu, dan pekerjaan dimulai setelah disetujui kedua pihak. Acuan tarif pekerjaan tambahan: [KONFIRMASI].
 
 Jam layanan dukungan: [KONFIRMASI]. Phoenix belum menyediakan dukungan 24/7 dan belum menetapkan SLA atau jaminan uptime. Hal tersebut dapat disepakati secara terpisah bila dibutuhkan.
 
-## 10. License & Usage Terms
+## 10. Ketentuan Lisensi & Penggunaan
 
-1. Phoenix memberikan limited, non-exclusive, non-transferable, non-sublicensable right to use, yaitu hak penggunaan yang terbatas, tidak eksklusif, tidak dapat dipindahtangankan, dan tidak dapat disublisensikan kepada Komunitas Parsibo.
+1. Phoenix memberikan hak penggunaan yang terbatas, tidak eksklusif, tidak dapat dipindahtangankan, dan tidak dapat disublisensikan kepada Komunitas Parsibo.
 2. Hak penggunaan hanya berlaku selama subscription aktif.
 3. Komunitas Parsibo tidak memperoleh kepemilikan atas software, source code, arsitektur, maupun hak kekayaan intelektual Phoenix. Seluruhnya tetap dimiliki Phoenix — Ginalne.
-4. Phoenix digunakan hanya untuk keperluan Komunitas Parsibo, dan tidak boleh disalin, dijual kembali, dibongkar (reverse engineering), atau diakses pihak di luar komunitas.
+4. Phoenix digunakan hanya untuk keperluan Komunitas Parsibo, dan tidak boleh disalin, dijual kembali, dibongkar (rekayasa balik), atau diakses pihak di luar komunitas.
 5. Konfigurasi yang dibuat selama implementasi dapat digunakan selama subscription aktif sebagai bagian dari hak penggunaan ini. [KONFIRMASI]
 6. Komunitas Parsibo tetap memiliki hak atas data komunitas yang diberikan atau dikumpulkan melalui sistem. Phoenix memproses data tersebut hanya untuk menyediakan dan mengoperasikan layanan, dan tidak menggunakannya untuk tujuan lain tanpa persetujuan Komunitas Parsibo.
 
-## 11. Service Continuity & Termination
+## 11. Keberlangsungan Layanan & Pengakhiran
 
 ### 11.1 Perpanjangan Subscription
 
@@ -304,12 +304,12 @@ Komunitas Parsibo maupun Phoenix dapat mengakhiri subscription dengan pemberitah
 2. Dengan menyetujui proposal ini, Komunitas Parsibo menyatakan setuju bahwa penggunaan Phoenix mengikuti ketentuan lisensi pada Bagian 10.
 3. Perubahan ruang lingkup dan pengembangan tambahan memerlukan persetujuan kedua pihak dan dapat memerlukan biaya tambahan.
 4. Klien bertanggung jawab menyediakan informasi, akses, dan sumber daya yang dibutuhkan.
-5. Seluruh deliverable diserahkan sesuai ruang lingkup yang disepakati.
+5. Seluruh hasil kerja diserahkan sesuai ruang lingkup yang disepakati.
 6. Informasi rahasia yang dibagikan selama proyek wajib dilindungi oleh kedua belah pihak.
 7. Ketentuan tambahan dituangkan secara tertulis dan disetujui kedua pihak.
 
 ---
 
-**Phoenix — Build Your Ecosystem. Improve How You Work.**
+**Phoenix — Bangun Ekosistem Anda. Tingkatkan Cara Anda Bekerja.**
 
 Website: https://phoenix.ginalne.com | Email: phoenix@ginalne.com
