@@ -15,7 +15,7 @@ Contoh basic untuk dokumen draft:
       icon: x
       tree:
         priority: 0
----
+--- 
 ```
 
 >**note** Tips Command
