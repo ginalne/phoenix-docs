@@ -7,7 +7,7 @@
 ---
 # Table Block
 
->**note** Table Block merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Table/Pengenalan|Flow Block Data Table]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Table Block merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Table/Pengenalan|Flow Block Data Table]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Table Block adalah Flow Block yang menerima [[Docs/Tipe Data/Table]] dan mengeluarkan atributnya, yaitu [[^field|Name]] dan [[^field|Description]]. Gunakan block ini saat alur Anda membutuhkan identitas [[Docs/Tipe Data/Table]], misalnya untuk menyusun pesan atau menentukan tujuan proses berikutnya.
 

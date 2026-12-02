@@ -10,7 +10,7 @@
 ---
 # Flow Block Input dan Output
 
->**note** Flow Block Input dan Output merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Input dan Output merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Input dan Output adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang membantu mengelola **aliran data** di dalam Flow. Block pada kategori ini mengatur bagaimana data diteruskan dan ke jalur mana data mengalir, sehingga alur di Blueprint dapat dibuat bercabang atau disambungkan sesuai kebutuhan.
 

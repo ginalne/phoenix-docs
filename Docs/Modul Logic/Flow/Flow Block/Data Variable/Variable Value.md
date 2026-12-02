@@ -7,7 +7,7 @@
 ---
 # Variable Value
 
->**note** Variable Value merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Variable/Pengenalan|Flow Block Data Variable]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Variable Value merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Variable/Pengenalan|Flow Block Data Variable]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Variable Value adalah [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] untuk mengambil Value dari [[Docs/Modul Data/Variable/Apa itu Variable|Variable Data]] secara langsung, sehingga nilainya dapat dipakai oleh block berikutnya. Block ini memiliki satu input di sisi kiri dan satu output di sisi kanan.
 

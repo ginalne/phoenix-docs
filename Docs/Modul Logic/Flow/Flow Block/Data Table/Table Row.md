@@ -8,7 +8,7 @@
 
 # Table Row Block
 
->**note** Table Row Block merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Table/Pengenalan|Flow Block Data Table]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Table Row Block merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Table/Pengenalan|Flow Block Data Table]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Table Row Block adalah Flow Block yang menerima [[Docs/Tipe Data/Row]] dan mengeluarkan atributnya, yaitu [[^output|Index]] (ID Row pada tampilan [[Docs/Modul Data/Table/Apa itu Table|Table]]) serta [[Docs/Tipe Data/Table]] tempat Row berada. Gunakan block ini saat alur Anda perlu mengenali Row yang sedang diproses, misalnya Row dari [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event|Table Row Event Block]] atau [[Docs/Modul Logic/Flow/Flow Block/Data Table/Add Row|Add Row Block]].
 

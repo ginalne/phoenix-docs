@@ -10,7 +10,7 @@
 ---
 # Flow Block Operator
 
->**note** Flow Block Operator merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Operator merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Operator adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang digunakan untuk **mengolah data** di dalam Flow, seperti aritmatika, pengolahan teks, konversi, maupun translasi data. Setiap block dikelompokkan berdasarkan tipe data input utamanya, sehingga Anda dapat menemukan block yang tepat dari tipe data yang sedang diolah.
 

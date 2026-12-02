@@ -6,7 +6,6 @@ pageDecoration:
     priority: -1
 description: Menulis, melengkapi, merevisi, atau mereview dokumentasi produk Phoenix dalam format Silverbullet berbahasa Indonesia. Gunakan skill ini setiap kali pengguna meminta konten dokumentasi Phoenix. Output selalu berupa file .md.
 ---
-
 # Dokumentasi Phoenix (format Silverbullet)
 
 Skill ini memastikan setiap halaman dokumentasi Phoenix memakai gaya penulisan, struktur, dan sintaks yang sama dengan halaman yang sudah dibuat penulisnya. Konsistensi penting karena halaman-halaman ini saling terhubung lewat wikilink dan dibaca sebagai satu kesatuan dokumentasi.
@@ -443,7 +442,7 @@ Koreksi penulis pada halaman Data Table: draf pertama kekurangan deskripsi pada 
 ### Halaman block Operator
 - Path: `Docs/Modul Logic/Flow/Flow Block/Operator/<Tipe Data>/<Nama Block>` (Number, String, Table, Object, Boolean, Tree). Tidak ada Pengenalan per kelompok tipe data. Gambar: `<nama-block>-block-flow.png` di folder yang sama (contoh `tablerow-parse-block-flow.png`, `node-parse-block-flow.png`).
 - Block Operator tidak memiliki Control. Heading **Input dan Output**, paragraf pembuka mengikuti pola block Data. Kalimat "tanda `-` berarti tidak ada output" hanya ditulis bila block punya output yang tidak selalu meneruskan aliran (If, Parse).
-- Callout pembuka: "salah satu Flow Block kelompok <Tipe Data> pada kategori [[.../Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix."
+- Callout pembuka: "salah satu Flow Block kelompok <Tipe Data> pada kategori [[.../Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix."
 - Output yang bergantung koneksi (TableRow Parse: Object dan Text; Node Parse: Object dan Text; If: Boolean) ditulis "Aliran diteruskan bila output terhubung."
 - Input yang tipenya dapat diganti (Assign: Value berawal Object dan dapat diganti ke String; If: A dan B berawal N/A Type) memakai subbagian "Menentukan Tipe Data <Input>" dengan langkah klik kanan ➜ Change Type.
 - Input Number berupa kedalaman (Rel. Depth, Anc. Depth, Child Depth) yang dibiarkan kosong dianggap bernilai 0 dan **bukan** Fatal Error. Ditulis di tabel Input, Contoh Penggunaan, dan Batasan dan Catatan.

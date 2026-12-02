@@ -11,7 +11,7 @@
 ---
 # Flow Block Query
 
->**note** Flow Block Query merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Query merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Query adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang digunakan untuk **membangun dan menjalankan [[Docs/Tipe Data/Query|Query]]** di dalam Flow. Dengan block Query, Anda dapat menyusun kondisi dari data yang mengalir di Flow, merangkainya menjadi [[Docs/Tipe Data/Query|Query]], lalu menjalankannya untuk mendapatkan data yang dibutuhkan oleh alur berikutnya.
 

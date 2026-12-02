@@ -10,9 +10,9 @@
 ---
 # Flow Block Data Variable
 
->**note** Flow Block Data Variable merupakan salah satu kelompok [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] pada kategori Data dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Data Variable merupakan salah satu kelompok [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] pada kategori Data dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
-Flow Block Data Variable adalah kelompok [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang dipakai untuk mengakses komponen [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] melalui logika [[Docs/Modul Logic/Apa itu Flow|Flow]]. Dengan kelompok ini, alur Anda dapat menambahkan, membaca, mengubah, dan menghapus [[Docs/Tipe Data/Variable|Variable Data]] secara otomatis, tanpa membuka halaman kerja Variable.
+Flow Block Data Variable adalah kelompok [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang dipakai untuk mengakses komponen [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] melalui logika [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]]. Dengan kelompok ini, alur Anda dapat menambahkan, membaca, mengubah, dan menghapus [[Docs/Tipe Data/Variable|Variable Data]] secara otomatis, tanpa membuka halaman kerja Variable.
 
 Berbeda dengan [[Docs/Modul Logic/Flow/Flow Block/Event/Pengenalan|Flow Block Event]] yang menjadi titik awal alur dan memiliki Control serta output yang mirip, block Data bekerja setelah menerima data dari block sebelumnya sehingga tunduk pada [[Docs/Modul Logic/Flow/Flow Block/Syarat Eksekusi|Syarat Flow Block Diproses]]. Setiap block pada kelompok ini juga unik sesuai fungsinya: ada yang menambah atau menghapus Variable Data, ada yang membaca Value, dan ada yang mengubahnya. Karena itu Anda memilih block berdasarkan peran yang dibutuhkan di alur, bukan berdasarkan pola input dan output yang seragam.
 

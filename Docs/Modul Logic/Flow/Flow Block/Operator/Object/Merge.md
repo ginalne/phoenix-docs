@@ -9,7 +9,7 @@
 ---
 # Merge Operator Block
 
->**note** Merge Block merupakan salah satu Flow Block kelompok Object pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Merge Block merupakan salah satu Flow Block kelompok Object pada kategori [[Docs/Modul Logic/Flow/Flow Block/Operator/Pengenalan|Flow Block Operator]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Merge Block adalah Flow Block Operator yang menggabungkan [[^input|Objects]], yaitu input bertipe [[Docs/Tipe Data/Array]] dengan isi [[Docs/Tipe Data/Object]], menjadi satu Object lewat [[^output|Result]]. Data yang berada lebih akhir menimpa data sebelumnya hanya pada atribut yang sama persis, sehingga data yang saling melengkapi tidak saling menghapus.
 

@@ -9,7 +9,7 @@
 ---
 # Flow Block Chrono
 
->**note** Flow Block Chrono merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Apa itu Flow|Flow]] di Phoenix.
+>**note** Flow Block Chrono merupakan salah satu kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
 Flow Block Chrono adalah kategori [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] yang digunakan untuk **mengelola aliran berdasarkan waktu**, sehingga proses dalam alur dapat berjalan dalam rentang waktu yang lebih lama. Dengan block Chrono, sebuah alur tidak harus selesai seketika, tetapi dapat menunggu terlebih dahulu sebelum melanjutkan ke block berikutnya.
 
