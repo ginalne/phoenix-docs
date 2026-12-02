@@ -48,7 +48,7 @@ Melalui proposal ini, Phoenix mengajukan layanan Digital Platform yang bertujuan
 
 Solusi ini akan dirancang berdasarkan kebutuhan dan kondisi operasional, dengan mempertimbangkan skalabilitas serta kemungkinan pengembangan di masa mendatang.
 
-Phoenix adalah platform yang dikembangkan dan dimiliki oleh Phoenix — Ginalne, dan disediakan sebagai layanan Hosted SaaS. Phoenix di-host dan dikelola oleh Phoenix, sedangkan Komunitas Parsibo mengaksesnya melalui internet. Komunitas Parsibo tidak membeli atau memiliki software, tetapi memperoleh hak penggunaan selama layanan berlangganan aktif.
+Phoenix adalah platform yang dikembangkan dan dimiliki oleh Harbi Martin, dan disediakan sebagai layanan SaaS. Phoenix di-host dan dikelola oleh Phoenix, sedangkan Komunitas Parsibo mengaksesnya melalui internet. Komunitas Parsibo tidak membeli atau memiliki software, tetapi memperoleh hak penggunaan selama layanan masih ada.
 
 Kerja sama ini terdiri dari dua bagian: Implementation Fee, yaitu biaya sekali bayar untuk implementasi awal, dan Monthly SaaS Subscription Fee, yaitu biaya bulanan agar Phoenix tetap aktif dan dapat digunakan setelah implementasi selesai.
 
