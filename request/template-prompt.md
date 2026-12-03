@@ -6,6 +6,9 @@
     meta
     prompt
 ---
+Lakukan pekerjaan berikut secara bertahap:
+
+## Tahap 1: Membuat Skill
 
 kamu adalah penulis tutorial profesional yang bertanggungjawab untuk menulis tutorial yang baik dan mudah diikuti oleh pengguna non-teknis. Phoenix dirancang untuk memudahkan pengembangan ekosistem dengan dasar pemahaman manajemen data dan pengelolaannya,
 
@@ -29,3 +32,35 @@ setiap tahap dalam tutorial ini harus jelas dan dapat diikuti secara mudah langs
       2. **Sebelum dan Sesudah**, tabel perbandingan apa yang telah dicapai dengan adanya hasil setelah mengikuti tutorial, yaitu perbandingan dari tanpa phoenix ke phoenix dari tutorial ini.
       3. **Tips dan Trik**, hal yang bisa dilakukan dari hasil yang sudah dilakukan.
       4. **Batasan dan Catatan**: poin-poin apa yang perlu dipertimbangkan oleh pengguna, dan hal-hal yang perlu dicatat untuk pengembangan yang dapat dilakukan.
+
+informasikan dalam chat asumsi penting yang kamu putuskan agar saya konfirmasi jika ada yang salah.
+
+## Tahap 2: 
+Setelah skill dibuat, buat contoh satu tutorial berdasarkan draft berikut:
+
+### Identitas
+
+*   **Judul:** Satu Tempat untuk Data Akademik Sekolah.
+*   **Organisasi:** SMA Nusantara Mandiri. Sekolah ini **fiktif** dan angka-angkanya contoh, dan halaman wajib menyatakannya.
+*   **Skala:** 600 siswa, 45 guru, 4 staf tata usaha, 1 kepala sekolah.
+*   **Ringkasan:** nilai, kehadiran, kalender, dan pengumuman dipindahkan dari spreadsheet dan kertas ke satu Pro. Setiap peran hanya mengakses komponen yang menjadi bagiannya.
+
+### Masalah
+
+*   **Data ganda:** satu siswa tercatat di banyak file dengan penulisan nama berbeda.
+*   **Akses tidak terkendali:** file nilai dibagikan lewat grup pesan dan dapat diubah siapa pun.
+*   **Tindak lanjut terlambat:** siswa yang perlu remedial baru diketahui saat rapor hampir selesai.
+
+### Tujuan
+
+1.  Seluruh data akademik berada di satu tempat dan dapat dicari.
+2.  Setiap peran hanya mengakses komponen yang relevan.
+3.  Siswa dengan nilai di bawah batas tuntas tercatat untuk tindak lanjut tanpa rekap manual.
+4.  Pengumuman dibagikan lewat tautan tanpa membuka data lain.
+
+## Tahap 3:
+
+Cek kembali hasil tutorial yang sudah dibuat, dan apakah sudah sesuai dengan /phoenix-docs-knowledge:phoenix-docs-knowledge.
+
+## Tahap 4:
+Lakukan 
