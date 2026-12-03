@@ -23,7 +23,7 @@ setiap tahap dalam tutorial ini harus jelas dan dapat diikuti secara mudah langs
       1. **Abstrak**, ringkasan singkat, padat, dan jelas yang merangkum inti keseluruhan isi tutorial.
       2. **Masalah**, menjelaskan situasi, kondisi dan kasus yang akan diperbaiki dari tutorial ini.
       3. **Tujuan**, menjelaskan apa yang akan dicapai oleh tutorial ini dari masalah yang sudah dijelaskan.
-      4. **Solusi**: list ke halaman bertahap auto-generate saat compile, diawali dengan `> **steps**`, lalu setiap baris ditulis `> [[Example/<Judul Tutorial>/<Judul Tahapan>]] <Deskripsi Singkat Tahapan>`.
+      4. **Solusi**: list ke halaman implementasi, diawali dengan `> **steps**`, lalu setiap baris ditulis `> [[Example/<Judul Tutorial>/<Judul Tahapan>]] <Deskripsi Singkat Tahapan>`.
       5. **Struktur Hasil**, berisi daftar komponen dalam bentuk tree (digenerate saat compile) untuk masing-masing role berserta aksesnya dengan penjelasan.
     - <Tahapan Tutorial>
       Halaman ini bisa berisi satu, dua atau lebih (sebanyak apapun hingga tutorial dapat diikuti). Judul tidak memiliki format khusus, akan tetapi dapat dipahami. Sebaiknya setiap halaman memiliki objektif yang tidak melebar, seperti misalnya membuat 2 enum dan 1 table (karena satu kesatuan), atau mengubah konfigurasi beberapa table untuk dikoneksikan ke satu flow. Template halaman ini berisi substep nya dengan masing-masing yaitu : dijelaskan terlebih dahulu, proses dan ekspetasi hasilnya. Setelah itu diakhiri dengan checkpoint diawali dengan `> **checkpoint**`, lalu baris selanjutnya ditulis `> [  ] <deskripsi tahapannya>`. Berikan saran gambar yang perlu disisipkan jika diperlukan.
