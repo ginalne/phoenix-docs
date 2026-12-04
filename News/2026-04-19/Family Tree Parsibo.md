@@ -29,7 +29,7 @@
 
 Isinya berita
 
->**quotes** Ketua umum Parsibo, Ir. Hasudungan Protasius Siboro, MM
+>**quotes** Developer Phoenix, Harbi Martin
 >Mantap bosku
 
 Isi berita lagi.
