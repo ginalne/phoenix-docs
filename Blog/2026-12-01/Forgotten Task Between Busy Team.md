@@ -14,6 +14,7 @@
       Tasks
       Productivity
       Teamwork
+      Featured
 ---
 # Mengapa Banyak Tugas Terlupakan Meskipun Semua Orang Sudah Bekerja?
 ![[Blog/2026-12-01/forgotten-task-between-busy-team.png|anggota tim sibuk di meja masing-masing, sementara satu catatan tugas tergeletak di tengah tanpa ada yang mengambil]]

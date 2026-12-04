@@ -15,6 +15,7 @@
       Management
       Administration
       Guide
+      Featured
 ---
 # Bagaimana Menyusun Data Organisasi agar Mudah Dicari dan Digunakan Kembali?
 ![[Blog/2026-12-01/organizing-organization-records.png|staf administrasi menata berkas dan catatan organisasi di meja kerja]]

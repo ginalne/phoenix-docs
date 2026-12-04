@@ -14,6 +14,7 @@
       Approval
       Operational
       Management
+      Featured
 ---
 # Mengapa Proses Persetujuan Sering Menjadi Penghambat Pekerjaan?
 ![[Blog/2026-12-01/approval-request-waiting.png|tumpukan map pengajuan di atas meja kantor yang menunggu tanda tangan]]

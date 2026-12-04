@@ -14,6 +14,7 @@
       Budgeting
       Finance
       Administration
+      Featured
 ---
 # Mengelola Anggaran Kegiatan Tanpa Kehilangan Jejak Pengeluaran
 ![[Blog/2026-12-01/event-budget-receipts.png|tumpukan nota belanja di samping buku catatan anggaran dan ponsel]]

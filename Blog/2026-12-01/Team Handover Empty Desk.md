@@ -14,6 +14,7 @@
       Management
       Operational
       Organization
+      Featured
 ---
 # Apa yang Terjadi Ketika Satu-satunya Orang yang Memahami Sistem Meninggalkan Organisasi?
 ![[Blog/2026-12-01/team-handover-empty-desk.png|meja kerja kosong dengan laptop terbuka dan tumpukan map, sementara rekan kerja berdiri kebingungan di sekitarnya]]
