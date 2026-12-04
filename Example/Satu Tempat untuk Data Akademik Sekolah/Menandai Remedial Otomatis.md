@@ -22,7 +22,7 @@ Objektif halaman ini: menghubungkan Table [[^field/table|Nilai]] ke satu [[Docs/
 Berikut gambaran alur yang akan Anda bangun. Flow hanya dijalankan saat baris baru ditambahkan, karena Table Nilai menghubungkan Event Create saja ke Flow ini.
 
 ```mermaid
-flowchart LR
+flowchart TB
   T@{ shape: database, label: "**Table**<br/>Nilai" } -.->|&nbsp;Create&nbsp;| E@{ shape: rounded, label: "**Table Row Event**" }
   E -->|"&nbsp;**[Row]**&nbsp;"| B@{ shape: rounded, label: "**Data Branch 2**" }
   B -->|"&nbsp;**[Row]**&nbsp;<br>Output 1"| G@{ shape: rounded, label: "**TableData Getter**<br>Column Nilai" }

@@ -31,7 +31,6 @@
 Pengurus dan anggota Parsadaan Siboro Dohot Boruna (Parsibo) berkumpul di Universitas HKBP Nommensen, Medan, pada 19 April 2026 dalam acara Sosialisasi Tarombo dan Keanggotaan Parsibo. Pertemuan ini menjadi kesempatan untuk melihat perkembangan pendataan pohon silsilah keluarga Siboro yang dikelola menggunakan Phoenix, sekaligus mengajak anggota ikut melengkapi data mereka.
 
 ## Tarombo yang selama ini tersimpan di banyak tempat
-
 Bagi keluarga besar Batak, tarombo bukan sekadar daftar nama. Tarombo menunjukkan dari leluhur mana seseorang berasal dan bagaimana ia terhubung dengan kerabatnya, sehingga ikut menentukan cara saling menyapa dan menempatkan diri di tengah keluarga besar.
 
 Di banyak parsadaan marga, catatan tarombo tersimpan di banyak tempat: di buku keluarga, di ingatan para orang tua, dan di berkas yang dipegang pengurus yang berbeda. Parsibo mengalami hal serupa. Pencatatan silsilahnya masih tersebar, dan biodata anggota masih dicatat secara manual.
