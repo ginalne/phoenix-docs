@@ -47,7 +47,7 @@ Data dari formulir tidak serta-merta menjadi bagian dari tarombo. Alurnya diranc
 
 Wajar bila sebagian anggota bertanya siapa saja yang dapat melihat data pribadi mereka. Karena itu, akses pengurus dapat dibedakan menurut perannya, sehingga setiap orang hanya melihat dan mengubah bagian yang menjadi tanggung jawabnya (Group dan Workspace).
 
->**quotes** Developer Phoenix, Harbi Martin
+>**quotes** Presenter Tarombo, Harbi Martin
 >Kegiatan berjalan lancar dan antusiasme anggota dalam melihat tarombo secara digital sangat terasa.
 > Saya berharap semangat ini terus berjalan dari generasi ke generasi.
 
