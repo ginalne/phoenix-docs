@@ -3,7 +3,7 @@
     pageDecoration:
       icon: info
       tree:
-        priority: -2
+        priority: 0
     tags:
       draft
 ---

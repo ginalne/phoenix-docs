@@ -81,14 +81,14 @@ Run ${widgets.commandButton "System: Reload"} to reload.
 #sb-main .cm-editor .cm-line,
 #sb-main .cm-editor .sb-nav-content {
   /*font-family:"Segoe UI" !important;*/
-  font-family: "Inter", sans-serif !important;
+  /*font-family: "Inter", sans-serif !important;*/
 }
 
 #sb-root {
   --ui-font: "Inter", sans-serif;
 }
 #sb-root .cm-editor .sb-line-fenced-code {
-  font-family: monospace !important;
+  /*font-family: monospace !important;*/
 }
 #sb-root .sb-nav-primary {
   font-weight:500 !important;
