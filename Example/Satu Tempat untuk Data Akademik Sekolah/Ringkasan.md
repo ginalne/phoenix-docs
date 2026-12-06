@@ -1,10 +1,10 @@
 ---
-status: release
-title: Ringkasan - Satu Tempat untuk Data Akademik Sekolah
-description: Ringkasan tutorial memindahkan nilai, kehadiran, kalender, dan pengumuman sekolah dari spreadsheet dan kertas ke satu Pro Phoenix dengan akses per peran.
-pageDecoration:
-  tree:
-    priority: 100
+    status: release
+    title: Ringkasan - Satu Tempat untuk Data Akademik Sekolah
+    description: Ringkasan tutorial memindahkan nilai, kehadiran, kalender, dan pengumuman sekolah dari spreadsheet dan kertas ke satu Pro Phoenix dengan akses per peran.
+    pageDecoration:
+      tree:
+        priority: 100
 ---
 # Satu Tempat untuk Data Akademik Sekolah
 
