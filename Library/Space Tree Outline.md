@@ -21,3 +21,11 @@ The order of the space tree. Drag rows in the tree to change it, or edit this li
       * preview-table.png
       * publish-table.png
       * update-table.png
+* Example [order: auto]
+  * Satu Tempat untuk Data Akademik Sekolah [order: auto]
+    * note [order: auto]
+      * anomali
+      * asumsi
+      * error
+      * progress
+      * saran
