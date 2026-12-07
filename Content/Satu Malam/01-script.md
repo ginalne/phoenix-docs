@@ -7,7 +7,7 @@
 
 ## Aturan umum untuk pemeran
 
-1. Dialog boleh diubah sedikit supaya natural, **kecuali kalimat yang dicetak tebal**. Kalimat tebal adalah *setup* dan *payoff* antarepisode, jadi wajib diucapkan persis.
+1. Dialog boleh diubah sedikit supaya natural, **kecuali kalimat yang dicetak tebal**. Kalimat tebal adalah *setup* dan *payoff* antar episode, jadi wajib diucapkan persis.
 2. Jangan pernah mengucapkan "Phoenix" sebelum Episode 5.
 3. Beri jeda 1 detik sebelum dan sesudah setiap kalimat. Jeda ini memudahkan editor memotong.
 4. Episode 1 **tanpa suara bicara sama sekali** karena berlokasi di area baca perpustakaan.
