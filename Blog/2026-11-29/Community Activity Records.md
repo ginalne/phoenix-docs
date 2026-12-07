@@ -4,6 +4,7 @@ title: "Cara Membuat Sistem Pencatatan Kegiatan Komunitas"
 description: "Sebuah panduan pendek tentang menyatukan catatan kegiatan yang formatnya berbeda-beda, dan apa yang berubah setelah setiap kegiatan punya struktur yang sama"
 cta: Ingin melihat Phoenix bekerja untuk komunitas Anda?
 readMinutes: 4
+view: 812
 author:
   name: Phoenix Team
   role: Communication

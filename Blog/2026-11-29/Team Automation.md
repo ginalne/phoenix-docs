@@ -4,6 +4,7 @@ title: "Mengapa Otomatisasi Sulit Dipelihara oleh Tim yang Membuatnya?"
 description: "Sebuah cerita pendek tentang otomatisasi yang tumbuh dari satu kebutuhan kecil hingga hanya satu orang yang memahaminya, dan apa yang berubah setelah alurnya bisa dibaca bersama"
 cta: Ingin melihat bagaimana alur kerja Phoenix bisa dipahami seluruh tim Anda?
 readMinutes: 4
+view: 397
 author:
   name: Phoenix Team
   role: Communication

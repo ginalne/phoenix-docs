@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang regenerasi komunitas setiap kali kepengurusan berganti, dan apa yang berubah setelah data anggota berada di satu struktur yang bisa disesuaikan"
     cta: Ingin melihat bagaimana Phoenix bisa mengikuti perubahan di komunitas Anda?
     readMinutes: 5
+    view: 742
     author:
       name: Phoenix Team
       role: Communication

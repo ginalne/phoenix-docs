@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang informasi acara yang tercecer di grup obrolan, spreadsheet, dan dokumen pribadi, dan apa yang berubah setelah tugas, peserta, dan jadwal terhubung dalam satu ruang kerja"
     cta: Ingin melihat Phoenix bekerja untuk komunitas Anda?
     readMinutes: 4
+    view: 1240
     author:
       name: Phoenix Team
       role: Communication

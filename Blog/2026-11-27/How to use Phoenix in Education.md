@@ -4,6 +4,7 @@ title: "Apa yang berubah ketika perangkat lunak sekolah menjadi lebih fleksibel"
 description: "Sebuah cerita pendek tentang format pendataan yang harus dibuat ulang setiap semester, dan apa yang berubah setelah struktur data bisa menyesuaikan diri dengan kebutuhan sekolah"
 cta: Ingin melihat Phoenix bekerja untuk sekolah Anda?
 readMinutes: 4
+view: 986
 author:
   name: Phoenix Team
   role: Communication

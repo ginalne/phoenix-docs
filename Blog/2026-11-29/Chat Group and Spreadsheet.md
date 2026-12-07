@@ -4,6 +4,7 @@ title: "Grup WhatsApp, Spreadsheet, dan Masalah yang Tidak Pernah Selesai"
 description: "Sebuah cerita pendek tentang satu keputusan yang disepakati di grup percakapan tetapi sulit ditemukan kembali, dan apa yang berubah setelah hasil obrolan dicatat di satu tempat yang terhubung dengan kegiatan dan tugasnya"
 cta: Ingin melihat bagaimana Phoenix menghubungkan catatan dan tindakan di komunitas Anda?
 readMinutes: 4
+view: 1386
 author:
   name: Phoenix Team
   role: Communication

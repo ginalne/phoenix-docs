@@ -4,6 +4,7 @@ title: "Mengapa Saya Membangun Phoenix sebagai Platform Operasional?"
 description: "Sebuah cerita pendek tentang organisasi yang cara kerjanya diam-diam mulai menyesuaikan diri dengan software, dan apa yang berubah ketika data, tampilan, dan alur kerja terhubung dalam satu platform"
 cta: Ingin melihat Phoenix mengikuti kebutuhan organisasi Anda?
 readMinutes: 3
+view: 463
 author:
   name: Phoenix Team
   role: Communication

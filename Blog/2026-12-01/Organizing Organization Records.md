@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang satu permintaan data lama yang menghabiskan satu sore, dan apa yang berubah setelah informasi organisasi dicatat sekali lalu saling dihubungkan"
     cta: Ingin melihat bagaimana data organisasi Anda bisa tersusun dan saling terhubung di Phoenix?
     readMinutes: 8
+    view: 583
     author:
       name: Phoenix Team
       role: Communication

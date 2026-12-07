@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang selembar nota yang tenggelam di grup panitia, dan apa yang berubah setelah setiap pengeluaran dicatat bersama pos anggaran, kegiatan, penanggung jawab, dan buktinya"
     cta: Ingin melihat bagaimana Phoenix menata catatan anggaran kegiatan organisasi Anda?
     readMinutes: 7
+    view: 724
     author:
       name: Phoenix Team
       role: Communication

@@ -4,6 +4,7 @@ title: "Mengapa layanan publik membutuhkan struktur yang dapat menyesuaikan diri
 description: "Sebuah cerita pendek tentang satu kolom baru yang harus menempuh empat tempat setiap kali ketentuan berubah, dan apa yang berubah setelah data layanan berada di satu struktur yang bisa disesuaikan"
 cta: Ingin melihat bagaimana Phoenix bisa mengikuti perubahan di layanan Anda?
 readMinutes: 4
+view: 518
 author:
   name: Phoenix Team
   role: Communication

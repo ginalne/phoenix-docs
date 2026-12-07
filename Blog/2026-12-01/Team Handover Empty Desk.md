@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang pekerjaan yang berhenti ketika satu orang tidak ada, dan apa yang berubah setelah pengetahuan kerja disimpan di tempat yang bisa dibaca seluruh tim"
     cta: Ingin melihat bagaimana Phoenix menjaga pekerjaan tim Anda tetap berjalan?
     readMinutes: 5
+    view: 776
     author:
       name: Phoenix Team
       role: Communication

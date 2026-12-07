@@ -4,6 +4,7 @@ title: "Kapan Spreadsheet Tidak Lagi Cukup untuk Mengelola Organisasi?"
 description: "Sebuah cerita pendek tentang berkas spreadsheet yang tumbuh dari lima kolom menjadi sistem tanpa rancangan, dan apa yang berubah setelah data yang saling berkaitan dipindahkan bertahap ke Phoenix"
 cta: Ingin melihat bagaimana data organisasi Anda bisa saling terhubung di Phoenix?
 readMinutes: 4
+view: 1127
 author:
   name: Phoenix Team
   role: Communication

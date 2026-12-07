@@ -4,6 +4,7 @@ title: "Otomatisasi yang dapat dipahami oleh seluruh tim"
 description: "Sebuah cerita pendek tentang otomatisasi yang berjalan baik tetapi hanya dipahami satu orang, dan apa yang berubah setelah alurnya bisa dibaca dan ditelusuri bersama"
 cta: Ingin melihat Phoenix membantu tim Anda menyusun otomatisasi yang bisa dibaca bersama?
 readMinutes: 4
+view: 571
 author:
   name: Phoenix Team
   role: Communication

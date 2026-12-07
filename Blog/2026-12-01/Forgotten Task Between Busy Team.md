@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang satu tugas kecil yang jatuh di antara orang-orang yang sama-sama sibuk, dan apa yang berubah setelah setiap kesepakatan punya pemilik, tenggat, dan status yang bisa dilihat bersama"
     cta: Ingin melihat bagaimana Phoenix membantu tim Anda memantau setiap kesepakatan?
     readMinutes: 7
+    view: 948
     author:
       name: Phoenix Team
       role: Communication

@@ -4,6 +4,7 @@ title: "Menunjukkan dampak kegiatan tanpa harus memiliki tim data"
 description: "Sebuah cerita pendek tentang tim program yang harus merekap data dari nol setiap kali laporan diminta, dan apa yang berubah setelah catatan kegiatannya terhubung dalam satu tempat"
 cta: Ingin melihat Phoenix bekerja untuk program Anda?
 readMinutes: 4
+view: 634
 author:
   name: Phoenix Team
   role: Communication

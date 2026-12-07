@@ -4,6 +4,7 @@
     description: "Sebuah cerita pendek tentang satu pengajuan anggaran yang tertahan di antara meja, dan apa yang berubah setelah jalur persetujuannya dipetakan dan bisa dilihat semua orang"
     cta: Ingin melihat bagaimana proses persetujuan di organisasi Anda bisa dipantau dari satu tempat?
     readMinutes: 7
+    view: 689
     author:
       name: Phoenix Team
       role: Communication
