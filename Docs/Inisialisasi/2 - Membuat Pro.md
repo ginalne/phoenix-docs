@@ -26,6 +26,8 @@ Halaman ini memandu Anda membuat satu Pro sampai siap dihubungkan ke Phoenix. Ji
 
 Ginalne hanya mengizinkan akun dengan nomor telepon terverifikasi untuk membuat Pro.
 
+![[Docs/Inisialisasi/verifikasi-nomor-telepon.png|Formulir verifikasi nomor telepon]]
+
 1. Buka menu akun (ikon titik tiga di samping nama Anda) ➜ [[^field|Account]] ➜ [[^field|Phone]].
 2. Pilih [[^field|Country/State]], lalu isi [[^field|Phone Number]].
 3. Klik [[^button|Send code]].
@@ -63,7 +65,7 @@ Label menaungi beberapa Pro milik satu lembaga atau tim. Phoenix tidak membutuhk
 | [[^field|Description]] | Paling banyak 255 karakter. |
 
 >**warning** Pilih Tag dengan teliti
-> Tag menjadi bagian alamat Pro Anda, misalnya `phoenix.ginalne.com/toko-maju`. Pakai tag yang singkat dan mudah dikenali.
+> Tag menjadi bagian alamat Pro Anda, misalnya `phoenix.ginalne.com/kopi-nusantara`. Pakai tag yang singkat dan mudah dikenali.
 
 >**note** Draft sudah cukup untuk Phoenix
 > Pro berstatus `Draft` tidak tampil untuk umum di Ginalne, tetapi tetap dapat dipakai di Phoenix. Pilih status lain hanya jika Anda ingin memperkenalkan Pro tersebut kepada pengguna Ginalne.
@@ -108,8 +110,7 @@ Lanjutkan ke [[Docs/Inisialisasi/3 - Membeli Langganan Phoenix|Membeli Langganan
 
 <!--
   * [TODO] Halaman ini disusun dari Ginalne versi baru yang belum rilis. Cocokkan label dan gambarnya setelah rilis.
-  * [TODO] Tombol Next pada langkah Set up Platform, Set up Genre, dan Invite or Share masih macet di versi baru tersebut. Perbaiki sebelum halaman ini dirilis, lihat [[#Langkah 4: Melewati Pengaturan Opsional]].
-  * [TODO] Coba pengiriman SMS pada [[#Langkah 1: Memverifikasi Nomor Telepon]] dengan nomor asli. Langkah ini disusun dari formulirnya.
+  * [TODO] Coba [[#Langkah 1: Memverifikasi Nomor Telepon]] dengan nomor asli. Alurnya sudah dicoba sampai selesai dengan nomor uji Firebase, tetapi pengiriman SMS ke nomor asli ditolak Google saat dicoba pada 17 Desember 2026 (Error code: 39).
   * [TODO] Konfirmasi apakah Tag dapat diubah setelah Pro dibuat. Jika tidak, sebutkan pada peringatan di [[#Langkah 3: Mengisi Data Pro]].
-  * [TODO] Nama Toko Maju, logo, dan @budi-santoso pada gambar adalah contoh. Ganti bila Anda memiliki contoh baku.
+  * [TODO] Nama Kopi Nusantara, logo, nomor telepon, dan @budi-santoso pada gambar adalah contoh. Ganti bila Anda memiliki contoh baku.
 -->

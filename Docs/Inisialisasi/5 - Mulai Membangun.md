@@ -27,15 +27,17 @@ Jika Anda hanya memiliki satu Pro, Phoenix dapat langsung membukanya setelah And
 
 ## Langkah 2: Mengenal Tampilan Awal
 
+![[Docs/Inisialisasi/tampilan-awal-pro.png|Tampilan awal Pro yang baru terhubung]]
+
 Saat Pro terbuka, Anda akan menemukan:
 
 | Bagian | Isi |
 | --- | --- |
 | [[Docs/Dasar/Antarmuka#Bilah Navigasi|Bilah navigasi]] | Nama Pro yang sedang dibuka dan akun Anda. |
-| [[Docs/Dasar/Antarmuka#Area Manajemen Folder|Area Manajemen Folder]] | Daftar folder dan komponen. Pada Pro baru, isinya [[^field/group|Administrator]] dan [[^field/workspace|Origin]]. |
+| [[Docs/Dasar/Antarmuka#Area Manajemen Folder|Area Manajemen Folder]] | Daftar folder dan komponen. Pada Pro baru, isinya [[^field/group|Administrator]], [[^field/workspace|Origin]], dan [[^field/variable|Variable]]. |
 | [[Docs/Dasar/Antarmuka#Halaman Kerja|Halaman Kerja]] | Pintasan untuk membuat [[Docs/Dasar/Apa itu Komponen|komponen]], dan tempat komponen tampil ketika dibuka. |
 
-[[^field/group|Administrator]] adalah [[Docs/Modul Developer/Group/Apa itu Group|Group]] pertama Anda, sedangkan [[^field/workspace|Origin]] adalah [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] pertama Anda. Keduanya mengatur hak akses dan boleh dibiarkan dahulu.
+[[^field/group|Administrator]] adalah [[Docs/Modul Developer/Group/Apa itu Group|Group]] pertama Anda, sedangkan [[^field/workspace|Origin]] adalah [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] pertama Anda. Keduanya mengatur hak akses. [[^field/variable|Variable]] adalah [[Docs/Modul Data/Variable/Apa itu Variable|komponen]] untuk menyimpan nilai yang dapat dirujuk dari komponen lain. Ketiganya boleh dibiarkan dahulu.
 
 ## Langkah 3: Membuat Folder Pertama
 
@@ -99,8 +101,7 @@ Table langsung terbuka setelah dibuat.
 > Klik nama Pro di [[Docs/Dasar/Antarmuka#Bilah Navigasi|bilah navigasi]] untuk kembali ke halaman utama, lalu pilih Pro lain di [[^field|Your Pro List]].
 
 <!--
-  * [TODO] Gambar diambil dari Phoenix v0.15 di komputer lokal. Nama Toko Maju, Penjualan, Pesanan, dan Budi Santoso adalah contoh. Ganti bila Anda memiliki contoh baku.
+  * [TODO] Gambar diambil dari Phoenix v0.15 di komputer lokal. Nama Kopi Nusantara, Penjualan, Pesanan, dan Budi Santoso adalah contoh. Ganti bila Anda memiliki contoh baku.
   * [TODO] Table baru belum tampil di folder sampai daftarnya disegarkan. Periksa apakah di versi rilis Table tampil dengan sendirinya. Jika ya, hapus pertanyaan kedua di FAQ.
   * [TODO] Konfirmasi perilaku ketika pengguna memiliki lebih dari satu Pro pada [[#Langkah 1: Membuka Pro]]. Yang sudah dicoba hanya satu Pro.
-  * [TODO] Halaman Dasar/Apa itu Pro menyebut Variable sebagai bawaan Pro, tetapi pada Pro baru yang dicoba hanya ada Administrator dan Origin. Samakan setelah dikonfirmasi.
 -->
