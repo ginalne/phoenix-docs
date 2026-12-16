@@ -1,13 +1,11 @@
 ---
-status: draft
-title: Apa itu Pro?
-description: Pro adalah wadah utama di Phoenix yang menampung seluruh folder, komponen, data, pengguna, Group, dan Workspace Anda.
-pageDecoration:
-  icon: x
-  tree:
-    priority: 20
+    status: draft
+    title: Apa itu Pro?
+    description: Pro adalah wadah utama di Phoenix yang menampung seluruh folder, komponen, data, pengguna, Group, dan Workspace Anda.
+    pageDecoration:
+      tree:
+        priority: 20
 ---
-
 # Apa itu Pro?
 
 >**note** Pro merupakan salah satu konsep dasar di Phoenix, bersama [[Docs/Dasar/Apa itu Folder|Folder]] dan [[Docs/Dasar/Apa itu Komponen|Komponen]]. Pro adalah wadahnya, Folder menatanya, dan Komponen menjadi isinya.
