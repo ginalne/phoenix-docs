@@ -50,7 +50,7 @@ Batas pemakaian tampil di samping [[^field|Pros and people]]. Phoenix Personal m
 Item berpindah ke tab [[^field|Active]] dengan tanda [[^field|Waiting to sync]] di samping nama Pro. Tunggu satu sampai dua menit, lalu muat ulang halaman sampai tanda itu hilang.
 
 >**success** Pro sudah terhubung
-> Phoenix telah menyiapkan Pro Anda beserta [[Docs/Modul Developer/Group/Apa itu Group|Group]] Administrator dan [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] Origin.
+> Phoenix telah menyiapkan Pro Anda beserta [[Docs/Modul Developer/Group/Apa itu Group|Group]] Administrator, [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] Origin, dan komponen [[Docs/Modul Data/Variable/Apa itu Variable|Variable]].
 
 ## Mengubah Pro dan Pengguna
 

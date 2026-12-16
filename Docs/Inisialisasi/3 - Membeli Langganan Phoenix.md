@@ -82,6 +82,6 @@ Klik [[^button|Open inventory]], lalu lanjutkan ke [[Docs/Inisialisasi/4 - Mengh
 <!--
   * [TODO] Halaman ini disusun dari Ginalne versi baru yang belum rilis. Cocokkan label dan gambarnya setelah rilis.
   * [TODO] Pembayaran Phoenix Enterprise belum dicoba sampai lunas. Coba langkah pada [[#Phoenix Enterprise]], lalu tambahkan gambar bila perlu.
-  * [TODO] Keterangan Phoenix Enterprise di Ginalne berbunyi "Free One Year Personal Enterprise", padahal berbayar. Perbaiki di Ginalne, lalu ganti gambar pilihan langganan. Harga pada gambar sengaja ditutup agar tidak kedaluwarsa.
+  * [TODO] Harga Phoenix Enterprise pada gambar pilihan langganan sengaja ditutup agar tidak kedaluwarsa. Ganti gambarnya bila harga ingin ditampilkan.
   * [TODO] Lengkapi tabel [[#Memilih Langganan]] dengan batas jumlah Pro dan anggota Phoenix Enterprise yang resmi.
 -->
