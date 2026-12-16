@@ -92,7 +92,7 @@ Struktur folder Pro dan Workspace saling berkesinambungan. Memindahkan folder at
 - Pro adalah wadah utama yang menampung [[Docs/Dasar/Apa itu Folder|Folder]], [[Docs/Dasar/Apa itu Komponen|Komponen]], data, pengguna, Group, dan Workspace.
 - Saat dimulai, Pro otomatis memiliki Group [[^field/group|Administrator]], Workspace [[^field/workspace|Origin]], dan komponen [[^field/variable|Variable]].
 - Akses mengalir dari pengguna ke Group, Workspace, lalu ke folder dan komponen lewat [[Docs/Modul Developer/Workspace/Component Access|Component Access]], [[Docs/Modul Developer/Workspace/Data Access|Data Access]], dan [[Docs/Modul Developer/Workspace/Function Access|Function Access]].
-- Anda masuk ke Workspace yang terakhir dipakai dan dapat berpindah lewat tombol nama Workspace di [[Docs/Antarmuka#Area Manajemen Folder|Area Manajemen Folder]].
+- Anda masuk ke Workspace yang terakhir dipakai dan dapat berpindah lewat tombol nama Workspace di [[Docs/Dasar/Antarmuka#Area Manajemen Folder|Area Manajemen Folder]].
 - Pengguna baru masuk ke Group Administrator yang berakses penuh, jadi atur Group dan Workspace sejak awal.
 - Tidak ada pengaman bawaan pada hak akses, jadi jangan menonaktifkan akses komponen Workspace dan Group yang dipakai administrator.
 
