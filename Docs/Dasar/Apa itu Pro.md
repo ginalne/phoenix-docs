@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Apa itu Pro?
     description: Pro adalah wadah utama di Phoenix yang menampung seluruh folder, komponen, data, pengguna, Group, dan Workspace Anda.
     pageDecoration:
