@@ -54,4 +54,8 @@ Berikut adalah pertanyaan yang sering diajukan pada komponen Workspace:
 >**Apakah ada pengaman jika saya tidak sengaja mengunci akses administrator?**
 >Tidak ada pengaman bawaan untuk pengaturan hak akses. Phoenix hanya mencegah penghapusan Workspace root terakhir yang terhubung ke Group. Karena itu, periksa pengaturan sebelum menonaktifkan akses pada komponen Workspace dan Group.
 >**Tombol apa saja yang tersedia pada bilah navigasi Workspace?**
->Hanya [[^button/edit|Edit]] dan [[^button/refresh|Refresh]]
+>[[^button/ai|Connect AI]], [[^button/share|Share]], [[^button/edit|Edit]], dan [[^button/refresh|Refresh]].
+>**Apakah AI agent dapat bekerja di Workspace?**
+>Ya. Hubungkan lewat [[^button/ai|Connect AI]]. AI agent mengikuti hak akses Workspace. Lihat [[Docs/Modul Developer/Workspace/Menghubungkan AI]].
+>**Apakah Workspace dapat dibuka oleh orang di luar Pro?**
+>Ya, jika Anda membagikannya lewat [[^button/share|Share]]. Lihat [[Docs/Modul Developer/Workspace/Membagikan Workspace]].
