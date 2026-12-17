@@ -1,13 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Menghubungkan Pro"
     description: "Cara memasang langganan Phoenix pada Pro dan menentukan siapa saja yang boleh membukanya."
     pageDecoration:
-      icon: x
       tree:
         priority: 1
-    tags:
-      draft
 ---
 # Menghubungkan Pro
 

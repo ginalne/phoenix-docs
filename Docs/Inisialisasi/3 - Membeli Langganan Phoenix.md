@@ -1,13 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Membeli Langganan Phoenix"
     description: "Cara memilih langganan Phoenix di Ginalne, mulai dari Phoenix Personal yang gratis sampai Phoenix Enterprise."
     pageDecoration:
-      icon: x
       tree:
         priority: 8
-    tags:
-      draft
 ---
 # Membeli Langganan Phoenix
 

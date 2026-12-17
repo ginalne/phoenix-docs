@@ -1,13 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Membuat Pro"
     description: "Cara membuat Pro di Ginalne sebagai wadah kerja yang nanti Anda buka di Phoenix."
     pageDecoration:
-      icon: x
       tree:
         priority: 9
-    tags:
-      draft
 ---
 # Membuat Pro
 

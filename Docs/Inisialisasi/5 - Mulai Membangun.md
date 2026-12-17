@@ -1,13 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Mulai Membangun"
     description: "Cara membuka Pro di Phoenix, lalu membuat Folder, Table, dan data pertama Anda."
     pageDecoration:
-      icon: x
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Mulai Membangun
 

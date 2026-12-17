@@ -1,13 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Membuat Akun Ginalne"
     description: "Cara membuat akun Ginalne dari awal, mengonfirmasi email, lalu memakainya untuk masuk ke Phoenix."
     pageDecoration:
-      icon: x
       tree:
         priority: 10
-    tags:
-      draft
 ---
 # Membuat Akun Ginalne
 
