@@ -29,6 +29,8 @@ Aturan yang sama berlaku untuk komponen di modul [[Docs/Modul Data/Pengenalan|Da
 - **Terhubung dengan Group.** Cukup petakan pengguna ke [[Docs/Modul Developer/Group/Apa itu Group|Group]], maka akses Workspace mengikuti.
 - **Beberapa ruang kerja untuk satu tim.** Satu Group dapat memiliki beberapa Workspace, dan anggota dapat [[#Berpindah Workspace|berpindah Workspace]] kapan saja dari Area Manajemen Folder.
 - **Satu aturan untuk semua tampilan data.** Komponen [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]], [[Docs/Modul Interface/Kanban/Apa itu Kanban|Kanban]], [[Docs/Modul Interface/Gallery/Apa itu Gallery|Gallery]], dan [[Docs/Modul Interface/Timeline/Apa itu Timeline|Timeline]] mengikuti akses data sumbernya, sehingga data tidak dapat diubah lewat tampilan yang berbeda.
+- **Siap untuk AI.** [[Docs/Modul Developer/Workspace/Menghubungkan AI|AI agent]] seperti Claude dapat bekerja di Workspace dengan hak akses yang sama.
+- **Dapat dibagikan.** Orang di luar Pro dapat membuka Workspace lewat [[Docs/Modul Developer/Workspace/Membagikan Workspace|tautan]] tanpa akun.
 - **Terkendali saat dipublikasikan.** [[^field|Publish]] dan [[^field|View Publish]] dipisahkan, sehingga Anda menentukan siapa saja yang boleh mengubah konfigurasi publikasi dan siapa yang hanya boleh menyalin tautannya.
 
 ## Konsep Utama
@@ -57,6 +59,8 @@ Berikut adalah halaman yang menjelaskan cara untuk mengelolanya:
 1. [[Docs/Modul Developer/Workspace/Membuat Baru|Membuat Workspace baru]]
 2. [[Docs/Modul Developer/Workspace/Mengubah]] Atribut Workspace seperti [[^field|Name]], [[^field|Parent]], atau [[^field|Description]].
 3. [[Docs/Modul Developer/Workspace/Menghapus]] Workspace.
+4. [[Docs/Modul Developer/Workspace/Menghubungkan AI|Menghubungkan AI ke Workspace]]
+5. [[Docs/Modul Developer/Workspace/Membagikan Workspace|Membagikan Workspace]] lewat tautan.
 
 ## Antarmuka
 
@@ -146,7 +150,7 @@ Komponen yang memiliki setiap fungsi, perbedaan View Publish dan Publish, serta 
 - [[^field|Visible]] pada komponen sumber hanya dibutuhkan saat mengisi Query. Setelah Query terisi, komponen sumber tidak perlu lagi [[^value/boolean/allow]].
 - Pada [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] dan [[Docs/Modul Interface/Form/Apa itu Form|Form]], mode [[^mode/edit|Edit]] tidak dapat dipakai jika [[^field|Add]], [[^field|Update]], dan [[^field|Delete]] pada Data Access semuanya [[^value/boolean/disallow]].
 - Komponen yang [[^field|Visible]]-nya [[^value/boolean/disallow]] tidak tampil di Area Manajemen Folder maupun dalam *field*, kecuali Variable Data yang tetap dapat dipilih meskipun komponen [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] disembunyikan.
-- Pengisi [[Docs/Modul Interface/Form/Apa itu Form|Form]] dan pengunjung tautan publikasi tidak diatur melalui Workspace. Akses mereka ditentukan oleh pembuat komponen saat mempublikasikannya.
+- Pengisi [[Docs/Modul Interface/Form/Apa itu Form|Form]] dan pengunjung tautan publikasi tidak diatur melalui Workspace. Akses mereka ditentukan oleh pembuat komponen saat mempublikasikannya. Berbeda dengan tamu pada [[Docs/Modul Developer/Workspace/Membagikan Workspace|tautan Workspace]], yang tetap dibatasi hak akses Workspace.
 - Sel yang kosong pada halaman kerja berarti hak akses tidak relevan untuk komponen tersebut.
 
 ## TL:DR
@@ -157,4 +161,4 @@ Komponen yang memiliki setiap fungsi, perbedaan View Publish dan Publish, serta 
 - [[^field|Visible]] pada folder hanya menyembunyikan isinya dari Area Manajemen Folder. Untuk menutup komponen sepenuhnya, atur [[^field|Visible]] pada komponen itu sendiri.
 - Komponen Interface mengikuti **dua syarat**: Data berstatus `editable` dan Data Access data sumber bernilai [[^value/boolean/allow]].
 - Berhati-hatilah dengan [[^field|Publish]] dan dengan pengaturan akses komponen Workspace dan Group: tautan publikasi dapat dibuka publik, dan tidak ada pengaman bawaan untuk akses yang terkunci.
-- Perubahan hak akses langsung berlaku, dan memindahkan folder atau komponen mengubah struktur folder Pro. Halaman kerja Workspace memiliki dua tombol: [[^button/edit|Edit]] dan [[^button/refresh|Refresh]].
+- Perubahan hak akses langsung berlaku, dan memindahkan folder atau komponen mengubah struktur folder Pro. Halaman kerja Workspace memiliki empat tombol: [[^button/ai|Connect AI]], [[^button/share|Share]], [[^button/edit|Edit]], dan [[^button/refresh|Refresh]].
