@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Variable Value
     description: Flow Block untuk mengambil Value dari Variable Data secara langsung.
     tags:

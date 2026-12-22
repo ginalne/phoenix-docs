@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Flow Block Data Tree
     description: Pengenalan kelompok Flow Block Data Tree, block untuk menambah, menelusuri, mengubah, dan menghapus Node lewat logika Flow.
     pageDecoration:

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Variable Setter
     description: Flow Block untuk memperbarui Value pada Variable Data.
     tags:
