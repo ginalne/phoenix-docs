@@ -1,5 +1,5 @@
 ---
-    status: release
+    status: draft
     title: "Menghubungkan Event"
     description: Langkah menghubungkan Event pada komponen Data dengan Flow Block Event
     pageDecoration:
