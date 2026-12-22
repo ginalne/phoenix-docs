@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Branch Block
     description: Flow Block untuk meneruskan satu data Input ke beberapa Output sekaligus pada komponen Flow.
     pageDecoration:

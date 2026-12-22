@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Passer Block
     description: Flow Block untuk meneruskan beberapa data Input ke Output yang bersesuaian tanpa mengubahnya pada komponen Flow.
     pageDecoration:
