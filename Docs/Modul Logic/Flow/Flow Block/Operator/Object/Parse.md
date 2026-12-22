@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Parse Operator Block
     description: Mengubah Text menjadi Object pada Flow Block Operator Parse.
     pageDecoration:

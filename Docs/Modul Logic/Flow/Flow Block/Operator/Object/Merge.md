@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Merge Operator Block
     description: Menggabungkan beberapa Object menjadi satu Object pada Flow Block Operator Merge.
     pageDecoration:

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Tree Block
     description: Flow Block Data Tree yang mengambil atribut Tree, yaitu Name, Description, dan Merger Mode.
     pageDecoration:

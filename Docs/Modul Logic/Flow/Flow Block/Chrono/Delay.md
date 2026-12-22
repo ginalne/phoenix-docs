@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Delay Block
     description: Flow Block untuk menunda aliran selama waktu yang ditentukan pada komponen Flow.
     pageDecoration:

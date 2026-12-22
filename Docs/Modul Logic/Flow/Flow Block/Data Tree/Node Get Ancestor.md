@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Node Get Ancestor Block
     description: Flow Block Data Tree yang mengambil leluhur sebuah Node berdasarkan Anc. Level, dihitung dari Origin.
     pageDecoration:

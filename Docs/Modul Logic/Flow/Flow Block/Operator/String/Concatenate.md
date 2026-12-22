@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Concatenate Operator Block
     description: Menghubungkan dua string input menjadi satu string pada Flow Block Operator Concatenate.
     pageDecoration:

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: If Operator Block
     description: Membandingkan dua nilai dengan operator dan melanjutkan aliran sesuai hasilnya pada Flow Block Operator If.
     pageDecoration:

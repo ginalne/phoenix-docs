@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Delete Node Block
     description: Flow Block Data Tree yang menghapus sebuah Node beserta seluruh anaknya.
     pageDecoration:

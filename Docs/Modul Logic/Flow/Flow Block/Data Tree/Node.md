@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Node Block
     description: Flow Block Data Tree yang mengambil atribut Node, yaitu Order, Name, dan Tree.
     pageDecoration:

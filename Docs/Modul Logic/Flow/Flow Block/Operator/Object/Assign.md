@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Assign Operator Block
     description: Menambahkan satu atribut pada Object dengan Key dan Value pada Flow Block Operator Assign.
     pageDecoration:

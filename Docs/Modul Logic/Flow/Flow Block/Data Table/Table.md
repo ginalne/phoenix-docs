@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Table Block
     description: Flow Block Data Table untuk mengambil atribut dari sebuah Table, yaitu Name dan Description.
     tags:

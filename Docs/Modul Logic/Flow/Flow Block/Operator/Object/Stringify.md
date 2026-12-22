@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Stringify Operator Block
     description: Mengubah Object menjadi Text pada Flow Block Operator Stringify.
     pageDecoration:

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Delete Row Block
     description: Flow Block Data Table untuk menghapus Row dari Table, dengan pilihan hapus paksa untuk Row yang sudah digunakan.
     tags:

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Pad Right Operator Block
     description: Menambahkan Pad String di sebelah kanan String sampai mencapai panjang tertentu pada Flow Block Operator Pad Right.
     pageDecoration:

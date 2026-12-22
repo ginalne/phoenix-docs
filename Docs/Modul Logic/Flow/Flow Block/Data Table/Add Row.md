@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Add Row Block
     description: Flow Block Data Table untuk menambahkan Row baru yang masih kosong ke sebuah Table.
     tags:

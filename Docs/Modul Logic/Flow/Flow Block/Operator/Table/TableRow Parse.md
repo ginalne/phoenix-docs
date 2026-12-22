@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: TableRow Parse Operator Block
     description: Mengubah Row menjadi Object dan Text dengan penelusuran relasi sesuai Rel. Depth pada Flow Block Operator TableRow Parse.
     pageDecoration:

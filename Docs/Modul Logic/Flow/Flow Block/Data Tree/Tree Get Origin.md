@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Tree Get Origin Block
     description: Flow Block Data Tree yang mengambil Node Origin dari sebuah Tree.
     pageDecoration:

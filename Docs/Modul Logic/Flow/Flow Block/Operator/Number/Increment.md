@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Increment Operator Block
     description: Menambahkan nilai Number dengan langkah yang ditentukan dan mengeluarkan hasilnya.
     pageDecoration:

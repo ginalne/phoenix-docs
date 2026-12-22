@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Node Get Parent Block
     description: Flow Block Data Tree yang menelusuri parent sebuah Node ke atas berdasarkan Depth.
     pageDecoration:

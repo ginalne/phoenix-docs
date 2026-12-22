@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Node Get Children Block
     description: Flow Block Data Tree yang mengambil anak langsung sebuah Node berdasarkan Order.
     pageDecoration:

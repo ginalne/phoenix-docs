@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Error Message Block
     description: Flow Block untuk membuat error baru dengan pesan yang ditentukan dan menghentikan aliran pada komponen Flow.
     pageDecoration:

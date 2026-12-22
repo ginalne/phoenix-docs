@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: TableData Getter Block
     description: Flow Block Data Table untuk mengambil nilai TableData berdasarkan Column dan Row.
     tags:

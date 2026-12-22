@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: HTTP Request Block
     description: Flow Block untuk mengirim permintaan HTTP ke sistem lain dan menerima responsnya pada komponen Flow.
     pageDecoration:

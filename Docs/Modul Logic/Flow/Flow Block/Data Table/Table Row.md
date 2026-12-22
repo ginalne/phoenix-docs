@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Table Row Block
     description: Flow Block Data Table untuk mengambil atribut dari sebuah Row, yaitu Index dan Table asalnya.
     tags:
