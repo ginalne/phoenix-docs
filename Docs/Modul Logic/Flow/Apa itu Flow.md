@@ -73,7 +73,7 @@ Setelah dijalankan, Anda dapat melihat prosesnya pada [[#Memantau Proses]].
 
 ## Menghubungkan Block Event dari Komponen
 
-Flow Block Event yang sudah dibuat dapat langsung dihubungkan melalui tombol [[^button/event|Event]] pada masing-masing komponen. Selengkapnya lihat [[Docs/Event/Menghubungkan Event]].
+Flow Block Event yang sudah dibuat dapat langsung dihubungkan melalui tombol [[^button/event|Event]] pada masing-masing komponen. Selengkapnya lihat [[Docs/Dasar/Menghubungkan Event]].
 
 ## Memantau Proses
 

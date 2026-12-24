@@ -61,7 +61,7 @@ Aturan [[^output|Event]] dan [[^output|Old]] yang sama juga berlaku pada [[Docs/
 ## Menggunakan Table Row Event
 
 1. Klik kanan pada bagian kosong Blueprint ➜ [[^field/add|Add]] ➜ [[^field|Event]] ➜ [[^field|Table Row Event]].
-2. Buka halaman kerja [[Docs/Modul Data/Table/Apa itu Table|Table]], klik [[^button/event|Event]], lalu hubungkan dengan Table Row Event. Langkah lengkap ada di [[Docs/Modul Data/Table/Mengotomasi|Mengotomasi Table]] dan [[Docs/Event/Menghubungkan Event|Menghubungkan Event]].
+2. Buka halaman kerja [[Docs/Modul Data/Table/Apa itu Table|Table]], klik [[^button/event|Event]], lalu hubungkan dengan Table Row Event. Langkah lengkap ada di [[Docs/Modul Data/Table/Mengotomasi|Mengotomasi Table]] dan [[Docs/Dasar/Menghubungkan Event|Menghubungkan Event]].
 3. Hubungkan output [[^output|Row]], [[^output|Event]], atau [[^output|Old]] ke input block berikutnya. Langkah lengkap ada di [[Docs/Modul Logic/Flow/Flow Block/Menghubungkan Koneksi|Menghubungkan Koneksi]].
 
 >**note** Memakai Event dan Function Access

@@ -59,7 +59,7 @@ Berbeda dengan [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event#Isi Outp
 ## Menggunakan Variable Event
 
 1. Klik kanan pada bagian kosong Blueprint ➜ [[^field/add|Add]] ➜ [[^field|Event]] ➜ [[^field|Variable Event]].
-2. Hubungkan Variable Event dengan Variable Data lewat tombol [[^button/event|Event]] pada baris Variable yang diinginkan, atau klik kanan pada daftar Variable ➜ [[^field|Setup Event]]. Langkah lengkap ada di [[Docs/Modul Data/Variable/Mengotomasi|Mengotomasi Variable]] dan [[Docs/Event/Menghubungkan Event|Menghubungkan Event]].
+2. Hubungkan Variable Event dengan Variable Data lewat tombol [[^button/event|Event]] pada baris Variable yang diinginkan, atau klik kanan pada daftar Variable ➜ [[^field|Setup Event]]. Langkah lengkap ada di [[Docs/Modul Data/Variable/Mengotomasi|Mengotomasi Variable]] dan [[Docs/Dasar/Menghubungkan Event|Menghubungkan Event]].
 3. Hubungkan output [[^output|Variable]], [[^output|Event]], atau [[^output|Old]] ke input block berikutnya. Langkah lengkap ada di [[Docs/Modul Logic/Flow/Flow Block/Menghubungkan Koneksi|Menghubungkan Koneksi]].
 
 ## Contoh Penggunaan

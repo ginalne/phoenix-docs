@@ -61,7 +61,7 @@ Aturan [[^output|Event]] dan [[^output|Old]] yang sama juga berlaku pada [[Docs/
 ## Menggunakan Enum Data Event
 
 1. Klik kanan pada bagian kosong Blueprint ➜ [[^field/add|Add]] ➜ [[^field|Event]] ➜ [[^field|Enum Data Event]].
-2. Buka halaman kerja [[Docs/Modul Data/Enum/Apa itu Enum|Enum]], klik [[^button/event|Event]], lalu hubungkan dengan Enum Data Event. Langkah lengkap ada di [[Docs/Modul Data/Enum/Mengotomasi|Mengotomasi Enum]] dan [[Docs/Event/Menghubungkan Event|Menghubungkan Event]].
+2. Buka halaman kerja [[Docs/Modul Data/Enum/Apa itu Enum|Enum]], klik [[^button/event|Event]], lalu hubungkan dengan Enum Data Event. Langkah lengkap ada di [[Docs/Modul Data/Enum/Mengotomasi|Mengotomasi Enum]] dan [[Docs/Dasar/Menghubungkan Event|Menghubungkan Event]].
 3. Hubungkan output [[^output|EnumData]], [[^output|Event]], atau [[^output|Old]] ke input block berikutnya. Langkah lengkap ada di [[Docs/Modul Logic/Flow/Flow Block/Menghubungkan Koneksi|Menghubungkan Koneksi]].
 
 >**note** Memakai Event dan Function Access
