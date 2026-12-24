@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: "Mengimpor Table"
     description: Penjelasan cara membuat Table dari file Excel atau CSV lewat tombol Upload
     pageDecoration:
@@ -12,7 +12,23 @@ Anda dapat membuat [[Docs/Modul Data/Table/Apa itu Table|Table]] langsung dari f
 
 ## Format File yang Didukung
 
-Tombol [[^button/upload|Upload]] menerima file dengan ekstensi `.xlsx`, `.xls`, dan `.csv`.
+Tombol [[^button/upload|Upload]] menerima file dengan ekstensi `.xlsx`, `.xls`, dan `.csv`. Susunan isinya sama untuk semua format:
+
+- **Baris pertama** berisi nama Column.
+- **Baris berikutnya** berisi data, satu baris untuk satu [[Docs/Tipe Data/Row]].
+
+Contoh isi file CSV:
+
+```
+Nama Barang,Jumlah,Tanggal Masuk
+Buku Tulis,120,2026-12-01
+Pensil,75,2026-12-03
+```
+
+Tipe data setiap Column dideteksi otomatis oleh Phoenix dari isinya.
+
+> **note** File CSV ditolak
+> Bila muncul pesan [[^field|ValidationException : An error occurred!]] saat mengunggah CSV, simpan file sebagai `.xlsx` lalu unggah kembali.
 
 ## Membuat Table dari File
 
@@ -39,9 +55,3 @@ Tombol [[^button/upload|Upload]] menerima file dengan ekstensi `.xlsx`, `.xls`, 
 
 - [[Docs/Modul Data/Table/Membuat Baru|Membuat Table Baru]]
 - [[Docs/Modul Data/Table/Mengotomasi|Mengotomasi Table]]
-
-<!--
-  * [TODO] Konfirmasi aturan format file: percobaan dengan file CSV sederhana menghasilkan pesan "ValidationException : An error occurred!", sedangkan file Excel berhasil. Mohon jelaskan struktur CSV yang benar.
-  * [TODO] Konfirmasi cara Format ditentukan otomatis (angka pada file Excel contoh terbaca sebagai Date).
-  * [TODO] Konfirmasi apakah baris data selalu ikut diimpor dan batas ukuran file.
--->

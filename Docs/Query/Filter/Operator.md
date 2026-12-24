@@ -1,12 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Query Filter Operator"
     description: Daftar operator yang dapat dipakai pada Filter dalam Query beserta fungsinya
     pageDecoration:
       tree:
         priority: 1
-    tags:
-      draft
 ---
 # Query Filter Operator
 
@@ -26,9 +24,9 @@ Operator menentukan cara nilai [[Docs/Tipe Data/Column]] dibandingkan dengan [[D
 | `<=` | [[^field|Less Than Equal]] | Nilai Column lebih kecil dari atau sama dengan Operand. | Wajib |
 | `∅` | [[^field|Is Empty]] | Column tidak memiliki nilai. | Tidak ada |
 | `!∅` | [[^field|Is Filled]] | Column memiliki nilai. | Tidak ada |
-| `[]` | [[^field|In]] | Nilai Column termasuk salah satu isi Operand. | Wajib, berupa [[Docs/Tipe Data/Array]] |
-| `%%` | [[^field|Like]] | Nilai Column memuat teks pada Operand. | Wajib, berupa teks |
-| `!%` | [[^field|Not Like]] | Nilai Column tidak memuat teks pada Operand. | Wajib, berupa teks |
+| `[]` | [[^field|In]] | Nilai Column termasuk salah satu isi Operand. | Wajib, hanya berupa [[Docs/Tipe Data/Array]] |
+| `%%` | [[^field|Like]] | Nilai Column memuat teks pada Operand. Huruf besar dan kecil dianggap sama. | Wajib, berupa teks |
+| `!%` | [[^field|Not Like]] | Nilai Column tidak memuat teks pada Operand. Huruf besar dan kecil dianggap sama. | Wajib, berupa teks |
 
 > **warning** Operator yang belum dapat digunakan
 > [[^field|Belong To]] (`3`), [[^field|Not Belong To]] (`!3`), [[^field|Have]] (`E`), [[^field|Don't Have]] (`!E`), dan [[^field|Group]] (`G`) tampil pada daftar, tetapi belum dapat digunakan. Query menampilkan pesan [[^field|Filter Operator Belong/Have Cannot Be Used Yet]].
@@ -50,6 +48,16 @@ Mulai kondisi kedua, [[^field|WHERE]] diganti dengan pilihan cara penggabungan.
 | [[^field|AND]] | Row harus memenuhi kondisi ini dan kondisi lainnya. |
 | [[^field|OR]] | Row cukup memenuhi salah satu kondisi. |
 
+Bila [[^field|AND]] dan [[^field|OR]] dipakai bersamaan, [[^field|AND]] didahulukan, lalu [[^field|OR]]. Misalnya tiga kondisi berikut:
+
+| Urutan | Penggabung | Kondisi |
+| --- | --- | --- |
+| 1 | [[^field|WHERE]] | [[^field/column|Status]] sama dengan [[^value/enumdata|Menunggu]] |
+| 2 | [[^field|OR]] | [[^field/column|Status]] sama dengan [[^value/enumdata|Diproses]] |
+| 3 | [[^field|AND]] | [[^field/column|Total]] lebih besar dari [[^value/number|150000]] |
+
+Kondisi 2 dan 3 dihitung lebih dulu. Hasilnya adalah semua pesanan berstatus [[^value/enumdata|Menunggu]], ditambah pesanan berstatus [[^value/enumdata|Diproses]] yang totalnya lebih dari [[^value/number|150000]].
+
 ## Pesan Error
 
 | Pesan | Penyebab |
@@ -65,9 +73,3 @@ Selama pesan error tampil, perubahan Query belum disimpan.
 - [[Docs/Query/Filter/Operand|Query Filter Operand]]
 - [[Docs/Query/Output/Table|Query Table Output]]
 - [[Docs/Modul Logic/Flow/Flow Block/Query/Condition/Add Table Filter|Add Table Filter Block]]
-
-<!--
-  * [TODO] Konfirmasi operator Like dan Not Like: apakah mencocokkan sebagian teks (seperti yang ditulis), dan apakah membedakan huruf besar dan kecil.
-  * [TODO] Konfirmasi operator In. Pada aplikasi v0.15, Query dengan operator In tampaknya tidak ikut tersimpan walaupun Operand sudah berisi. Bila memang belum didukung, pindahkan In ke daftar operator yang belum dapat digunakan.
-  * [TODO] Konfirmasi urutan evaluasi bila AND dan OR dipakai bersamaan.
--->

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: "Mengotomasi Variable"
     description: Penjelasan cara menghubungkan Variable Data dengan Event agar perubahan Value memicu Flow
     pageDecoration:
@@ -26,7 +26,10 @@ Variable Data baru yang ditambahkan tidak memicu Event karena Variable tidak mem
 1. Buat [[Docs/Modul Logic/Flow/Flow Block/Event/Variable Event|Variable Event]] di [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] yang akan dipicu.
 2. Buka halaman kerja [[Docs/Modul Data/Variable/Apa itu Variable|Variable]].
 3. Klik [[^button/event|Event]] pada baris Variable Data yang diinginkan, atau klik kanan pada daftar Variable ➜ [[^field|Setup Event]].
-4. Pilih Variable Event untuk peristiwa yang ingin Anda tangani, lalu simpan.
+4. Pada dialog Event, pilih Variable Event pada [[^field|Update]] dan/atau [[^field|Delete]] sesuai peristiwa yang ingin Anda tangani.
+5. Klik [[^button|Update]].
+
+Dialognya sama seperti dialog Event pada [[Docs/Modul Data/Table/Mengotomasi|Table]] dan [[Docs/Modul Data/Enum/Mengotomasi|Enum]]. Bedanya, Event pada Variable diatur untuk setiap Variable Data, bukan sekali untuk seluruh komponen. Peristiwa yang dibiarkan kosong tidak memicu Flow apa pun.
 
 > **note** Hak akses Modify Event
 > Menghubungkan Event dibatasi Function Access [[^field|Modify Event]] di Workspace. Selengkapnya lihat [[Docs/Modul Developer/Workspace/Function Access]].
@@ -41,7 +44,3 @@ Variable Data baru yang ditambahkan tidak memicu Event karena Variable tidak mem
 - [[Docs/Dasar/Apa itu Event|Apa itu Event]]
 - [[Docs/Dasar/Menghubungkan Event|Menghubungkan Event]]
 - [[Docs/Modul Logic/Flow/Flow Block/Event/Variable Event|Variable Event]]
-
-<!--
-  * [TODO] Komponen Variable tidak terlihat oleh akun yang dipakai untuk verifikasi, sehingga dialog Event Variable belum diperiksa langsung. Mohon lengkapi screenshot dialog Event pada baris Variable (event-variable.png di folder Variable) dan pastikan nama field pada dialog.
--->

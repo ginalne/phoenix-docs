@@ -21,6 +21,5 @@ Action dipakai pada field [[^field|Action]] di [[Docs/Modul Interface/Canvas/Wid
 >**note** Tipe data ini tidak memiliki format khusus.
 
 <!--
-  * [TODO] Action dan Widget Button belum ditemukan pada aplikasi v0.15. Mohon konfirmasi apakah fitur ini untuk rilis berikutnya, lalu lengkapi cara mengisi Action, pilihan aksinya, dan screenshot setelah rilis.
-  * [TODO] Konfirmasi hubungan Action dengan pemicu Pulser Event Block.
+  * [TODO] Action belum tersedia di aplikasi v0.15. Lengkapi cara mengisi Action, pilihan aksinya, dan screenshot setelah fiturnya ada. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
 -->

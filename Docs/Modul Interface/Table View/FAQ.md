@@ -13,7 +13,7 @@ Berikut adalah pertanyaan yang sering diajukan pada komponen Table View:
 > **faq**
 > **Mengapa Row yang baru saya tambahkan tidak hilang walaupun kolom filternya tidak tampil?**
 > Kolom yang menjadi syarat [[Docs/Tipe Data/Query#Filter|Filter]] terisi otomatis saat baris ditambahkan, sehingga baris tetap memenuhi kondisi [[Docs/Tipe Data/Query|Query]]. Selengkapnya lihat [[#Mengelola Row pada Data]].
-> **Mengapa muncul pesan [[^field|Query column output is not valid!]]?**
+> **Mengapa muncul pesan [[^field|Query table output is not valid!]]?**
 > Query pada Data belum diisi atau outputnya tidak valid. Pastikan Query memakai [[Docs/Tipe Data/Query#Table Output]], lalu atur di [[#Mengatur Query]].
 > **Apakah menghapus Data juga menghapus data sumber?**
 > Tidak. Menghapus Data hanya menghapus [[Docs/Tipe Data/Query]] dan konfigurasinya. Namun menghapus Row lewat [[^button/delete|Delete]] pada kolom [[^field|Action]] menghapus baris dari sumber.

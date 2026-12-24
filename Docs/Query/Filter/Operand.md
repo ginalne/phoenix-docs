@@ -1,12 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Query Filter Operand"
     description: Penjelasan nilai pembanding pada Filter dalam Query dan tipe data yang diterima setiap operator
     pageDecoration:
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Query Filter Operand
 
@@ -20,7 +18,7 @@ Isian Operand muncul setelah Anda memilih operator, dan bentuknya menyesuaikan o
 | --- | --- |
 | `==`, `!=`, `>`, `<`, `>=`, `<=` | Sama dengan tipe data Column. |
 | `%%`, `!%` | [[Docs/Tipe Data/String]], apa pun tipe data Column. |
-| `[]` | [[Docs/Tipe Data/Array]] yang isinya bertipe data sama dengan Column. |
+| `[]` | Hanya [[Docs/Tipe Data/Array]], dengan isi bertipe data sama dengan Column. |
 | `∅`, `!∅` | Tidak memerlukan Operand. Isian tidak ditampilkan. |
 
 Contoh berikut memakai Column pada Table pesanan.
@@ -42,8 +40,3 @@ Contoh berikut memakai Column pada Table pesanan.
 - [[Docs/Query/Filter/Operator|Query Filter Operator]]
 - [[Docs/Tipe Data/Query]]
 - [[Docs/Modul Logic/Flow/Flow Block/Query/Condition/Add Table Filter|Add Table Filter Block]]
-
-<!--
-  * [TODO] Konfirmasi Operand untuk operator In (lihat TODO di Query Filter Operator).
-  * [TODO] Konfirmasi apakah aturan tipe data ini sama persis pada input Operand di Add Table Filter Block.
--->

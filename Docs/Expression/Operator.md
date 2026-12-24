@@ -1,16 +1,22 @@
 ---
-    status: draft
+    status: release
     title: "Expression Operator"
-    description: Daftar operator dan fungsi yang dapat dipakai dalam Expression
+    description: Operator, konstanta, dan fungsi perhitungan yang dapat dipakai dalam Expression
     pageDecoration:
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Expression Operator
 
-Operator adalah simbol yang menghubungkan dua nilai dalam [[Docs/Tipe Data/Expression]], misalnya untuk menjumlahkan dua [[Docs/Tipe Data/Column]].
+[[Docs/Tipe Data/Expression]] ditulis seperti rumus di Excel, yaitu gabungan nilai, operator, dan fungsi perhitungan. Bedanya, Expression tidak mengenal sel seperti `A1` atau `B2:B10`. Nilainya diambil dari [[Docs/Tipe Data/Column]] pada [[Docs/Modul Data/Table/Apa itu Table|Table]] atau dari [[Docs/Modul Interface/Form/Elemen/Binding#Alias|Alias]] Elemen pada [[Docs/Modul Interface/Form/Apa itu Form|Form]].
+
+## Nilai
+
+| Nilai | Contoh | Keterangan |
+| --- | --- | --- |
+| Konstanta | `10`, `2.5` | Angka yang ditulis langsung. Gunakan titik untuk desimal. |
+| Column | `Harga` | Nilai Column pada Row yang sama. |
+| Alias | `jumlah` | Isian Elemen Form yang memiliki Alias tersebut. |
 
 ## Operator Perhitungan
 
@@ -24,25 +30,28 @@ Operator adalah simbol yang menghubungkan dua nilai dalam [[Docs/Tipe Data/Expre
 
 Operator `*`, `/`, dan `%` dihitung lebih dulu daripada `+` dan `-`. Gunakan tanda kurung untuk mengubah urutannya, misalnya `(10 + 5) * 2`.
 
-## Fungsi
+> **note** Tanda persen berbeda dengan Excel
+> Di Excel, `%` berarti persen. Di Expression, `%` menghasilkan sisa pembagian. Untuk menghitung 10 persen, tulis `Harga * 0.1`.
 
-| Fungsi | Kegunaan | Jumlah nilai |
-| --- | --- | --- |
-| `SUM` | Menjumlahkan semua nilai. | Minimal 2 |
-| `AVG` | Menghitung rata-rata semua nilai. | Minimal 2 |
-| `POW` | Memangkatkan nilai pertama dengan nilai kedua. Nilai ketiga bersifat opsional dan menjadi pembagi untuk mengambil sisa hasilnya. | 2 atau 3 |
+## Fungsi Perhitungan
+
+| Fungsi | Kegunaan | Contoh | Hasil |
+| --- | --- | --- | --- |
+| `SUM` | Menjumlahkan semua nilai. Minimal dua nilai. | `SUM(10, 5, 3)` | [[^value/number|18]] |
+| `AVG` | Menghitung rata-rata semua nilai. Minimal dua nilai. | `AVG(10, 5, 3)` | [[^value/number|6]] |
+| `POW` | Memangkatkan nilai pertama dengan nilai kedua. | `POW(2, 3)` | [[^value/number|8]] |
+
+`POW` menerima nilai ketiga yang bersifat opsional sebagai pembagi. Hasilnya menjadi sisa pembagian, misalnya `POW(2, 3, 5)` menghasilkan [[^value/number|3]].
 
 ## Hal yang Perlu Diperhatikan
 
-- Pembagian dengan nol, baik pada `/` maupun `%`, menghasilkan error.
-- Perhitungan berlaku untuk nilai [[Docs/Tipe Data/Number]], [[Docs/Tipe Data/Boolean]], dan [[Docs/Tipe Data/Complex]].
+- Pembagian dengan nol, baik pada `/` maupun `%`, tidak menghasilkan nilai.
+- Bila salah satu nilai yang dipakai kosong, hasil perhitungannya juga kosong.
+- Fungsi Excel yang bekerja pada sel atau rentang sel, seperti `VLOOKUP` dan `SUMIF`, tidak tersedia. Untuk meringkas banyak Row, gunakan [[^field|Aggregate]] pada [[Docs/Tipe Data/Query]].
+- Pada [[Docs/Modul Logic/Flow/Flow Block/Operator/Boolean/If|If Operator Block]], operator dipakai untuk membandingkan dua nilai. Contohnya ada di halaman block tersebut.
 
 ## Lihat Juga
 
 - [[Docs/Tipe Data/Expression]]
+- [[Docs/Modul Interface/Form/Elemen/State|State pada Elemen Form]]
 - [[Docs/Modul Logic/Flow/Flow Block/Operator/Boolean/If|If Operator Block]]
-
-<!--
-  * [TODO] Lengkapi daftar operator perbandingan yang diterima input Operator pada If Block dan expression pada State serta Validators di Form (misalnya "not empty"). Daftar ini tidak terlihat di antarmuka, sehingga belum dapat diverifikasi.
-  * [TODO] Operator dan fungsi di atas berasal dari penyunting Expression aplikasi v0.15. Mohon konfirmasi bahwa daftarnya sudah lengkap, dan tambahkan screenshot penyunting Expression.
--->

@@ -1,12 +1,10 @@
 ---
-    status: draft
+    status: release
     title: "Query Table Output"
     description: Penjelasan kaidah Table Output, yaitu Query yang hasilnya berupa kumpulan Row dari Table
     pageDecoration:
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Query Table Output
 
@@ -21,12 +19,15 @@ Contoh di atas menampilkan [[^field/column|Penerima]] dan [[^field/column|Pelaya
 1. Klik [[^button/nolabel/q]] untuk membuka [[^field|Query Configuration]].
 2. Pilih [[^field|Table]] sebagai jenis data, lalu pilih Table sumber.
 3. Atur Column yang ditampilkan lewat [[^button/add|Show]] atau [[^button/add|Hide]]. Lewati langkah ini bila semua Column ingin ditampilkan.
-4. Tambahkan [[^button/add|Filter]] bila hanya sebagian Row yang dibutuhkan. Lihat [[Docs/Query/Filter/Operator|Query Filter Operator]].
+4. Tambahkan [[^button/add|Group]] dan [[^button/add|Aggregate]] bila data perlu diringkas.
+5. Tambahkan [[^button/add|Filter]] bila hanya sebagian Row yang dibutuhkan. Lihat [[Docs/Query/Filter/Operator|Query Filter Operator]].
 
 | Bagian | Fungsi |
 | --- | --- |
 | [[^field|Show]] | Menampilkan hanya Column yang dipilih. |
 | [[^field|Hide]] | Menyembunyikan Column yang dipilih, Column lainnya tetap tampil. |
+| [[^field|Group]] | Mengelompokkan data berdasarkan nilai Column. |
+| [[^field|Aggregate]] | Menghitung nilai Column, misalnya jumlah (*sum*), rata-rata (*avg*), atau banyaknya data (*count*). |
 | [[^field|Filter]] | Menyaring Row berdasarkan nilai Column. |
 
 Pilih salah satu dari Show atau Hide. Setelah Show diisi, pilihan Hide tidak lagi tersedia.
@@ -40,15 +41,10 @@ Pilih salah satu dari Show atau Hide. Setelah Show diisi, pilihan Hide tidak lag
 
 ## Pesan Error
 
-Query yang belum diisi atau hasilnya bukan Row menampilkan pesan [[^field|Query column output is not valid!]] atau [[^field|Query table output is not valid!]]. Buka kembali Query Configuration dan pastikan Table sumber sudah dipilih.
+Query yang belum diisi atau hasilnya tidak sesuai kaidah Table Output menampilkan pesan [[^field|Query table output is not valid!]]. Buka kembali Query Configuration dan pastikan Table sumber sudah dipilih.
 
 ## Lihat Juga
 
 - [[Docs/Tipe Data/Query]]
 - [[Docs/Query/Filter/Operator|Query Filter Operator]]
 - [[Docs/Query/Filter/Operand|Query Filter Operand]]
-
-<!--
-  * [TODO] Konfirmasi apakah Group, Aggregate, dan join boleh dipakai pada Table Output, dan bagaimana hasilnya.
-  * [TODO] Aplikasi v0.15 menampilkan "Query column output is not valid!", sedangkan halaman lain menulis "Query table output is not valid!". Mohon pastikan teks yang benar.
--->
