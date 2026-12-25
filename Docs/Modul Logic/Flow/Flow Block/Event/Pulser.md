@@ -41,7 +41,7 @@ Pulser tidak memiliki input koneksi. Block ini memiliki satu Control berupa tomb
 | [[^output|Result]] | Output | [[Docs/Tipe Data/Boolean]] | Selalu bernilai [[^value/boolean/true]] setiap kali Pulser terpicu, lalu diteruskan ke block berikutnya. |
 
 >**note** Tombol Trigger pada Pulser adalah Control
-> Tombol [[^button/empty|Trigger]] pada Pulser adalah Control untuk memicu block. Sedangkan Trigger sebagai bagian block yang menjadi syarat eksekusi hanya berlaku pada block non-Event. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Anatomi Flow Block|Anatomi Flow Block]].
+> Tombol [[^button/empty|Trigger]] pada Pulser adalah Control untuk memicu block. Sedangkan Trigger sebagai bagian block yang menjadi syarat eksekusi hanya berlaku pada block non-Event. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Trigger|Antarmuka Flow Block]].
 
 ## Menggunakan Pulser
 

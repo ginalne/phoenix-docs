@@ -1,7 +1,7 @@
 ---
     status: release
     title: "Menambahkan Flow Block"
-    description: 
+    description: Langkah menambahkan Flow Block ke Blueprint pada halaman kerja Flow.
     pageDecoration:
       tree:
         priority: 9

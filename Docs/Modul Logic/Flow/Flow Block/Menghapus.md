@@ -1,7 +1,7 @@
 ---
     status: release
     title: "Menghapus Flow Block"
-    description: 
+    description: Langkah menghapus Flow Block dari Blueprint beserta dampaknya terhadap koneksi.
     pageDecoration:
       tree:
         priority: 8

@@ -40,7 +40,7 @@ flowchart TB
 | 1 | [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event|Table Row Event]] | Dihubungkan ke Daftar Pesanan melalui tombol pada Table, lalu terpicu ketika baris pesanan berubah. | Data baris pesanan masuk ke Flow. |
 | 2 | [[Docs/Modul Logic/Flow/Flow Block/Operator/Table/TableRow Parse|TableRow Parse]] | Mengurai baris menjadi nilai per kolom: nomor pesanan, pelanggan, status, dan total. | Setiap nilai kolom siap dipakai block berikutnya. |
 | 3 | [[Docs/Modul Logic/Flow/Flow Block/Operator/Boolean/If|If]] | Memeriksa apakah status pesanan adalah Siap Dikirim. | Hanya perubahan yang relevan yang dilanjutkan. |
-| 4 | [[Docs/Modul Logic/Flow/Flow Block/Modula/AI/OpenAI]] | Menyusun pesan pemberitahuan yang ramah dari data pesanan. | Teks pesan siap kirim. |
+| 4 | [[Docs/Modul Logic/Flow/Flow Block/Modular/AI/OpenAI 4]] | Menyusun pesan pemberitahuan yang ramah dari data pesanan. | Teks pesan siap kirim. |
 | 5 | [[Docs/Modul Logic/Flow/Flow Block/Operator/Object/Stringify|Stringify]] | Mengubah data pesanan dan pesan menjadi teks yang siap dikirim. | Muatan data (*payload*) siap dikirim. |
 | 6 | [[Docs/Modul Logic/Flow/Flow Block/Modular/API/HTTP Request|HTTP Request]] | Mengirim muatan data ke aplikasi logistik atau aplikasi pesan. | Sistem lain menerima pesanan. |
 | 7 | [[Docs/Modul Logic/Flow/Flow Block/Error/Error Message|Error Message]] | Menampilkan pesan kesalahan bila pengiriman gagal. | Kegagalan terlihat dan dapat ditelusuri di [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]]. |

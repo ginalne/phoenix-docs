@@ -3,7 +3,6 @@
     title: Node Parse Operator Block
     description: Mengubah Node menjadi Object dan Text dengan atribut parent dan children sesuai kedalaman pada Flow Block Operator Node Parse.
     pageDecoration:
-      icon: x
       tree:
         priority: 0
 ---

@@ -7,7 +7,6 @@
         priority: 12
     tags: 
       flowblock-category
-      draft
 ---
 # Flow Block Query
 
@@ -34,8 +33,8 @@ Phoenix menyediakan dua Flow Block Query. Setiap block memiliki fungsi yang unik
 
 | Kebutuhan Anda | Block yang dipilih |
 | --- | --- |
-| Menyusun bagian kondisi [[Docs/Tipe Data/Query|Query]] dari data yang mengalir di Flow. | [[Docs/Modul Logic/Flow/Flow Block/Query/Condition|Condition Query Block]] |
-| Menjalankan [[Docs/Tipe Data/Query|Query]] dan memakai hasilnya di alur. | [[Docs/Modul Logic/Flow/Flow Block/Query/Execute|Execute Query Block]] |
+| Menyusun bagian kondisi [[Docs/Tipe Data/Query|Query]] dari data yang mengalir di Flow. | [[Docs/Modul Logic/Flow/Flow Block/Query/Condition/Add Table Filter|Add Table Filter Block]] |
+| Menjalankan [[Docs/Tipe Data/Query|Query]] dan memakai hasilnya di alur. | [[Docs/Modul Logic/Flow/Flow Block/Query/Execute/Table Output|Table Output Block]] |
 
 ## Lihat Juga
 

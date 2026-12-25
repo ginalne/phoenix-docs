@@ -1,7 +1,7 @@
 ---
     status: release
     title: "Menghubungkan Flow Block"
-    description: 
+    description: Langkah menghubungkan output sebuah Flow Block ke input Flow Block lain.
     pageDecoration:
       tree:
         priority: 7

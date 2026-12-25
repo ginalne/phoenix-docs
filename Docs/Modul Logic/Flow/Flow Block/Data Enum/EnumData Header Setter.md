@@ -39,9 +39,9 @@ EnumData Header Setter memiliki tiga input di sisi kiri dan dua output di sisi k
 
 Saat dieksekusi, EnumData Header Setter memeriksa input secara berurutan sebelum mengubah EnumData:
 
-1. Block memeriksa [[^field|Name]]. Bila sudah digunakan EnumData lain di Enum yang sama, perubahan dihentikan dan [[^output|Name Conflict]] bernilai [[^value/boolean/true]]. [[^field|Value]] tidak diperiksa.
-2. Bila [[^field|Enum]], [[^field|Name]], [[^field|Selectable]] dibiarkan kosong, block tidak dapat dijalankan.
-4. Bila kedua pemeriksaan lolos, seluruh atribut EnumData diganti dengan nilai pada input, lalu output [[^output|Pass]] meneruskan EnumData tersebut.
+1. Bila [[^field|EnumData]] atau [[^field|Name]] dibiarkan kosong, block tidak dapat dijalankan dan berstatus [[^flowstate/Fatal Error]].
+2. Block memeriksa [[^field|Name]]. Bila sudah digunakan EnumData lain di Enum yang sama, perubahan dihentikan dan [[^output|Name Conflict]] bernilai [[^value/boolean/true]].
+3. Bila tidak ada konflik, [[^field|Name]] dan [[^field|Description]] pada EnumData diganti dengan nilai pada input, lalu output [[^output|Pass]] meneruskan EnumData tersebut.
 
 Aturan [[^field|Name]] sama dengan [[Docs/Modul Logic/Flow/Flow Block/Data Enum/Add EnumData|Add EnumData Block]]: dianggap sama bila sama persis, membedakan huruf besar dan kecil, menerima karakter simbol, dan di-*trim* saat disimpan.
 
@@ -82,3 +82,8 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Getter|EnumData Getter Block]]
 - [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]
 - [[Docs/Tipe Data/EnumData]]
+
+<!--
+  * [TODO] Block ini belum ada di aplikasi v0.15. Tambahkan screenshot `enumdata-header-setter-block-flow.png` di folder Data Enum dan cocokkan label input serta output sebelum dirilis. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

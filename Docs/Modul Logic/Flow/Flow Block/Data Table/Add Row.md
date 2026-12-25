@@ -2,8 +2,6 @@
     status: release
     title: Add Row Block
     description: Flow Block Data Table untuk menambahkan Row baru yang masih kosong ke sebuah Table.
-    tags:
-      draft
 ---
 # Add Row Block
 
@@ -67,5 +65,5 @@ Status  [[^flowstate/Fatal Error]] akan menghasilkan error yang pesannya tampil 
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Delete Row|Delete Row Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Row|Table Row Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/TableData Setter|TableData Setter Block]]
-- [[Docs/Modul Data/Table/Apa itu Table#Mengelola Data Table|Mengelola Data Table]]
+- [[Docs/Modul Data/Table/Antarmuka|Antarmuka Table]]
 

@@ -1,5 +1,5 @@
 ---
-    status: draft
+    status: release
     title: Flow Block Data Enum
     description: Pengenalan kelompok Flow Block Data Enum, block untuk menambah, membaca, mengubah, dan menghapus EnumData lewat logika Flow.
     pageDecoration:
@@ -7,7 +7,6 @@
         priority: 10
     tags:
       flowblock-category
-      draft
 ---
 # Flow Block Data Enum
 
@@ -24,8 +23,8 @@ Block Data Enum umumnya berada di tengah atau di ujung alur. Alur menerima pemic
 >**note** Perubahan data oleh Flow tidak memicu Flow kembali
 > Aksi menambahkan, mengubah, atau menghapus [[Docs/Tipe Data/EnumData]] yang dilakukan oleh block Data Enum tidak memicu [[Docs/Modul Logic/Flow/Flow Block/Event/Enum Data Event|Enum Data Event Block]]. Perubahan dari sumber lain, seperti pengisian manual di halaman kerja Enum, Import, atau Upload, tetap memicu Event.
 
->**warning** Menambahkan EnumData pada Enum dengan Strict On Selected
-> Enum yang memakai [[Docs/Modul Data/Enum/Konfigurasi Tegas|Strict On Selected]] memiliki aturan tambahan untuk EnumData. Pastikan [[Docs/Tipe Data/EnumData]] yang ditambahkan oleh [[Docs/Modul Logic/Flow/Flow Block/Data Enum/Add EnumData|Add EnumData Block]] sesuai dengan konfigurasi tersebut.
+>**note** Strict On Selected tidak membatasi Flow
+> [[Docs/Modul Logic/Flow/Flow Block/Data Enum/Add EnumData|Add EnumData Block]] tetap dapat menambahkan [[Docs/Tipe Data/EnumData]] ke Enum dengan konfigurasi [[Docs/Modul Data/Enum/Strict On Field|Strict On Selected]] apa pun.
 
 >**warning** Menghapus EnumData lewat Flow
 > [[Docs/Modul Logic/Flow/Flow Block/Data Enum/Delete EnumData|Delete EnumData Block]] menghapus [[Docs/Tipe Data/EnumData]] dari [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]. Pastikan EnumData yang dihapus tidak lagi dipakai komponen lain, karena komponen yang masih memakainya dapat terdampak.
@@ -54,9 +53,6 @@ Phoenix menyediakan tujuh Flow Block Data Enum. Selengkapnya tentang komponennya
 | Membaca atribut [[Docs/Tipe Data/EnumData]] seperti [[^field|Name]], [[^field|Description]], [[^field|Value]], dan [[^field|Selectable]]. | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData|EnumData Block]] |
 | Mengambil [[Docs/Tipe Data/EnumData]] dari sebuah Enum berdasarkan [[^field|Name]]. | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Getter|EnumData Getter Block]] |
 | Mengubah seluruh atribut [[Docs/Tipe Data/EnumData]]. | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Setter|EnumData Setter Block]] |
-| Mengubah atribut [[^field|Value]] di [[Docs/Tipe Data/EnumData]]. | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Value Setter|EnumData Value Setter Block]] |
-| Mengubah atribut header [[Docs/Tipe Data/EnumData]] yaitu [[^field|Name]] dan [[^field|Description]] . | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Header Setter|EnumData Header Setter Block]] |
-| Mengubah atribut [[^field|Selectable]] di [[^field|Selectable]] | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Selectable Setter|EnumData Selectable Setter Block]] |
 | Memakai [[^field|Value]] [[Docs/Tipe Data/EnumData]] sebagai nilai pada block lain. | [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Value|EnumData Value Block]] |
 
 ## Lihat Juga
@@ -65,3 +61,8 @@ Phoenix menyediakan tujuh Flow Block Data Enum. Selengkapnya tentang komponennya
 - [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]
 - [[Docs/Modul Data/Enum/Mengotomasi|Mengotomasi Enum]]
 - [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]]
+
+<!--
+  * [TODO] EnumData Value Setter, EnumData Header Setter, dan EnumData Selectable Setter belum ada di aplikasi v0.15, jadi belum dicantumkan di [[#Jenis Flow Block Data Enum]] dan [[#Memilih Flow Block Data Enum]]. Tambahkan ketiganya setelah tersedia. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

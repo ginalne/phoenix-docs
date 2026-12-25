@@ -5,6 +5,8 @@
     pageDecoration:
       tree:
         priority: 5
+    tags:
+      draft
 ---
 # Menghubungkan AI ke Workspace
 

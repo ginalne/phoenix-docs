@@ -3,11 +3,8 @@
     title: Delay Block
     description: Flow Block untuk menunda aliran selama waktu yang ditentukan pada komponen Flow.
     pageDecoration:
-      icon: x
       tree:
         priority: 1
-    tags:
-      draft
 ---
 # Delay Block
 

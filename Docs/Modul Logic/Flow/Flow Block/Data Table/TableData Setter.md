@@ -1,9 +1,7 @@
 ---
-    status: draft
+    status: release
     title: TableData Setter Block
     description: Flow Block Data Table untuk mengubah satu nilai TableData berdasarkan Column dan Row.
-    tags:
-      draft
 ---
 
 # TableData Setter Block
@@ -83,7 +81,7 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 
 ## Praktik Terbaik
 
-- **Tentukan tipe data Value sesuai Column.** Cek tipe data Column di [[Docs/Modul Data/Table/Apa itu Table#Mengelola Data Table|Mengelola Data Table]] sebelum memilih tipe pada [[^field|Change Type]].
+- **Tentukan tipe data Value sesuai Column.** Cek tipe data Column di [[Docs/Modul Data/Table/Antarmuka|Antarmuka Table]] sebelum memilih tipe pada [[^field|Change Type]].
 - **Sambungkan penanganan langsung ke Value Conflict.** [[^output|Pass]] dan [[^output|Value Conflict]] hanya meneruskan aliran pada kasusnya masing-masing, sehingga block yang terhubung hanya berjalan pada kasus tersebut.
 - **Gunakan satu Setter untuk satu kolom.** Untuk mengisi beberapa Column pada Row yang sama, pakai beberapa TableData Setter Block, misalnya setelah [[Docs/Modul Logic/Flow/Flow Block/Data Table/Add Row|Add Row Block]].
 
@@ -100,4 +98,8 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Add Row|Add Row Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Column|Table Column Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Row|Table Row Block]]
+
+<!--
+  * [TODO] Ganti screenshot dengan yang menampilkan output Value Conflict.
+-->
 

@@ -2,8 +2,6 @@
     status: release
     title: Delete Variable
     description: Flow Block untuk menghapus Variable Data yang ditunjuk, dengan opsi hapus paksa.
-    tags:
-      draft
 ---
 # Delete Variable
 

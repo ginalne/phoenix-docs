@@ -91,7 +91,7 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - Satu eksekusi hanya menambahkan satu EnumData.
 - Pemeriksaan berurutan dari [[^field|Name]] lalu [[^field|Value]], sehingga hanya satu output konflik yang keluar dalam satu eksekusi.
 - Output [[^output|Name Conflict]] dan [[^output|Value Conflict]] hanya keluar bernilai [[^value/boolean/true]] saat konflik terjadi. Bila tidak ada konflik, tidak ada output.
-- Penambahan lewat block ini tidak mengikuti [[Docs/Modul Data/Enum/Konfigurasi Tegas|Strict On Selected]], karena aturan tersebut hanya berlaku saat EnumData dipilih pada field atau komponen data.
+- Penambahan lewat block ini tidak mengikuti [[Docs/Modul Data/Enum/Strict On Field|Strict On Selected]], karena aturan tersebut hanya berlaku saat EnumData dipilih pada field atau komponen data.
 
 ## Lihat Juga
 

@@ -3,7 +3,6 @@
     title: OpenAI 4 Block
     description: Flow Block untuk mengirim permintaan ke OpenAI dan menerima hasilnya berupa teks atau fungsi pada komponen Flow.
     pageDecoration:
-      icon: x
       tree:
         priority: 1
 ---

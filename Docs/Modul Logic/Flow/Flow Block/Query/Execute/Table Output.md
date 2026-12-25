@@ -79,3 +79,8 @@ Status [[^flowstate/Fatal Error]] akan menghasilkan error yang pesannya tampil d
 - [[Docs/Query/Output/Table|Table Output]]
 - [[Docs/Tipe Data/Row]]
 - [[Docs/Modul Logic/Flow/Flow Activity]]
+
+<!--
+  * [TODO] Block ini belum ada di aplikasi v0.15, yang tersedia adalah Table Get Id. Rilis halaman setelah block tersedia. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

@@ -2,8 +2,6 @@
     status: release
     title: TableData Getter Block
     description: Flow Block Data Table untuk mengambil nilai TableData berdasarkan Column dan Row.
-    tags:
-      draft
 ---
 
 # TableData Getter Block
@@ -81,5 +79,5 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/TableData Setter|TableData Setter Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Column|Table Column Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Row|Table Row Block]]
-- [[Docs/Modul Data/Table/Apa itu Table#Mengelola Data Table|Mengelola Data Table]]
+- [[Docs/Modul Data/Table/Antarmuka|Antarmuka Table]]
 

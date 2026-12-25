@@ -2,8 +2,6 @@
     status: release
     title: Delete Row Block
     description: Flow Block Data Table untuk menghapus Row dari Table, dengan pilihan hapus paksa untuk Row yang sudah digunakan.
-    tags:
-      draft
 ---
 # Delete Row Block
 
@@ -82,5 +80,5 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Add Row|Add Row Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Row|Table Row Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event|Table Row Event Block]]
-- [[Docs/Modul Data/Table/Apa itu Table#Mengelola Data Table|Mengelola Data Table]]
+- [[Docs/Modul Data/Table/Antarmuka|Antarmuka Table]]
 

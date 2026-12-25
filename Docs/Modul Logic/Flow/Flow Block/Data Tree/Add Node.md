@@ -1,12 +1,10 @@
 ---
-    status: draft
+    status: release
     title: Add Node Block
     description: Flow Block Data Tree yang menambahkan Node baru sebagai anak dari sebuah Node.
     pageDecoration:
       tree:
         priority: 16
-    tags:
-      draft
 ---
 # Add Node Block
 
@@ -79,4 +77,8 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Assign Node|Assign Node Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Node Setter|Node Setter Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Delete Node|Delete Node Block]]
+
+<!--
+  * [TODO] Ganti screenshot dengan yang menampilkan output Name Conflict dan Order Conflict.
+-->
 

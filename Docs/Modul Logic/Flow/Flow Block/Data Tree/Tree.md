@@ -5,14 +5,12 @@
     pageDecoration:
       tree:
         priority: 19
-    tags:
-      draft
 ---
 # Tree Block
 
 >**note** Tree Block merupakan salah satu Flow Block pada kelompok [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Pengenalan|Flow Block Data Tree]] dalam komponen [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] di Phoenix.
 
-Tree Block adalah Flow Block yang menerima sebuah [[Docs/Tipe Data/Tree]] lalu mengeluarkan atribut Tree tersebut, yaitu Name, Description, dan [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Merger Mode]]. Gunakan block ini bila Flow membutuhkan informasi sebuah [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], misalnya untuk menampilkan nama Tree pada pesan atau memeriksa apakah Tree bersifat merger sebelum menambahkan Node.
+Tree Block adalah Flow Block yang menerima sebuah [[Docs/Tipe Data/Tree]] lalu mengeluarkan atribut Tree tersebut, yaitu Name, Description, dan [[Docs/Modul Data/Tree/Merger Mode|Merger Mode]]. Gunakan block ini bila Flow membutuhkan informasi sebuah [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], misalnya untuk menampilkan nama Tree pada pesan atau memeriksa apakah Tree bersifat merger sebelum menambahkan Node.
 
 ![[Docs/Modul Logic/Flow/Flow Block/Data Tree/tree-block-flow.png|Tree Block pada Blueprint Flow]]
 ## Input dan Output
@@ -32,7 +30,7 @@ Tree Block memiliki 1 input di sisi kiri, 4 output di sisi kanan dan tidak memil
 | [[^output|Pass]] | [[Docs/Tipe Data/Tree]] | Meneruskan Tree yang diinput. |
 | [[^output|Name]] | [[Docs/Tipe Data/String]] | Name Tree. |
 | [[^output|Desc]] | [[Docs/Tipe Data/Text]] | Description Tree. Tetap meneruskan aliran bernilai [[^value/empty]] bila Description kosong. |
-| [[^output|Merger Mode]] | [[Docs/Tipe Data/Boolean]] | [[^value/boolean/true]] bila Tree bersifat merger, [[^value/boolean/false]] bila tidak. Selengkapnya lihat [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Merger Mode]]. |
+| [[^output|Merger Mode]] | [[Docs/Tipe Data/Boolean]] | [[^value/boolean/true]] bila Tree bersifat merger, [[^value/boolean/false]] bila tidak. Selengkapnya lihat [[Docs/Modul Data/Tree/Merger Mode|Merger Mode]]. |
 
 Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Output|aturan Output Flow Block]].
 

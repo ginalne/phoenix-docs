@@ -2,6 +2,8 @@
     status: draft
     title: "Format Data : Last Name"
     description: Format Data untuk menyimpan nama belakang
+    tags:
+      draft
 ---
 # Format Data : Last Name
 

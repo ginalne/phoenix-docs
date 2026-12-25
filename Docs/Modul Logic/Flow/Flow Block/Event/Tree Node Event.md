@@ -38,7 +38,7 @@ flowchart LR
 > Menyimpan Node tanpa ada perubahan tidak memicu Tree Node Event. Aksi create, update, atau delete pada Node yang dilakukan oleh Flow juga tidak memicu Flow kembali.
 
 >**note** Satu perubahan dapat memicu Event di beberapa Tree
-> Jika beberapa Tree Merger mengkloning Node yang saling terhubung dan tidak berstatus read only, perubahan pada satu Node dapat menghasilkan Event pada masing-masing Tree. Selengkapnya lihat [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Konfigurasi Merger Mode]].
+> Jika beberapa Tree Merger mengkloning Node yang saling terhubung dan tidak berstatus read only, perubahan pada satu Node dapat menghasilkan Event pada masing-masing Tree. Selengkapnya lihat [[Docs/Modul Data/Tree/Merger Mode|Konfigurasi Merger Mode]].
 
 ## Control dan Output
 

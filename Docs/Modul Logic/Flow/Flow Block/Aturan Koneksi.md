@@ -1,20 +1,20 @@
 ---
     status: release
     title: "Aturan Koneksi"
-    description: 
+    description: Aturan jumlah koneksi dan kecocokan tipe data antara Output, Input, dan Trigger pada Flow Block.
     pageDecoration:
       tree:
         priority: 5
 ---
 # Aturan Koneksi
 
-Koneksi menghubungkan [[#Output]] sebuah block ke [[#Input]] atau [[#Trigger]] block lain. Jumlah koneksi yang diizinkan berbeda untuk setiap bagian:
+Koneksi menghubungkan [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Output|Output]] sebuah block ke [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Input|Input]] atau [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Trigger|Trigger]] block lain. Jumlah koneksi yang diizinkan berbeda untuk setiap bagian:
 
 | Bagian | Jumlah koneksi |
 | --- | --- |
-| [[#Output]] | Hanya terhubung dengan satu Input atau Trigger block lain |
-| [[#Input]] | Dapat menerima koneksi sebanyak mungkin |
-| [[#Trigger]] | Dapat menerima koneksi sebanyak mungkin |
+| [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Output|Output]] | Hanya terhubung dengan satu Input atau Trigger block lain |
+| [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Input|Input]] | Dapat menerima koneksi sebanyak mungkin |
+| [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Trigger|Trigger]] | Dapat menerima koneksi sebanyak mungkin |
 
 Setiap koneksi harus memiliki tipe data yang cocok antara Output dan Input. Output dapat menghasilkan beberapa kemungkinan tipe data, dan Input yang lebih ketat tetap dapat menerimanya. Namun, jika data yang mengalir ternyata tidak cocok, error akan muncul di [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]].
 
