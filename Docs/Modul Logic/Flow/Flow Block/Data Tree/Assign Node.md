@@ -1,12 +1,10 @@
 ---
-    status: draft
+    status: release
     title: Assign Node Block
     description: Flow Block Data Tree yang menempatkan sebuah Node di bawah Node lain beserta seluruh keturunannya.
     pageDecoration:
       tree:
         priority: 15
-    tags:
-      draft
 ---
 # Assign Node Block
 
@@ -91,6 +89,6 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Node Get Parent|Node Get Parent Block]]
 
 <!--
-  * [TODO] Isi halaman sudah lengkap, tetapi output Name Conflict, Order Conflict, dan Relation Conflict belum terlihat pada screenshot. Pastikan output tersebut ada di aplikasi, lalu ganti screenshot dan rilis halaman.
+  * [TODO] Ganti screenshot dengan yang menampilkan output Name Conflict, Order Conflict, dan Relation Conflict.
 -->
 

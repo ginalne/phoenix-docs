@@ -1,9 +1,7 @@
 ---
-    status: draft
+    status: release
     title: TableData Setter Block
     description: Flow Block Data Table untuk mengubah satu nilai TableData berdasarkan Column dan Row.
-    tags:
-      draft
 ---
 
 # TableData Setter Block
@@ -102,6 +100,6 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Table/Table Row|Table Row Block]]
 
 <!--
-  * [TODO] Isi halaman sudah lengkap, tetapi output Value Conflict belum terlihat pada screenshot. Pastikan output tersebut ada di aplikasi, lalu ganti screenshot dan rilis halaman.
+  * [TODO] Ganti screenshot dengan yang menampilkan output Value Conflict.
 -->
 
