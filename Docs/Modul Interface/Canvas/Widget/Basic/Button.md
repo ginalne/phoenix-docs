@@ -39,7 +39,7 @@ Mengubah ukuran, *padding*, dan *margin* pada widget dilakukan lewat Layout Pane
 | Fungsi | Penjelasan |
 | --- | --- |
 | Memicu Flow | Menekan tombol menjalankan [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui Flow Block [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]]. |
-| Membuka komponen | Menekan tombol membuka komponen apa pun. Tombol dapat membuka [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] dengan [[Docs/Modul Interface/Canvas/Apa itu Canvas#Binding Canvas\|Binding]] sebagai parameter. |
+| Membuka komponen | Menekan tombol membuka komponen apa pun. Tombol dapat membuka [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] dengan nilai [[Docs/Modul Interface/Canvas/Parameter|Parameter]] tertentu. |
 
 >**warning** Button pada Canvas yang dipublikasikan dapat ditekan publik
 > Jika Canvas dipublikasikan dengan Status [[^value/radio|Active]], siapa pun yang memiliki tautan dapat menekan widget Button. Pastikan Flow atau komponen yang dipicu aman dijalankan oleh publik.
@@ -67,7 +67,7 @@ Langkah menghapus Widget Button sama dengan menghapus widget lain. Lihat [[Docs/
 > **Flow Block apa yang menerima pemicu dari Button?**
 > Flow Block Event yang menerima pemicu dari Button adalah [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]].
 > **Komponen apa saja yang dapat dibuka oleh Button?**
-> Semua komponen. Tombol juga dapat membuka Canvas dengan [[Docs/Modul Interface/Canvas/Apa itu Canvas#Binding Canvas|Binding]] sebagai parameter.
+> Semua komponen. Tombol juga dapat membuka Canvas dengan nilai [[Docs/Modul Interface/Canvas/Parameter|Parameter]] tertentu.
 > **Apakah Button dapat ditekan oleh publik?**
 > Ya, bila Canvas dipublikasikan dengan Status [[^value/radio|Active]]. Pastikan Flow atau komponen yang dipicu aman dijalankan publik.
 > **Apakah menghapus widget menghapus Flow yang dipicunya?**

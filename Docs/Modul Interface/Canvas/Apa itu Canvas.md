@@ -16,7 +16,7 @@
 
 Canvas adalah komponen yang dapat digunakan untuk menyusun, menghubungkan, dan memetakan data atau presentasi secara visual.
 
-Canvas memberi fleksibilitas untuk membuat diagram, tabel, maupun proyeksi tanpa dibatasi struktur baris dan kolom. Anda menyusun tampilan dari [[#Widget Canvas|widget]] yang mengambil data lewat [[Docs/Tipe Data/Query]], menghubungkannya dengan [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] atau komponen lain melalui tombol, lalu membagikannya sebagai tautan [[#Mempublikasikan Canvas|publish]]. Dengan [[#Binding Canvas|Binding]], satu desain Canvas dapat dipakai ulang untuk data yang berbeda.
+Canvas memberi fleksibilitas untuk membuat diagram, tabel, maupun proyeksi tanpa dibatasi struktur baris dan kolom. Anda menyusun tampilan dari [[#Widget Canvas|widget]] yang mengambil data lewat [[Docs/Tipe Data/Query]], menghubungkannya dengan [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] atau komponen lain melalui tombol, lalu membagikannya sebagai tautan [[#Mempublikasikan Canvas|publish]]. Dengan [[Docs/Modul Interface/Canvas/Parameter|Parameter]], satu desain Canvas dapat dipakai ulang untuk data yang berbeda.
 
 ## Mengapa Menggunakan Canvas?
 
@@ -24,7 +24,7 @@ Canvas memberi fleksibilitas untuk membuat diagram, tabel, maupun proyeksi tanpa
 - **Banyak jenis tampilan dalam satu halaman.** Teks, grafik, tabel, kanban, gantt, timeline, gallery, dan space dapat dikombinasikan dalam satu Canvas.
 - **Mulai lebih cepat dengan Template.** [[#Template Canvas|Template]] menggabungkan banyak widget yang sudah didesain dan siap dipakai.
 - **Terhubung dengan logika.** Widget Button dapat memicu [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] atau membuka komponen lain.
-- **Satu desain untuk banyak data.** [[#Binding Canvas|Binding]] membuat tampilan yang sama menyesuaikan inCanvasasinya dengan nilai parameter yang berbeda.
+- **Satu desain untuk banyak data.** [[Docs/Modul Interface/Canvas/Parameter|Parameter]] membuat tampilan yang sama menyesuaikan informasinya dengan nilai yang berbeda.
 - **Mudah dibagikan.** Canvas dapat dipublikasikan dan dibuka melalui satu tautan.
 - **Data sumber tetap aman.** Menghapus Canvas hanya menghapus template dan propertinya, bukan data sumber.
 
@@ -38,7 +38,8 @@ Canvas memberi fleksibilitas untuk membuat diagram, tabel, maupun proyeksi tanpa
 | [[#Header Toolbar dan Design Toolbar|Header Toolbar]]        | Bilah pintasan aksi widget yang tampil ketika widget dipilih pada Edit Mode.                                                     |
 | [[#Header Toolbar dan Design Toolbar|Design Toolbar]]        | Panel pengaturan tata letak dan tampilan widget yang tampil ketika widget dipilih pada Edit Mode.                                |
 | [[#Mode View dan Edit|View Mode dan Edit Mode]]              | Dua mode Canvas. View Mode bersifat read only, Edit Mode untuk menyusun dan mengubah isi Canvas.                                 |
-| [[#Binding Canvas|Binding]]                                  | Parameter Canvas yang dapat dipakai dalam Query widget dan memiliki nilai bawaan.                                                |
+| [[Docs/Modul Interface/Canvas/Parameter|Parameter]] | Nilai pada Canvas yang dapat diganti dan memiliki nilai bawaan. |
+| [[Docs/Modul Interface/Canvas/Binding|Binding]] | Pengikatan Parameter ke Query pada widget. |
 | [[#Mempublikasikan Canvas|Publish]]                          | Konfigurasi untuk mengubah Canvas menjadi tautan yang dipublikasikan.                                                            |
 | [[Docs/Tipe Data/Query]]                                      | Tipe Data yang dipakai widget untuk mengambil dan menyaring data sumber.                                                         |
 
@@ -52,8 +53,9 @@ Berikut adalah halaman yang menjelaskan cara untuk mengelolanya:
 1. [[Docs/Modul Interface/Canvas/Membuat Baru]] Canvas dalam halaman kerja.
 2. [[Docs/Modul Interface/Canvas/Mengubah]] Atribut Canvas seperti [[^field|Name]], [[^field|Description]], atau [[^field|Filter]].
 3. [[Docs/Modul Interface/Canvas/Menghapus]] Canvas.
-4. [[Docs/Modul Interface/Canvas/Binding|Memahami Binding]] dalam Canvas.
-5. [[Docs/Modul Data/Table/Mempublikasi]]: mengatur publikasi Table.
+4. [[Docs/Modul Interface/Canvas/Parameter|Menyiapkan Parameter]] pada Canvas.
+5. [[Docs/Modul Interface/Canvas/Binding|Mengikat Parameter]] ke Query pada widget.
+6. [[Docs/Modul Data/Table/Mempublikasi]]: mengatur publikasi Table.
 
 ## Antarmuka
 
@@ -70,7 +72,7 @@ Penjelasan tentang pengelolaan Hak Akses dalam komponen Canvas lihat selengkapny
 ## Praktik Terbaik
 
 - **Pisahkan tampilan dan data.** Gunakan Canvas untuk menyajikan data, dan kelola Row di [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
-- **Manfaatkan [[#Binding Canvas|Binding]] untuk mendesain sekali.** Satu Canvas dengan Binding dapat dipakai untuk banyak data. Isi [[^field|Default Value]] agar Canvas tidak kosong saat dibuka tanpa parameter.
+- **Manfaatkan [[Docs/Modul Interface/Canvas/Parameter|Parameter]] untuk mendesain sekali.** Satu Canvas dengan Parameter dapat dipakai untuk banyak data. Isi [[^field|Default Value]] agar Canvas tidak kosong saat dibuka tanpa nilai Parameter.
 - **Mulai dari [[#Template Canvas|Template]].** Gunakan Template siap pakai lalu sesuaikan widget-nya agar desain lebih cepat selesai.
 - **Pastikan perubahan tersimpan.** Tunggu sekitar 3 detik atau klik [[^button/save|Save]] sebelum meninggalkan halaman, terutama setelah mengubah banyak widget.
 - **Periksa [[^field|Status]] sebelum membagikan [[^field|Link]].** Pastikan Status sudah [[^value/radio|Active]] sebelum tautan dibagikan.
@@ -85,7 +87,7 @@ Penjelasan tentang pengelolaan Hak Akses dalam komponen Canvas lihat selengkapny
 - Widget yang menyerupai komponen Interface lain bersifat lite. Query diatur melalui [[^button/nolabel/q]], sedangkan isinya (data hasil [[Docs/Tipe Data/Query|Query]]) tidak dapat dimanipulasi dari Canvas.
 - Canvas hanya memiliki satu jenis [[#Layout Canvas|Layout]], yang dapat ditumpuk di dalam Layout lain. Tipe horizontal atau vertical dapat diubah dengan toggle pada header toolbar.
 - Panel tata letak pada [[#Header Toolbar dan Design Toolbar|design toolbar]] sama di semua widget, sedangkan header toolbar dan panel tampilan bersifat unik untuk setiap widget.
-- Nama [[#Binding Canvas|Binding]] harus unik dan dipakai dalam Query widget. [[^field|Header]] bernilai N/A bila Canvasat tidak membutuhkannya.
+- Nama [[Docs/Modul Interface/Canvas/Parameter|Parameter]] harus unik. Parameter baru berpengaruh setelah diikat ke Query widget lewat [[Docs/Modul Interface/Canvas/Binding|Binding]]. [[^field|Header]] bernilai N/A bila Format tidak membutuhkannya.
 - [[^button/refresh|Refresh]] tidak dapat dilakukan ketika Canvas sedang menyimpan perubahan.
 - Tautan [[#Mempublikasikan Canvas|Publish]] yang Active dapat dibuka publik dalam View Mode, termasuk menekan widget Button.
 - Menghapus Canvas hanya menghapus template dan properti termasuk Query. Data sumber tetap aman, tetapi tautan yang sudah dibagikan melalui [[#Mempublikasikan Canvas|Publish]] menjadi tidak valid.
@@ -97,6 +99,6 @@ Penjelasan tentang pengelolaan Hak Akses dalam komponen Canvas lihat selengkapny
 - Halaman kerja memiliki bilah navigasi ([[^button/edit|Edit]], [[^button/publish|Publish]], toggle [[^field|mode]], [[^button/save|Save]], [[^button/refresh|Refresh]]) dan area kerja. Lihat [[#Antarmuka Canvas]].
 - [[#Mode View dan Edit|View Mode]] bersifat read only. Untuk berpindah ke Edit Mode, salah satu Data Access Canvas (Add, Update, atau Delete) harus [[^value/boolean/allow]]. Perubahan tersimpan manual atau otomatis sekitar 3 detik.
 - Bangun Canvas dengan menambahkan [[#Layout Canvas|Layout]], [[#Widget Canvas|widget]], atau [[#Template Canvas|Template]], lalu atur melalui [[#Header Toolbar dan Design Toolbar|header toolbar dan design toolbar]] yang muncul saat widget dipilih.
-- Gunakan [[#Binding Canvas|Binding]] agar satu desain dapat menampilkan data yang berbeda, dan [[#Mempublikasikan Canvas|Publish]] untuk membagikan Canvas lewat [[^field|Link]] yang dapat dibuka publik dalam View Mode.
+- Gunakan [[Docs/Modul Interface/Canvas/Parameter|Parameter]] agar satu desain dapat menampilkan data yang berbeda, dan [[#Mempublikasikan Canvas|Publish]] untuk membagikan Canvas lewat [[^field|Link]] yang dapat dibuka publik dalam View Mode.
 - Hati-hati: Button pada Canvas publik dapat ditekan siapa saja, dan menghapus Canvas membuat tautan yang sudah dibagikan tidak valid (data sumber aman).
 

@@ -16,7 +16,8 @@ flowchart LR
   Layout -->|&nbsp;berisi&nbsp;| Widget["Widget"]
   Layout -.->|&nbsp;dapat berisi&nbsp;| LayoutLain["Layout lain"]
   Widget -->|&nbsp;Query&nbsp;| Data["Data sumber<br/>(Table)"]
-  Canvas -.->|&nbsp;Binding&nbsp;| Widget
+  Canvas -.->|&nbsp;dapat memiliki&nbsp;| Parameter["Parameter"]
+  Parameter -.->|&nbsp;Binding&nbsp;| Widget
   Widget -.->|&nbsp;Button&nbsp;| Tujuan["Flow atau<br/>komponen lain"]
   Canvas -->|&nbsp;Publish&nbsp;| Link["Tautan<br/>publish"]
 ```

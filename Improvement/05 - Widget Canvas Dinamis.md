@@ -55,7 +55,9 @@ Hasil kosong di sini berbeda dari Visible di Form, yang dianggap tampil. Di Form
 >**warning** Visible bukan hak akses
 > Visible mengatur tampilan. Meskipun begitu, server tidak mengirim data widget yang tersembunyi, terutama pada Canvas publik. Untuk membatasi siapa yang boleh melihat data, tetap gunakan [[Docs/Modul Developer/Workspace/Data Access|Data Access]].
 
-### WGT-2: Parameter di Query widget
+### WGT-2: Binding Parameter ke Query widget
+
+Mengikat Parameter ke nilai di dalam Query disebut **Binding**, sesuai keputusan D1 di [[Improvement/Pengenalan#Keputusan yang Dibutuhkan]]. Penjelasan untuk pengguna ada di [[Docs/Modul Interface/Canvas/Binding]].
 
 - Saklar statis atau Expression pada nilai Filter dijelaskan di [[Improvement/02 - Query#QRY-4: Nilai dinamis]].
 - Cara tercepat: di dropdown nilai Filter, Parameter dengan tipe yang cocok tampil paling atas dengan tanda `@`. Memilihnya langsung mengubah nilai menjadi Expression, tanpa menekan saklar.
@@ -124,4 +126,4 @@ Dikerjakan bersama [[Docs/Tipe Data/Action]] dan [[Docs/Modul Interface/Canvas/W
 - [ ] Respons Canvas publik tidak memuat data widget yang tersembunyi.
 - [ ] Teks dengan tiga nilai berubah sekaligus saat Parameter berganti.
 - [ ] Widget Text lama yang memakai Data Panel tampil sama seperti sebelumnya.
-- [ ] Halaman diperbarui: [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi]], [[Docs/Modul Interface/Canvas/Widget/Basic/Text]], dan [[Docs/Modul Interface/Canvas/Contoh Penggunaan]] dengan contoh Ringkasan Pesanan.
+- [ ] Halaman diperbarui: [[Docs/Modul Interface/Canvas/Binding]], [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi]], [[Docs/Modul Interface/Canvas/Widget/Basic/Text]], dan [[Docs/Modul Interface/Canvas/Contoh Penggunaan]] dengan contoh Ringkasan Pesanan.

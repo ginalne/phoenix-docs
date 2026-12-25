@@ -1,27 +1,46 @@
 ---
     status: release
     title: "Binding dalam Canvas"
-    description: Penjelasan binding dalam komponen Canvas
+    description: Penjelasan Binding, yaitu cara mengikat Parameter Canvas ke Query pada widget
     pageDecoration:
       tree:
         priority: 0
 ---
 # Binding dalam Canvas
 
-Binding adalah parameter Canvas yang dapat dipakai dalam [[Docs/Tipe Data/Query]] pada widget. Binding dikonfigurasikan melalui tombol [[^button/setting|Binding]] yang membuka modal. Setiap Binding memiliki nilai bawaan (*default value*), dan Canvas dapat dibuka secara dinamis dengan Binding sebagai parameter.
+Binding pada Canvas adalah pengikatan [[Docs/Modul Interface/Canvas/Parameter|Parameter]] ke [[Docs/Tipe Data/Query]] pada [[Docs/Modul Interface/Canvas/Widget/Pengenalan|widget]]. Nilai di dalam Query tidak lagi ditulis tetap, tetapi mengikuti nilai Parameter. Ketika Parameter diganti, data pada widget ikut berubah.
 
-Modal Binding berisi tabel dengan kolom berikut:
+> **note** Parameter dan Binding
+> Parameter adalah nilai yang disiapkan pada Canvas. Binding adalah cara widget memakai nilai tersebut. Satu Parameter dapat diikat ke banyak widget.
 
-| Kolom                            | Fungsi                                                                                                                                                                  |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[^field|Name]]                 | Nama Binding. Harus unik.                                                                                                                                               |
-| [[^field|Format]]               | Format data Binding.                                                                                                                                                    |
-| [[^field|Header]]               | Hanya diisi pada format tertentu, mirip dengan konfigurasi [[Docs/Tipe Data/Column|Column]] pada [[Docs/Modul Data/Table/Apa itu Table|Table]]. Bernilai N/A bila Format tidak membutuhkannya. |
-| [[^field|Default Value]]        | Nilai bawaan ketika parameter tidak ditentukan.                                                                                                                         |
+## Mengikat Parameter ke Query
 
-**Memakai Binding di Query.** Pada bagian nilai di [[Docs/Tipe Data/Query]] (misalnya pada [[Docs/Tipe Data/Query#Filter|Filter]]), Anda dapat mengisinya dengan Name Binding. Ketika parameter Canvas diubah, nilai dalam Query ikut berubah.
+1. Siapkan [[Docs/Modul Interface/Canvas/Parameter|Parameter]] pada Canvas.
+2. Pindah ke [[Docs/Modul Interface/Canvas/Antarmuka#Mode View dan Edit|Edit Mode]], lalu pilih widget.
+3. Klik [[^button/nolabel/q]] untuk membuka konfigurasi Query.
+4. Pada bagian nilai, misalnya [[Docs/Query/Filter/Operand|Operand]] di [[^field|Filter]], isi dengan [[^field|Name]] Parameter.
 
-**Membuka Canvas dengan parameter.** Canvas dapat dibuka dengan parameter melalui tautan [[#Mempublikasikan Canvas|Publish]], widget Button yang sudah disiapkan, atau komponen lain yang dapat memanggil Canvas dengan parameter.
+Samakan [[^field|Format]] Parameter dengan tipe data [[Docs/Tipe Data/Column]] yang disaring agar nilainya dapat dibandingkan.
 
-Sebagai contoh, Anda membuat Canvas untuk mempresentasikan rincian satu [[Docs/Tipe Data/Row|Row]] pesanan dengan desain menarik. Binding diisi dengan nomor pesanan, lalu dipakai pada Filter Query setiap widget. Ketika nilai Binding diganti dengan nomor pesanan lain, desain yang sama menampilkan informasi pesanan tersebut.
+## Contoh
 
+| Widget | Filter pada Query | Hasil |
+| --- | --- | --- |
+| Table item pesanan | Pesanan sama dengan Parameter nomor pesanan | Hanya item dari pesanan tersebut |
+| Chart riwayat pelanggan | Pelanggan sama dengan Parameter pelanggan | Hanya riwayat pelanggan tersebut |
+
+## Perbedaan dengan Binding pada Form
+
+| Tempat | Yang diikat | Tujuannya |
+| --- | --- | --- |
+| Canvas | Nilai Query pada widget ke [[Docs/Modul Interface/Canvas/Parameter|Parameter]] | Menampilkan data sesuai nilai Parameter |
+| [[Docs/Modul Interface/Form/Elemen/Binding|Form]] | Elemen ke [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Tipe Data/Column]] | Menyimpan isian menjadi [[Docs/Tipe Data/Row]] |
+
+## Lihat Juga
+
+- [[Docs/Modul Interface/Canvas/Parameter|Parameter Canvas]]
+- [[Docs/Query/Filter/Operator|Query Filter Operator]]
+
+<!--
+  * [TODO] Binding Parameter belum tersedia di aplikasi v0.15. Setelah rilis, cocokkan langkahnya dan tambahkan screenshot. Rancangannya ada di [[Improvement/05 - Widget Canvas Dinamis]].
+-->

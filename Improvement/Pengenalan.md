@@ -73,11 +73,16 @@ Setiap spesifikasi memuat kondisi saat ini, rancangan, bentuk data, kasus khusus
 
 ## Keputusan yang Dibutuhkan
 
-Rekomendasi sudah dipakai di dalam spesifikasi. Ubah di sini bila pemilik produk memutuskan lain.
+**Sudah diputuskan:**
+
+| Kode | Keputusan |
+| --- | --- |
+| D1 | Istilahnya **Parameter** untuk nilai yang disiapkan pada Canvas. **Binding** dipakai saat mengikat Parameter ke Query pada widget, dan pada Form saat mengikat Elemen ke Table atau Column. Pakai istilah ini di antarmuka, kode, dan dokumentasi. |
+
+**Masih terbuka.** Rekomendasi sudah dipakai di dalam spesifikasi. Ubah di sini bila pemilik produk memutuskan lain.
 
 | Kode | Pertanyaan | Rekomendasi |
 | --- | --- | --- |
-| D1 | Istilah di Canvas: Binding (dipakai di [[Docs/Modul Interface/Canvas/Binding]]) atau Parameter? | **Parameter.** Binding sudah berarti ikatan Elemen ke Column di Form, jadi satu kata memiliki dua arti. |
 | D2 | Nilai Row di tautan internal: ID yang terlihat di Table atau id internal? | **ID yang terlihat**, karena mudah dibaca dan ditulis pengguna. |
 | D3 | Bolehkah Canvas publik menerima Row dari tautan? | **Boleh, tetapi hanya dengan token acak per Row**, bukan ID berurutan. |
 | D4 | Apakah `SUM` dan `AVG` mengabaikan nilai kosong seperti Excel? | **Ya.** Saat ini satu nilai kosong membuat seluruh hasil kosong. |

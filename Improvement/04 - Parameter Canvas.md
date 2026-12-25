@@ -22,7 +22,7 @@
 
 | Temuan | Bukti |
 | --- | --- |
-| [[Docs/Modul Interface/Canvas/Binding]] sudah menjelaskan parameter dengan Name, Format, Header, dan Default Value, tetapi tidak ada di aplikasi. | Bilah navigasi hanya memuat Edit, Publish, mode, Save, dan Refresh. |
+| [[Docs/Modul Interface/Canvas/Parameter]] sudah menjelaskan Name, Format, Header, dan Default Value, tetapi belum ada di aplikasi. | Bilah navigasi hanya memuat Edit, Publish, mode, Save, dan Refresh. |
 | `canvas/detail` hanya mengirim `id`, dan data awal widget ikut dikirim di dalam responsnya. | Kode `app-canvas`. |
 | **Widget Table sudah meneruskan semua query param tautan** ke `canvas/widget/{canvas}/{widget}/data`. | Kode `canvas-widget-table`. Jalur ini dapat langsung dipakai. |
 | `search` dan `page` dipakai bersama oleh semua widget Table, sehingga dua Table dalam satu Canvas berpindah halaman bersamaan. | Kode yang sama. Lihat FIX-6. |
@@ -196,7 +196,7 @@ Nilai dari frontend dikirim terpisah dari `search` dan `page`, misalnya `{"param
 - [ ] Pengguna tanpa Data Access ke Table Pesanan tidak dapat melihat datanya lewat Parameter, pilihan dropdown, atau Parameter turunan.
 - [ ] Pada Canvas publik, nomor urut Row ditolak, dan Parameter kosong tidak pernah menampilkan seluruh data.
 - [ ] Canvas tanpa Parameter tampil dan berperilaku persis seperti sebelumnya.
-- [ ] Halaman diperbarui: [[Docs/Modul Interface/Canvas/Binding]] (nama halaman mengikuti keputusan D1), [[Docs/Modul Interface/Canvas/Antarmuka]], [[Docs/Modul Interface/Canvas/Mempublikasi]], dan [[Docs/Modul Interface/Canvas/Hak Akses]].
+- [ ] Halaman diperbarui: [[Docs/Modul Interface/Canvas/Parameter]], [[Docs/Modul Interface/Canvas/Binding]], [[Docs/Modul Interface/Canvas/Antarmuka]], [[Docs/Modul Interface/Canvas/Mempublikasi]], dan [[Docs/Modul Interface/Canvas/Hak Akses]].
 
 ## Di Luar Cakupan
 

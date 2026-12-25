@@ -21,8 +21,10 @@ Berikut adalah pertanyaan yang sering diajukan pada komponen Canvas:
 > Tidak. Menghapus Canvas hanya menghapus template dan propertinya, termasuk [[Docs/Tipe Data/Query]] pada widget. Namun tautan yang sudah dibagikan melalui [[#Mempublikasikan Canvas|Publish]] menjadi tidak valid.
 > **Apakah widget dapat dipakai untuk mengubah data sumber?**
 > Tidak. Widget bersifat lite: Query diatur melalui [[^button/nolabel/q]] pada Edit Mode, tetapi data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Untuk mengelola data, gunakan [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
-> **Untuk apa Binding pada Canvas?**
-> [[#Binding Canvas|Binding]] adalah parameter yang dapat dipakai dalam Query widget. Dengan Binding, satu desain Canvas dapat menampilkan informasi berbeda, misalnya dari satu pesanan ke pesanan lain, tanpa membuat Canvas baru.
+> **Untuk apa Parameter pada Canvas?**
+> [[Docs/Modul Interface/Canvas/Parameter|Parameter]] adalah nilai yang dapat diganti dan dipakai dalam Query widget. Dengan Parameter, satu desain Canvas dapat menampilkan informasi berbeda, misalnya dari satu pesanan ke pesanan lain, tanpa membuat Canvas baru.
+> **Apa bedanya Parameter dengan Binding?**
+> Parameter adalah nilai yang disiapkan pada Canvas, sedangkan [[Docs/Modul Interface/Canvas/Binding|Binding]] adalah pengikatan nilai tersebut ke Query pada widget.
 > **Apa itu Template Canvas?**
 > [[#Template Canvas|Template]] adalah gabungan banyak widget yang sudah didesain dan siap dipakai. Tambahkan melalui perintah `/template` pada Edit Mode.
 > **Apakah Canvas yang dipublikasikan dapat dibuka siapa saja?**

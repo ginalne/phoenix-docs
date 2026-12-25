@@ -33,7 +33,7 @@ Contoh berikut memakai Column pada Table pesanan.
 
 - Operand yang wajib tetapi dibiarkan kosong menampilkan pesan [[^field|Filter Value Must Be Filled]], dan perubahan Query belum disimpan.
 - Untuk mencari [[Docs/Tipe Data/Row]] yang nilainya kosong, gunakan operator `∅` ([[^field|Is Empty]]), bukan `==` dengan Operand kosong.
-- Pada [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]], Operand dapat diisi dengan [[Docs/Modul Interface/Canvas/Binding|Binding]] agar mengikuti parameter Canvas.
+- Pada [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]], Operand dapat diikat ke [[Docs/Modul Interface/Canvas/Parameter|Parameter]] lewat [[Docs/Modul Interface/Canvas/Binding|Binding]], sehingga nilainya mengikuti Parameter Canvas.
 
 ## Lihat Juga
 

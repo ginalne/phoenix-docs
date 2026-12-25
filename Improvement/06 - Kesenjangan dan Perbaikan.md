@@ -88,7 +88,7 @@ Halaman yang sudah rilis tetap dibiarkan rilis sesuai keputusan pemilik produk. 
 | --- | --- | --- | --- | --- |
 | GAP-1 | Widget Button | [[Docs/Modul Interface/Canvas/Widget/Basic/Button]] | Rilis | Tidak ada di menu widget |
 | GAP-2 | Tipe Data Action | [[Docs/Tipe Data/Action]] | Draft | Tidak ada di daftar tipe data |
-| GAP-3 | Binding atau Parameter | [[Docs/Modul Interface/Canvas/Binding]] | Rilis | Lihat [[Improvement/04 - Parameter Canvas]] |
+| GAP-3 | Parameter Canvas dan Binding ke Query widget | [[Docs/Modul Interface/Canvas/Parameter]], [[Docs/Modul Interface/Canvas/Binding]] | Rilis | Lihat [[Improvement/04 - Parameter Canvas]] dan [[Improvement/05 - Widget Canvas Dinamis]] |
 | GAP-4 | Widget Interface lain: Gallery, Gantt, Kanban, Space, Timeline | Folder `Canvas/Widget/Interface` | Draft | Tidak ada di menu widget |
 | GAP-5 | Template | [[Docs/Modul Interface/Canvas/Template/Pengenalan]] | Rilis | Perintah `/template` ada, isinya kosong |
 
