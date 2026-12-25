@@ -5,8 +5,6 @@
     pageDecoration:
       tree:
         priority: 14
-    tags:
-      draft
 ---
 
 # Delete Node Block
@@ -43,7 +41,7 @@ Tidak semua output meneruskan aliran Flow. Block yang terhubung ke output yang t
 >Bila [[^input|Force]] bernilai [[^value/boolean/true]], Node tetap dihapus walaupun sudah digunakan oleh komponen lain, sehingga relasi dari komponen tersebut dapat terputus.
 
 >**warning** Tree dengan Merger Mode atau External Read Only
->Delete Node Block dapat menghapus Node pada [[Docs/Modul Data/Tree/Apa itu Tree|Tree]] yang [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/Konfigurasi External Read Only|External Read Only]]-nya aktif, termasuk Node hasil *clone*. Periksa Tree tujuan sebelum menjalankan Flow.
+>Delete Node Block dapat menghapus Node pada [[Docs/Modul Data/Tree/Apa itu Tree|Tree]] yang [[Docs/Modul Data/Tree/Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/External Read Only|External Read Only]]-nya aktif, termasuk Node hasil *clone*. Periksa Tree tujuan sebelum menjalankan Flow.
 
 >**note** Perubahan oleh Flow tidak memicu Flow kembali
 >Node yang diubah oleh Delete Node Block tidak memicu [[Docs/Modul Logic/Flow/Flow Block/Event/Tree Node Event|Tree Node Event Block]], sehingga Flow tidak berjalan kembali karena perubahan dari Flow.

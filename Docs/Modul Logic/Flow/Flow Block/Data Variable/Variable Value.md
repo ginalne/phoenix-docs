@@ -2,8 +2,6 @@
     status: release
     title: Variable Value
     description: Flow Block untuk mengambil Value dari Variable Data secara langsung.
-    tags:
-      draft
 ---
 # Variable Value
 
@@ -49,7 +47,7 @@ Gunakan Variable Value bila Anda hanya membutuhkan nilainya. Bila Anda juga memb
 | [[^field|Variable]] berisi Variable Data bertipe [[Docs/Tipe Data/String]] dengan nilai [[^value/string|aktif]] | [[^value/string|aktif]] | [[^flowstate/Succeed]] |
 | [[^field|Variable]] dibiarkan kosong | - | [[^flowstate/Fatal Error]] |
 
-Hubungkan [[^output|Value]] ke block yang membutuhkan nilai tersebut, misalnya [[Docs/Modul Logic/Flow/Flow Block/Query/Condition|Condition Query Block]] untuk menjadikan Variable Data sebagai batas keputusan Flow, tanpa menuliskan angka yang sama di banyak tempat.
+Hubungkan [[^output|Value]] ke block yang membutuhkan nilai tersebut, misalnya [[Docs/Modul Logic/Flow/Flow Block/Query/Condition/Add Table Filter|Add Table Filter Block]] untuk menjadikan Variable Data sebagai batas keputusan Flow, tanpa menuliskan angka yang sama di banyak tempat.
 
 Status [[^flowstate/Fatal Error]] akan menghasilkan error yang pesannya tampil di [[Docs/Modul Logic/Flow/Flow Activity]].
 

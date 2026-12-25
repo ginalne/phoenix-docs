@@ -74,3 +74,8 @@ Status [[^flowstate/Fatal Error]] akan menghasilkan error yang pesannya tampil d
 - [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData|EnumData Block]]
 - [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]
 - [[Docs/Tipe Data/EnumData]]
+
+<!--
+  * [TODO] Block ini belum ada di aplikasi v0.15. Tambahkan screenshot `enumdata-selectable-setter-block-flow.png` di folder Data Enum dan cocokkan label input serta output sebelum dirilis. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

@@ -102,3 +102,8 @@ Status [[^flowstate/Fatal Error]] akan menghasilkan error yang pesannya tampil d
 - [[Docs/Query/Filter/Operand]]
 - [[Docs/Tipe Data/Query]]
 - [[Docs/Modul Logic/Flow/Flow Activity]]
+
+<!--
+  * [TODO] Block ini belum ada di aplikasi v0.15, yang tersedia adalah Equal Condition. Rilis halaman setelah block tersedia. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

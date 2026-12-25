@@ -85,3 +85,8 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Enum/EnumData Value|EnumData Value Block]]
 - [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]
 - [[Docs/Tipe Data/EnumData]]
+
+<!--
+  * [TODO] Block ini belum ada di aplikasi v0.15. Tambahkan screenshot `enumdata-value-setter-block-flow.png` di folder Data Enum dan cocokkan label input serta output sebelum dirilis. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
+-->
+

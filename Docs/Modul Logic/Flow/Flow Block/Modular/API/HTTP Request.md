@@ -3,11 +3,8 @@
     title: HTTP Request Block
     description: Flow Block untuk mengirim permintaan HTTP ke sistem lain dan menerima responsnya pada komponen Flow.
     pageDecoration:
-      icon: x
       tree:
         priority: 2
-    tags:
-      draft
 ---
 # HTTP Request Block
 

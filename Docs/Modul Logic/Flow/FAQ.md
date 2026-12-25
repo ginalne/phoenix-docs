@@ -18,8 +18,8 @@ Berikut adalah pertanyaan yang Sering Diajukan pada komponen Flow:
 >**Mengapa Activity List kosong?**
 >Panel menampilkan [[^field|No Activity]] bila belum ada proses yang berjalan atau tercatat.
 >**Bagaimana menambahkan Flow Block?**
->Klik kanan pada blueprint, pilih [[^field/add|Add]], lalu pilih kategori dan Flow Block yang diinginkan. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Menambahkan Flow Block|Menambahkan Flow Block]].
+>Klik kanan pada blueprint, pilih [[^field/add|Add]], lalu pilih kategori dan Flow Block yang diinginkan. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Menambahkan|Menambahkan Flow Block]].
 >**Bagaimana menghubungkan dua Flow Block?**
->Klik dan tahan titik output pada block asal, seret ke titik input block tujuan, lalu lepaskan. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Menghubungkan Koneksi|Menghubungkan Koneksi]].
+>Klik dan tahan titik output pada block asal, seret ke titik input block tujuan, lalu lepaskan. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Menghubungkan Koneksi|Menghubungkan Koneksi]].
 >**Apakah Flow dapat mengirim data ke sistem lain?**
->Bisa. Gunakan Flow Block [[Docs/Modul Logic/Flow/Flow Block/Modular/HTTP |Modular]] seperti HTTP Request. Lihat [[#Contoh Penggunaan]] untuk gambaran alurnya.
+>Bisa. Gunakan Flow Block [[Docs/Modul Logic/Flow/Flow Block/Modular/Pengenalan|Modular]] seperti HTTP Request. Lihat [[Docs/Modul Logic/Flow/Contoh Penggunaan]] untuk gambaran alurnya.

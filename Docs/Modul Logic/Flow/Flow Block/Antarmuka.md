@@ -1,7 +1,7 @@
 ---
     status: release
     title: "Antarmuka Flow Block"
-    description: 
+    description: Penjelasan bagian Flow Block, yaitu Trigger, Input, Control, dan Output, beserta posisinya.
     pageDecoration:
       tree:
         priority: 7
@@ -50,7 +50,7 @@ Tidak semua jenis Flow Block memiliki keempat bagian ini. Variasinya dijelaskan 
 
 [[#Output]] adalah keluaran block yang dapat dihubungkan ke [[#Input]] atau [[#Trigger]] block lain.
 
-- Setiap Output hanya dapat terhubung dengan satu Input atau Trigger block lain. Aturan lengkapnya ada di [[#Aturan Koneksi]].
+- Setiap Output hanya dapat terhubung dengan satu Input atau Trigger block lain. Aturan lengkapnya ada di [[Docs/Modul Logic/Flow/Flow Block/Aturan Koneksi|Aturan Koneksi]].
 - Tipe data Output dapat bervariasi, dan kecocokannya dengan Input diperiksa saat Flow berjalan.
 
 Tidak semua Output akan menghasilkan nilai yang meneruskan aliran Flow ke block lain. Contohnya [[Docs/Modul Logic/Flow/Flow Block/Data Variable/Add Variable|Add Variable Block]] yang tidak akan meneruskan aliran ke output [[^output|Name Conflict]] jika [[Docs/Tipe Data/Variable]] berhasil dibuat, artinya apapun Block lain yang menerima/terhubung dengan output ini tidak akan tereksekusi dalam Flow.
@@ -59,5 +59,5 @@ Tidak semua Output akan menghasilkan nilai yang meneruskan aliran Flow ke block 
 
 Setiap jenis Flow Block memiliki variasi [[#Trigger]], [[#Input]], [[#Control]], dan [[#Output]] masing-masing. Ada jenis yang tidak memiliki Control, Input, atau Output. Contohnya Flow Block Event yang tidak memiliki Trigger maupun Input.
 
-Pada halaman setiap jenis Flow Block, hanya variasi yang khas bagi block itu yang dijelaskan. Prinsip umum pada halaman ini, yaitu [[#Aturan Koneksi]] dan [[#Syarat Flow Block Diproses]], tidak diulang di sana.
+Pada halaman setiap jenis Flow Block, hanya variasi yang khas bagi block itu yang dijelaskan. Prinsip umum pada halaman ini, yaitu [[Docs/Modul Logic/Flow/Flow Block/Aturan Koneksi|Aturan Koneksi]] dan [[Docs/Modul Logic/Flow/Flow Block/Syarat Eksekusi|Syarat Flow Block Diproses]], tidak diulang di sana.
 

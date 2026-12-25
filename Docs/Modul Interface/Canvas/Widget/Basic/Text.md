@@ -2,6 +2,8 @@
 status: draft
 title: Widget Text
 description: Widget Text menampilkan teks berformat pada Canvas, dengan bagian teks yang dapat diganti oleh nilai dari Query.
+tags:
+  draft
 ---
 # Widget Text
 

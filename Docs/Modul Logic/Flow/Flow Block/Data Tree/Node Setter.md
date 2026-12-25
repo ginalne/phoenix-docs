@@ -41,7 +41,7 @@ Tidak semua output meneruskan aliran Flow. Block yang terhubung ke output yang t
 >Node yang diubah oleh Node Setter Block tidak memicu [[Docs/Modul Logic/Flow/Flow Block/Event/Tree Node Event|Tree Node Event Block]], sehingga Flow tidak berjalan kembali karena perubahan dari Flow.
 
 >**warning** Tree dengan Merger Mode atau External Read Only
->Node Setter Block dapat mengubah Node pada [[Docs/Modul Data/Tree/Apa itu Tree|Tree]] yang [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/Konfigurasi External Read Only|External Read Only]]-nya aktif, termasuk Node hasil *clone*. Periksa Tree tujuan sebelum menjalankan Flow.
+>Node Setter Block dapat mengubah Node pada [[Docs/Modul Data/Tree/Apa itu Tree|Tree]] yang [[Docs/Modul Data/Tree/Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/External Read Only|External Read Only]]-nya aktif, termasuk Node hasil *clone*. Periksa Tree tujuan sebelum menjalankan Flow.
 
 ## Cara Kerja
 
@@ -85,3 +85,8 @@ Status [[^flowstate/Error]] dan [[^flowstate/Fatal Error]] akan menghasilkan err
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Add Node|Add Node Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Assign Node|Assign Node Block]]
 - [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Node Get Children|Node Get Children Block]]
+
+<!--
+  * [TODO] Isi halaman sudah lengkap, tetapi output Name Conflict dan Order Conflict belum terlihat pada screenshot. Pastikan output tersebut ada di aplikasi, lalu ganti screenshot dan rilis halaman.
+-->
+

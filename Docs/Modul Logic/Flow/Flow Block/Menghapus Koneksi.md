@@ -1,7 +1,7 @@
 ---
     status: release
     title: "Menghapus Koneksi Flow Block"
-    description: 
+    description: Langkah memutus koneksi antara dua Flow Block pada Blueprint.
     pageDecoration:
       tree:
         priority: 6

@@ -11,7 +11,7 @@
 ---
 # Apa itu Flow?
 
->**note** _Flow_ merupakan salah satu komponen dalam modul [[Docs/Modul Logic/Flow/Pengenalan|Logic]] di Phoenix.
+>**note** _Flow_ merupakan salah satu komponen dalam modul [[Docs/Modul Logic/Pengenalan|Logic]] di Phoenix.
 
 _Flow_ adalah komponen yang dapat digunakan untuk mengatur logika dan proses pengelolaan data dengan pendekatan alur komposit, yaitu menyusun logika dengan menghubungkan blok demi blok. Setiap blok yang Anda bangun dapat dihubungkan dan dimonitor, sehingga setiap [[Docs/Dasar/Apa itu Event|Event]] yang terikat dapat menghasilkan keluaran dan otomasi yang tepat.
 
@@ -29,9 +29,9 @@ _Flow_ adalah komponen yang dapat digunakan untuk mengatur logika dan proses pen
 | Istilah | Penjelasan |
 | --- | --- |
 | [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] | Unit terkecil penyusun Flow. Setiap block memiliki fungsi tertentu dan dapat dihubungkan dengan block lain. |
-| [[#Antarmuka Flow|Blueprint]] | Area kerja tempat Anda menambahkan, menata, dan menghubungkan Flow Block. Posisi kursor (x, y) dan *scale* tampil di sudut kiri bawah halaman. |
-| [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Antarmuka Flow Block|Input dan Output]] | Titik penghubung pada Flow Block. Output berada di sisi kanan block, input berada di sisi kiri block. |
-| [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Antarmuka Flow Block|Koneksi]] | Garis penghubung dari output sebuah block ke input block lain. Koneksi menentukan arah aliran proses. |
+| [[Docs/Modul Logic/Flow/Antarmuka|Blueprint]] | Area kerja tempat Anda menambahkan, menata, dan menghubungkan Flow Block. Posisi kursor (x, y) dan *scale* tampil di sudut kiri bawah halaman. |
+| [[Docs/Modul Logic/Flow/Flow Block/Antarmuka|Input dan Output]] | Titik penghubung pada Flow Block. Output berada di sisi kanan block, input berada di sisi kiri block. |
+| [[Docs/Modul Logic/Flow/Flow Block/Antarmuka|Koneksi]] | Garis penghubung dari output sebuah block ke input block lain. Koneksi menentukan arah aliran proses. |
 | [[Docs/Modul Logic/Flow/Flow Block/Event/Pengenalan|Flow Block Event]] | Flow Block pemicu proses, misalnya Pulser dan Variable Event. Block ini juga memiliki tombol untuk eksekusi manual. Selengkapnya lihat [[Docs/Dasar/Apa itu Event|Event]]. |
 | [[Docs/Modul Logic/Flow/Flow Activity]] | Tampilan pemantauan proses yang sedang atau sudah berjalan di dalam Flow. |
 
@@ -49,7 +49,7 @@ Berikut adalah halaman yang menjelaskan cara untuk mengelola Flow:
 
 ## Antarmuka
 
-Penjelasan antarmuka Flow lihat selengkap nya di [[Docs/Modul Developer/Modul Logic/Flow/Antarmuka|Antarmuka Flow]].
+Penjelasan antarmuka Flow lihat selengkap nya di [[Docs/Modul Logic/Flow/Antarmuka|Antarmuka Flow]].
 
 ## Membangun Logika Flow
 
@@ -89,19 +89,19 @@ Setiap aktifitas eksekusi dalam Flow dinamakan Flow Activity. Selengkapnya lihat
 
 ## Batasan dan Catatan
 
-- Koneksi dibuat dari **output** ke **input** (lihat [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Menghubungkan Koneksi]]).
-- Tombol [[^button/edit|Edit]] hanya mengubah atribut Flow ([[^field|Directory]], [[^field|Name]], dan [[^field|Description]]), bukan Flow Block pada blueprint. Pengaturan Flow Block dijelaskan di [[Docs/Modul Logic/Flow/Flow Block/Pengenalan#Konfigurasi Flow Block|Konfigurasi Flow Block]].
+- Koneksi dibuat dari **output** ke **input** (lihat [[Docs/Modul Logic/Flow/Flow Block/Menghubungkan Koneksi]]).
+- Tombol [[^button/edit|Edit]] hanya mengubah atribut Flow ([[^field|Directory]], [[^field|Name]], dan [[^field|Description]]), bukan Flow Block pada blueprint. Pengaturan Flow Block dijelaskan di [[Docs/Modul Logic/Flow/Flow Block/Antarmuka|Antarmuka Flow Block]].
 - Kolom [[^field|Search]] pada bilah navigasi hanya mencari Flow Block. Untuk mencari proses, gunakan [[^field|Search Activity]] pada [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]].
 - Mengubah posisi dan skala panning hanya memengaruhi tampilan blueprint, bukan logika Flow.
 - Informasi total activity, done, waiting, dan failure pada tombol [[^button/send|Submission]] hanya terlihat pada mode desktop.
-- Menghapus Flow menghilangkan Flow Block dan riwayat Activity, serta memutus Flow Block Action yang sudah digunakan komponen (lihat [[#Menghapus Flow]]).
+- Menghapus Flow menghilangkan Flow Block dan riwayat Activity, serta memutus Flow Block Action yang sudah digunakan komponen (lihat [[Docs/Modul Logic/Flow/Menghapus]]).
 - Daftar Flow Block yang tersedia mengikuti menu [[^field/add|Add]] pada blueprint (lihat [[Docs/Modul Logic/Flow/Flow Block/Pengenalan]]).
 - Akses ke Flow mengikuti hak akses komponen yang diatur melalui [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]].
 
 ## TL:DR
 
 - _Flow_ mengatur logika dan proses data dengan menghubungkan [[Docs/Modul Logic/Flow/Flow Block/Pengenalan|Flow Block]] pada blueprint secara visual.
-- Antarmuka Flow terdiri dari bilah navigasi dan blueprint yang bisa digeser, diperbesar, dan dibuka konteks menunya (lihat [[#Interaksi Antarmuka Flow]]).
+- Antarmuka Flow terdiri dari bilah navigasi dan blueprint yang bisa digeser, diperbesar, dan dibuka konteks menunya (lihat [[Docs/Modul Logic/Flow/Antarmuka#Interaksi Antarmuka Flow]]).
 - Bangun logika dengan menambahkan, mengatur, dan menghubungkan Flow Block (lihat [[#Membangun Logika Flow]]).
 - Jalankan manual dengan tombol pada [[Docs/Modul Logic/Flow/Flow Block/Event/Pengenalan|Flow Block Event]], atau hubungkan Event dari komponen lewat tombol [[^button/event|Event]].
 - Pantau proses lewat [[^button/activity|Activity]] pada [[Docs/Modul Logic/Flow/Flow Activity|Flow Activity]].

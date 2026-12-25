@@ -6,7 +6,7 @@
       tree:
         priority: 20
     tags:
-      draft
+      flowblock-category
 ---
 # Flow Block Data Tree
 
@@ -27,7 +27,7 @@ Block Data Tree umumnya berada di tengah atau di ujung alur. Misalnya, alur meng
 > Aksi menambahkan, mengubah, atau menghapus [[Docs/Tipe Data/Node]] yang dilakukan oleh block Data Tree tidak memicu [[Docs/Modul Logic/Flow/Flow Block/Event/Tree Node Event|Tree Node Event Block]]. Perubahan dari sumber lain, seperti pengisian manual di halaman kerja Tree, Import, atau Upload, tetap memicu Event.
 
 >**warning** Perubahan lewat Flow pada Tree Merger dan External Read Only
-> Block Data Tree dapat mengubah atau menghapus [[Docs/Tipe Data/Node]] pada Tree yang memakai [[Docs/Modul Data/Tree/Konfigurasi Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/Konfigurasi External Read Only|External Read Only]] aktif, termasuk Node hasil clone. Perubahan Node pada Tree Merger juga dapat memengaruhi Node di Tree non-merger, sehingga periksa dampaknya sebelum menjalankan alur.
+> Block Data Tree dapat mengubah atau menghapus [[Docs/Tipe Data/Node]] pada Tree yang memakai [[Docs/Modul Data/Tree/Merger Mode|Merger Mode]] atau [[Docs/Modul Data/Tree/External Read Only|External Read Only]] aktif, termasuk Node hasil clone. Perubahan Node pada Tree Merger juga dapat memengaruhi Node di Tree non-merger, sehingga periksa dampaknya sebelum menjalankan alur.
 
 >**warning** Menghapus Node yang memiliki anak
 > [[Docs/Modul Logic/Flow/Flow Block/Data Tree/Delete Node|Delete Node Block]] menghapus [[Docs/Tipe Data/Node]] dari [[Docs/Modul Data/Tree/Apa itu Tree|Tree]]. Jika Node tersebut memiliki Node anak, hubungan induk dan anaknya ikut terdampak. Pastikan Node yang dihapus memang tidak dipakai lagi.

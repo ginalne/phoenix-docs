@@ -3,11 +3,8 @@
     title: Error Message Block
     description: Flow Block untuk membuat error baru dengan pesan yang ditentukan dan menghentikan aliran pada komponen Flow.
     pageDecoration:
-      icon: x
       tree:
         priority: 1
-    tags:
-      draft
 ---
 # Error Message Block
 
