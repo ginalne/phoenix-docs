@@ -53,32 +53,6 @@ Di luar prinsip FAST, Phoenix menyatukan data, antarmuka, dan logika dalam satu 
 Pendekatan ini diharapkan dapat mengurangi fragmentasi, mempermudah penyesuaian sistem, dan menyediakan fondasi bagi organisasi untuk mengembangkan solusi yang sesuai dengan kebutuhan mereka.
 
 
-<!--
- `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:08</small>
-   @harbimartin Aplikasi konvensional maksudnya apa? contohnya apa?
-
-   `@harbimartin` <small style="opacity: 0.5">at 2026-10-20 22:23</small>
-  odoo? @yohanes300
--->
-  <!--
-  `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:08</small>
-   @harbimartin isinya tidak ada hub dengan poin
--->
-<!--
-  `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:10</small>
-   @everynyaw gak ngerti
--->
-  <!--
-  `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:10</small>
-   @everynyaw maksudnya fitur tree?
--->
-<!--
-  `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:12</small>
-   @everynyaw Saingan phoenix juga bisa melakukan yang serupa, hanya pendekatannya berbeda. pendekatan phoenix apa
-
-   `@harbimartin` <small style="opacity: 0.5">at 2026-10-20 22:19</small>
-  Tuh udh gua update @yohanes300
--->
 
 ## Mengapa Dinamakan "Phoenix"?
 
@@ -93,10 +67,3 @@ Dengan demikian, nama Phoenix mengungkapkan aspirasi utama platform ini: **memba
 
 Phoenix tidak dimaksudkan sebagai struktur kaku yang selesai setelah dibangun. Phoenix adalah fondasi tempat organisasi dapat membangun, menghubungkan, dan terus menyempurnakan cara mereka bekerja.
 
-<!--
-  `@yohanes300` <small style="opacity: 0.5">at 2026-10-20 21:22</small>
-   @everynyaw ini di halaman introduksi saja dengan bentuk narasi
-
-   `@harbimartin` <small style="opacity: 0.5">at 2026-10-20 22:19</small>
-  lah ini halaman introduksi bang @yohanes300
--->
