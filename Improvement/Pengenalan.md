@@ -87,3 +87,4 @@ Setiap spesifikasi memuat kondisi saat ini, rancangan, bentuk data, kasus khusus
 | D3 | Bolehkah Canvas publik menerima Row dari tautan? | **Boleh, tetapi hanya dengan token acak per Row**, bukan ID berurutan. |
 | D4 | Apakah `SUM` dan `AVG` mengabaikan nilai kosong seperti Excel? | **Ya.** Saat ini satu nilai kosong membuat seluruh hasil kosong. |
 | D5 | Apakah nama fungsi mengikuti Excel (`AVERAGE`, `POWER`)? | **Terima keduanya.** `AVG` dan `POW` tetap berlaku untuk data lama. |
+| D6 | Apakah perbandingan teks di Expression membedakan huruf besar dan kecil? | **Ya**, sama dengan operator Like, supaya Query dan Expression memberi hasil yang sama. Excel tidak membedakannya. |

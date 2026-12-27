@@ -55,7 +55,7 @@ Urutan dari yang dihitung paling akhir ke paling awal:
 | 7 | Negatif | `-x` | `neg` |
 
 - `AND` didahulukan daripada `OR`, sama dengan Filter Query.
-- Perbandingan teks tidak membedakan huruf besar dan kecil, sama dengan Excel dan operator [[Docs/Query/Filter/Operator|Like]]. Fungsi `EXACT` tersedia bila perbedaannya penting.
+- Perbandingan teks dan `CONTAINS` membedakan huruf besar dan kecil, sama dengan operator [[Docs/Query/Filter/Operator|Like]] pada Query. Ini berbeda dari Excel, lihat keputusan D6 di [[Improvement/Pengenalan#Keputusan yang Dibutuhkan]]. Untuk menyamakannya, pakai `LOWER(kota) == "cilegon"`.
 - Simbol yang disimpan memakai kunci yang sama dengan operator Filter Query, sehingga satu daftar berlaku untuk keduanya.
 - `empty` dan `not empty` dipertahankan karena sudah ada di [[Docs/Modul Interface/Form/Elemen/State]] dan [[Docs/Modul Interface/Form/Elemen/Validator]].
 - `%` tetap berarti sisa bagi. Ini berbeda dari Excel dan sudah ditulis di [[Docs/Expression/Operator]].
@@ -83,7 +83,7 @@ Fungsi mengikuti Excel, kecuali yang bekerja pada sel atau rentang sel.
 | Logika | `IF`, `AND`, `OR`, `NOT`, `IFERROR` | `IFS`, `SWITCH`, `XOR` |
 | Angka | `SUM`, `AVG`/`AVERAGE`, `MIN`, `MAX`, `COUNT`, `ROUND`, `ROUNDUP`, `ROUNDDOWN`, `ABS`, `POW`/`POWER` | `INT`, `MOD`, `SQRT`, `CEILING`, `FLOOR`, `PRODUCT`, `MEDIAN`, `SIGN` |
 | Tanggal | `TODAY`, `NOW`, `DATE`, `YEAR`, `MONTH`, `DAY`, `DAYS` | `EDATE`, `EOMONTH`, `WEEKDAY`, `HOUR`, `MINUTE`, `NETWORKDAYS` |
-| Teks | `CONCAT`, `LEN`, `CONTAINS`, `UPPER`, `LOWER`, `TRIM` | `LEFT`, `RIGHT`, `MID`, `SUBSTITUTE`, `TEXT`, `VALUE`, `PROPER`, `EXACT` |
+| Teks | `CONCAT`, `LEN`, `CONTAINS`, `UPPER`, `LOWER`, `TRIM` | `LEFT`, `RIGHT`, `MID`, `SUBSTITUTE`, `TEXT`, `VALUE`, `PROPER` |
 
 Sengaja tidak disediakan: `VLOOKUP`, `HLOOKUP`, `XLOOKUP`, `INDEX`, `MATCH`, `OFFSET`, `INDIRECT`, `ROW`, `COLUMN`, `SUMIF`, dan `COUNTIF`. Kebutuhannya dijawab oleh rujukan bertingkat (`pesanan.Pelanggan.Kota`) dan Aggregate pada Query. `RAND` juga tidak disediakan karena hasilnya berubah setiap dihitung.
 
@@ -163,7 +163,7 @@ Buat satu berkas uji bersama (JSON berisi rumus, nilai masukan, dan hasil yang d
 - [ ] `Harga * Jumlah` dapat ditulis di dialog Create Table dan Edit Table, lalu hasilnya tampil di Table.
 - [ ] `0 + 5` dari Column bernilai 0 menghasilkan 5, bukan kosong.
 - [ ] `-5 + 2 * 3 > 0 AND NOT (1 > 2)` menghasilkan `TRUE`.
-- [ ] `"a" == "A"` dan `CONTAINS("Abc", "B")` menghasilkan `TRUE`.
+- [ ] `"a" == "A"` dan `CONTAINS("Abc", "B")` menghasilkan `FALSE`, sedangkan `LOWER("A") == "a"` menghasilkan `TRUE`.
 - [ ] Column bernama `Nama Barang` dapat dirujuk lewat `@` dan tetap benar setelah diganti nama.
 - [ ] Rumus lama (`+ - * / %`, `SUM`, `AVG`, `POW`) menghasilkan nilai yang sama, kecuali perubahan D4 di [[Improvement/Pengenalan#Keputusan yang Dibutuhkan]].
 - [ ] Berkas uji bersama lulus di frontend dan backend.

@@ -136,6 +136,7 @@ Dikerjakan setelah tahap 1 sampai 5, dengan urutan manfaat berikut:
 5. **Distinct**, untuk daftar nilai unik.
 6. **Perbandingan antar Column**, misalnya Diambil lebih besar dari Dijanjikan.
 7. **Join berdasarkan Column.**
+8. **Abaikan huruf besar dan kecil** sebagai pilihan pada Like dan Not Like. Bawaannya tetap membedakan. Pengguna yang mencari `cilegon` biasanya juga mengharapkan `Cilegon`.
 
 ## Bentuk Data
 

@@ -25,8 +25,11 @@ Operator menentukan cara nilai [[Docs/Tipe Data/Column]] dibandingkan dengan [[D
 | `∅` | [[^field|Is Empty]] | Column tidak memiliki nilai. | Tidak ada |
 | `!∅` | [[^field|Is Filled]] | Column memiliki nilai. | Tidak ada |
 | `[]` | [[^field|In]] | Nilai Column termasuk salah satu isi Operand. | Wajib, hanya berupa [[Docs/Tipe Data/Array]] |
-| `%%` | [[^field|Like]] | Nilai Column memuat teks pada Operand. Huruf besar dan kecil dianggap sama. | Wajib, berupa teks |
-| `!%` | [[^field|Not Like]] | Nilai Column tidak memuat teks pada Operand. Huruf besar dan kecil dianggap sama. | Wajib, berupa teks |
+| `%%` | [[^field|Like]] | Nilai Column memuat teks pada Operand. Huruf besar dan kecil dibedakan. | Wajib, berupa teks |
+| `!%` | [[^field|Not Like]] | Nilai Column tidak memuat teks pada Operand. Huruf besar dan kecil dibedakan. | Wajib, berupa teks |
+
+> **note** Like membedakan huruf besar dan kecil
+> Operand `cilegon` tidak menemukan nilai `Cilegon`. Tulis Operand dengan huruf besar dan kecil yang sama seperti datanya.
 
 > **warning** Operator yang belum dapat digunakan
 > [[^field|Belong To]] (`3`), [[^field|Not Belong To]] (`!3`), [[^field|Have]] (`E`), [[^field|Don't Have]] (`!E`), dan [[^field|Group]] (`G`) tampil pada daftar, tetapi belum dapat digunakan. Query menampilkan pesan [[^field|Filter Operator Belong/Have Cannot Be Used Yet]].
