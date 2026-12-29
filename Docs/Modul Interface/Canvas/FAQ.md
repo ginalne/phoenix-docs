@@ -20,7 +20,7 @@ Berikut adalah pertanyaan yang sering diajukan pada komponen Canvas:
 > **Apakah menghapus Canvas menghapus data sumber?**
 > Tidak. Menghapus Canvas hanya menghapus template dan propertinya, termasuk [[Docs/Tipe Data/Query]] pada widget. Namun tautan yang sudah dibagikan melalui [[#Mempublikasikan Canvas|Publish]] menjadi tidak valid.
 > **Apakah widget dapat dipakai untuk mengubah data sumber?**
-> Tidak. Widget bersifat lite: Query diatur melalui [[^button/nolabel/q]] pada Edit Mode, tetapi data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Untuk mengelola data, gunakan [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
+> Sebagian. Pembaca dapat mengubah satu Row lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]], dan memindahkan kartu pada [[Docs/Modul Interface/Canvas/Widget/Interface/Kanban|Kanban]] bila [[^field|Move cards]] aktif. Untuk mengelola data sepenuhnya, gunakan [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
 > **Untuk apa Parameter pada Canvas?**
 > [[Docs/Modul Interface/Canvas/Parameter|Parameter]] adalah nilai yang dapat diganti dan dipakai oleh widget. Dengan Parameter, satu desain Canvas dapat menampilkan informasi berbeda, misalnya dari satu pesanan ke pesanan lain, tanpa membuat Canvas baru.
 > **Apa bedanya Parameter dengan Binding?**

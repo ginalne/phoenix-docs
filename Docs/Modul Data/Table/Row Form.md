@@ -30,6 +30,7 @@ Row Form dibuka dari komponen Interface yang menampilkan Row.
 | [[Docs/Modul Interface/Kanban/Antarmuka|Kanban]] | Klik kartu, atau klik kanan kartu ➜ [[^field|Detail]] | Klik [[^button/add|Add Row]] pada kolom, atau klik kanan ➜ [[^field/add|Add Row]] |
 | [[Docs/Modul Interface/Gallery/Antarmuka|Gallery]] | Klik kartu, atau klik kanan kartu ➜ [[^field|Detail]] | Klik kanan kartu ➜ [[^field/add|Add Row]] |
 | [[Docs/Modul Interface/Timeline/Timeline Data/Mengelola Row|Timeline]] | Klik kanan Row ➜ [[^field|Edit]] | Klik kanan Row ➜ [[^field/add|Add Row]] |
+| [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] | Klik Row atau [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Button]] yang aksinya [[^field|Open the Row Form]]. Lihat [[Docs/Tipe Data/Action]] | - |
 
 ## Mengubah Row
 

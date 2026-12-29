@@ -44,6 +44,10 @@ Selain tombol [[^button/delete|Remove]], Header Toolbar Input Basic memiliki pen
 | [[^field|Table]] | Table sumber data Input Basic. |
 | [[^field|Column]] | Column tempat isian Input Basic disimpan. Format isian Input Basic mengikuti Column ini. |
 
+#### Value
+
+Mengisi Input Basic dengan [[Docs/Tipe Data/Expression]]. Lihat [[Docs/Modul Interface/Form/Elemen/Value|Form Value]].
+
 #### State
 
 | State | Fungsi |
@@ -70,7 +74,7 @@ Saat ini [[^field|Required]] adalah satu-satunya validator.
 | [[^field|Label]] | Teks judul field yang tampil di atas isian. |
 | [[^field|Placeholder]] | Teks petunjuk yang tampil saat field masih kosong. |
 | [[^field|Format Type]] | Format isian. Mengikuti Column pada Binding, misalnya `String` untuk teks. |
-| [[^field|Default Value]] | Nilai bawaan yang sudah terisi saat pengisi baru (publik) membuka Form. |
+| [[^field|Default Value]] | Nilai bawaan yang sudah terisi saat pengisi baru (publik) membuka Form. Expression pada [[Docs/Modul Interface/Form/Elemen/Value|Value]] didahulukan. |
 
 #### Parent
 

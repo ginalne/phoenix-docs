@@ -22,7 +22,7 @@ Pulser terpicu ketika salah satu sumber berikut menjalankannya.
 | --- | --- | --- |
 | Blueprint | Klik tombol [[^button/empty|Trigger]] pada block. | Setiap kali tombol diklik. |
 | [[Docs/Modul Interface/Timeline/Timeline Event/Pengenalan|Timeline Event]] | Pilih Pulser pada field [[^field|Pulser Event]] saat membuat Timeline Event. | Satu kali pada Start, atau berulang bila Repeat aktif. |
-| [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] | Hubungkan [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Widget Button]] ke Pulser. | Setiap kali Button ditekan. |
+| [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] | Pilih Pulser pada aksi [[^field|Start a Flow]] milik [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Widget Button]] atau widget yang menampilkan [[Docs/Tipe Data/Row]]. | Setiap kali Button atau Row diklik. |
 
 ```mermaid
 flowchart LR
@@ -33,12 +33,13 @@ flowchart LR
 
 ## Control dan Output
 
-Pulser tidak memiliki input koneksi. Block ini memiliki satu Control berupa tombol dan satu output di sisi kanan.
+Pulser tidak memiliki input koneksi. Block ini memiliki satu Control berupa tombol dan dua output di sisi kanan.
 
 | Bagian | Jenis | Tipe Data | Penjelasan |
 | --- | --- | --- | --- |
 | [[^button/empty|Trigger]] | Control | - | Memicu Pulser secara manual dari Blueprint. |
 | [[^output|Result]] | Output | [[Docs/Tipe Data/Boolean]] | Selalu bernilai [[^value/boolean/true]] setiap kali Pulser terpicu, lalu diteruskan ke block berikutnya. |
+| [[^output|Row]] | Output | [[Docs/Tipe Data/Row]] | Row yang diklik pada Canvas. Output ini hanya meneruskan aliran bila Pulser dimulai dari sebuah Row, atau dari Button yang mengisi [[^field|Row from]]. |
 
 >**note** Tombol Trigger pada Pulser adalah Control
 > Tombol [[^button/empty|Trigger]] pada Pulser adalah Control untuk memicu block. Sedangkan Trigger sebagai bagian block yang menjadi syarat eksekusi hanya berlaku pada block non-Event. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Trigger|Antarmuka Flow Block]].
@@ -80,6 +81,17 @@ Hubungkan Pulser ke [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Widget But
 | --- | --- |
 | Menekan Button satu kali | Satu Activity baru dengan Result [[^value/boolean/true]]. |
 | Menekan Button berulang | Satu Activity untuk setiap penekanan, masing-masing dengan Result [[^value/boolean/true]]. |
+
+### Memproses Row yang diklik
+
+Pilih [[^field|Start a Flow]] pada [[^field|On click]] widget yang menampilkan [[Docs/Tipe Data/Row]], misalnya untuk menandai pesanan sebagai selesai dengan satu klik.
+
+| Aksi pengguna | Output [[^output|Result]] | Output [[^output|Row]] |
+| --- | --- | --- |
+| Mengklik Row pada widget | [[^value/boolean/true]] | Row yang diklik |
+| Menekan Button dengan [[^field|Row from]] terisi | [[^value/boolean/true]] | Row pada Parameter |
+| Menekan Button tanpa [[^field|Row from]] | [[^value/boolean/true]] | - |
+| Klik [[^button/empty|Trigger]] atau Timeline Event | [[^value/boolean/true]] | - |
 
 >**warning** Button pada Canvas yang dipublikasikan dapat dipakai publik
 > Jika Canvas dipublikasikan, siapa pun yang membuka tautan dapat menekan Button dan memicu Pulser. Pastikan alur yang dipicu aman dijalankan oleh pengguna publik.

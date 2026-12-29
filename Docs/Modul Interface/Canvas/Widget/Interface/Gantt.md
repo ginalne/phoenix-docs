@@ -65,8 +65,8 @@ Langkah menghapus Widget Gantt sama dengan menghapus widget lain. Lihat [[Docs/M
 
 ## Batasan dan Catatan
 
-- Widget menampilkan paling banyak 200 Row. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
-- Data hanya ditampilkan dan tidak dapat diubah dari widget.
+- Widget menampilkan 200 Row pertama. Klik [[^button/empty|Show more]] di bawah widget untuk memuat 200 Row berikutnya. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
+- Row dapat diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]].
 - Row tanpa waktu tidak tampil. Jumlahnya tertulis di bawah widget.
 
 ## Praktik Terbaik
@@ -82,7 +82,7 @@ Langkah menghapus Widget Gantt sama dengan menghapus widget lain. Lihat [[Docs/M
 > **Query seperti apa yang dipakai Widget Gantt?**
 > Query harus mengikuti kaidah [[Docs/Query/Output/Table|Table Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
 > **Mengapa saya tidak dapat menggeser bilah?**
-> Data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Ubah waktu mulai dan selesai pada data sumber, lalu widget menampilkan perubahannya.
+> Bilah tidak dapat digeser. Pilih [[^field|Open the Row Form]] pada [[^field|On click]], klik bilah, lalu ubah waktunya di [[Docs/Modul Data/Table/Row Form|Row Form]].
 > **Bagaimana mengatur ukuran dan jarak widget?**
 > Gunakan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel|Layout Panel]] untuk mengatur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].
 > **Apakah menghapus widget menghapus data sumber?**

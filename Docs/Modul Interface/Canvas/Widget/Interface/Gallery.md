@@ -63,15 +63,15 @@ Langkah menghapus Widget Gallery sama dengan menghapus widget lain. Lihat [[Docs
 
 ## Batasan dan Catatan
 
-- Widget menampilkan paling banyak 200 Row. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
-- Data hanya ditampilkan dan tidak dapat diubah dari widget.
+- Widget menampilkan 200 Row pertama. Klik [[^button/empty|Show more]] di bawah widget untuk memuat 200 Row berikutnya. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
+- Row dapat diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]].
 - Column lain pada Query tampil di bawah judul kartu.
 
 ## Praktik Terbaik
 
 - **Batasi data lewat [[Docs/Tipe Data/Query|Query]].** Tampilkan hanya data yang dibutuhkan pembaca agar widget tetap ringkas dan mudah dibaca.
 - **Atur [[^field|min.]] tinggi dan lebar.** Beri ruang cukup agar isi widget tidak terpotong oleh widget lain pada Canvas.
-- **Gunakan [[Docs/Modul Interface/Gallery/Apa itu Gallery|Gallery]] untuk mengelola data.** Pengelolaan kartu dan data dilakukan di komponen Gallery, sedangkan widget hanya menampilkan.
+- **Gunakan [[Docs/Modul Interface/Gallery/Apa itu Gallery|Gallery]] untuk mengelola data.** Templat kartu diatur di komponen Gallery. Dari widget, Row dapat dibuka dan diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]].
 
 ## FAQ : Pertanyaan yang Sering Diajukan
 
@@ -79,7 +79,7 @@ Langkah menghapus Widget Gallery sama dengan menghapus widget lain. Lihat [[Docs
 > **Query seperti apa yang dipakai Widget Gallery?**
 > Query harus mengikuti kaidah [[Docs/Query/Output/Table|Table Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
 > **Mengapa saya tidak dapat mengubah isi kartu?**
-> Data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Gunakan [[Docs/Modul Interface/Gallery/Apa itu Gallery|Gallery]] untuk mengelola kartu dan data.
+> Ya, lewat [[Docs/Modul Data/Table/Row Form|Row Form]]. Pilih [[^field|Open the Row Form]] pada [[^field|On click]], lalu klik kartu. Lihat [[Docs/Tipe Data/Action]].
 > **Bagaimana mengatur ukuran dan jarak widget?**
 > Gunakan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel|Layout Panel]] untuk mengatur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].
 > **Apakah menghapus widget menghapus data sumber?**

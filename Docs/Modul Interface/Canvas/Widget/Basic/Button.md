@@ -44,7 +44,8 @@ Mengubah ukuran, *padding*, dan *margin* pada widget dilakukan lewat Layout Pane
 | [[^field|Fill Parameters]] | Mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]] pada Canvas ini. |
 | [[^field|Open a Canvas]] | Membuka [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] lain dan mengisi Parameternya. |
 | [[^field|Open a link]] | Membuka tautan `https://`, `mailto:`, atau `tel:`. |
-| [[^field|Start a Flow]] | Memulai [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui Flow Block [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]]. |
+| [[^field|Start a Flow]] | Memulai [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui Flow Block [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]]. Pilih [[^field|Row from]] bila Flow membutuhkan sebuah [[Docs/Tipe Data/Row]]. |
+| [[^field|Open the Row Form]] | Membuka [[Docs/Modul Data/Table/Row Form|Row Form]] untuk Row pada Parameter yang dipilih di [[^field|Row from]]. |
 
 Cara mengisinya dijelaskan di [[Docs/Tipe Data/Action]].
 

@@ -37,6 +37,7 @@ Setelah Query diatur, tampil bilah untuk memilih [[Docs/Tipe Data/Column]] yang 
 | --- | --- | --- |
 | [[^field|Columns]] | [[Docs/Tipe Data/EnumData]] | Pembagi kolom Kanban. Wajib ada. |
 | [[^field|Title]] | Column yang dapat ditulis sebagai teks | Judul kartu. |
+| [[^field|Move cards]] | [[Docs/Tipe Data/Boolean]] | Mengizinkan pembaca memindahkan kartu ke kolom lain. |
 
 ### Layout Panel
 
@@ -53,6 +54,7 @@ Mengubah ukuran, *padding*, dan *margin* pada widget dilakukan lewat Layout Pane
 
 | Fungsi                              | Aksi                         |
 | --------------------------------- | -------------------------- |
+| Memindahkan kartu | Seret kartu ke kolom lain. Berlaku bila [[^field|Move cards]] aktif. Nilai [[Docs/Tipe Data/EnumData]] pada Row ikut berubah. |
 | Menggulir daftar kartu | Arahkan kursor ke satu kolom, lalu gulir atas atau bawah. Berlaku bila tinggi kartu melebihi widget. |
 | Menggulir kolom | Arahkan kursor ke widget, lalu gulir kiri atau kanan. Berlaku bila lebar kolom melebihi widget. |
 
@@ -65,8 +67,9 @@ Langkah menghapus Widget Kanban sama dengan menghapus widget lain. Lihat [[Docs/
 
 ## Batasan dan Catatan
 
-- Widget menampilkan paling banyak 200 Row. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
-- Data hanya ditampilkan dan tidak dapat diubah dari widget.
+- Widget menampilkan 200 Row pertama. Klik [[^button/empty|Show more]] di bawah widget untuk memuat 200 Row berikutnya. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
+- Row dapat diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]].
+- Memindahkan kartu tidak tersedia pada tautan publik dan di Edit Mode.
 - Semua pilihan [[Docs/Tipe Data/Enum]] memiliki kolom, termasuk yang belum memiliki kartu. Row tanpa nilai tampil di kolom tersendiri.
 - Column lain pada Query tampil di bawah judul kartu.
 
@@ -82,7 +85,7 @@ Langkah menghapus Widget Kanban sama dengan menghapus widget lain. Lihat [[Docs/
 > **Query seperti apa yang dipakai Widget Kanban?**
 > Query harus mengikuti kaidah [[Docs/Query/Output/Table|Table Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
 > **Mengapa saya tidak dapat memindahkan kartu?**
-> Data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Gunakan [[Docs/Modul Interface/Kanban/Apa itu Kanban|Kanban]] untuk memindahkan kartu dan mengelola data.
+> Aktifkan [[^field|Move cards]] pada [[#Pemilihan Column|pemilihan Column]]. Pembaca juga memerlukan hak akses untuk mengubah Row pada [[Docs/Modul Data/Table/Apa itu Table|Table]] sumber. Bila perubahan ditolak, kartu kembali ke kolom semula.
 > **Bagaimana mengatur ukuran dan jarak widget?**
 > Gunakan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel|Layout Panel]] untuk mengatur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].
 > **Apakah menghapus widget menghapus data sumber?**

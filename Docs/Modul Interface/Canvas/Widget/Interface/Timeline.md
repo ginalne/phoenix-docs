@@ -70,8 +70,8 @@ Langkah menghapus Widget Timeline sama dengan menghapus widget lain. Lihat [[Doc
 
 ## Batasan dan Catatan
 
-- Widget menampilkan paling banyak 200 Row. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
-- Data hanya ditampilkan dan tidak dapat diubah dari widget.
+- Widget menampilkan 200 Row pertama. Klik [[^button/empty|Show more]] di bawah widget untuk memuat 200 Row berikutnya. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
+- Row dapat diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]].
 - Row tanpa waktu tidak tampil. Jumlahnya tertulis di bawah widget.
 
 ## Praktik Terbaik
@@ -88,7 +88,7 @@ Langkah menghapus Widget Timeline sama dengan menghapus widget lain. Lihat [[Doc
 > **Mengapa widget hanya menampilkan satu data?**
 > Widget Timeline hanya menyajikan satu data. Untuk banyak Timeline Data dan Timeline Event, gunakan komponen [[Docs/Modul Interface/Timeline/Apa itu Timeline|Timeline]].
 > **Mengapa saya tidak dapat menggeser blok?**
-> Data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Gunakan [[Docs/Modul Interface/Timeline/Apa itu Timeline|Timeline]] untuk mengatur waktu Start dan End.
+> Bilah tidak dapat digeser. Pilih [[^field|Open the Row Form]] pada [[^field|On click]], klik bilah, lalu ubah waktunya di [[Docs/Modul Data/Table/Row Form|Row Form]].
 > **Bagaimana mengatur ukuran dan jarak widget?**
 > Gunakan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel|Layout Panel]] untuk mengatur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].
 > **Apakah menghapus widget menghapus data sumber?**

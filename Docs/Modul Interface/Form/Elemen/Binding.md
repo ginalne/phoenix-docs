@@ -57,6 +57,8 @@ Mengganti Label atau Alias tidak merusak Expression yang sudah ditulis, karena E
 
 Contoh: Elemen dengan Alias `email` dapat dirujuk dengan expression `email not empty`.
 
+Alias juga dipakai untuk mengisi Form dari tautan, misalnya `?email=...`. Lihat [[Docs/Modul Interface/Form/Elemen/Value#Mengisi dari Tautan|Mengisi dari Tautan]].
+
 ### Title Submission
 
 Saklar [[^field|As Title]] pada Elemen input menjadikan isiannya sebagai title [[Docs/Modul Interface/Form/Submission]]. Biasanya isian yang dipilih adalah nama pengisi, sehingga Submission mudah dicari di Submission List.
