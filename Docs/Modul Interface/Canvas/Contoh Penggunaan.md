@@ -1,12 +1,12 @@
 ---
     status: release
-    title: "Contoh Penggunaan Table View"
-    description: "Penjelasan contoh penggunaan Table View : Memantau Pesanan per Status dalam Satu Halaman"
+    title: "Contoh Penggunaan Canvas"
+    description: "Penjelasan contoh penggunaan Canvas : Dasbor Ringkasan Pesanan dan Rincian Satu Pesanan"
     pageDecoration:
       tree:
         priority: -3
 ---
-# Contoh Penggunaan Kanban
+# Contoh Penggunaan Canvas
 
 ## Studi Kasus : Dasbor Ringkasan Pesanan untuk Manajer
 
@@ -52,3 +52,36 @@ flowchart LR
 
 Dengan Canvas, data, logika, dan tampilan yang sudah ada di Phoenix tersambung dalam satu halaman visual yang mudah dibagikan.
 
+## Studi Kasus : Rincian Satu Pesanan
+
+Bagian pengiriman perlu melihat semua informasi satu pesanan sebelum barang dikirim: pelanggan, daftar item, total, dan status. Dengan [[Docs/Modul Interface/Canvas/Parameter|Parameter]], satu desain Canvas dipakai untuk semua pesanan.
+
+### Parameter
+
+| Name | Source | Isi |
+| --- | --- | --- |
+| `pesanan` | [[^field|Input, from the link or the person]] | Row dari Table pesanan. [[^field|Required]] dan [[^field|Show this Canvas in the right-click menu of a Row]] aktif. |
+| `total` | [[^field|Query with one value]] | Jumlah harga dari Table item pesanan dengan Filter pesanan sama dengan `pesanan`. |
+| `terlambat` | [[^field|Expression]] | `TODAY() > pesanan.Tenggat`. Pilihan [[^field|In the bar]] diatur ke [[^field|Hide]]. |
+
+### Widget
+
+| Widget | Pengaturan | Yang dilihat pembaca |
+| --- | --- | --- |
+| [[Docs/Modul Interface/Canvas/Widget/Basic/Text|Text]] | `Pesanan {pesanan.Nomor} untuk {pesanan.Pelanggan}` | Judul sesuai pesanan. |
+| [[Docs/Modul Interface/Canvas/Widget/Basic/Text|Text]] | `Lewat jatuh tempo`, dengan [[^field|Visible]] berisi `terlambat` | Peringatan yang hanya tampil bila pesanan terlambat. |
+| [[Docs/Modul Interface/Canvas/Widget/Interface/Table|Table]] | Item pesanan, dengan Filter pesanan sama dengan `pesanan` | Hanya item pesanan tersebut. |
+| [[Docs/Modul Interface/Canvas/Widget/Basic/Text|Text]] | `Total {total}` | Total item pesanan. |
+| [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Button]] | [[^field|Open a Canvas]] ke Canvas pelanggan dengan Parameter `pelanggan` | Riwayat pelanggan dibuka dengan satu klik. |
+
+### Membukanya
+
+1. Buka Table pesanan.
+2. Klik kanan sebuah pesanan ➜ [[^field|Open in]] ➜ pilih Canvas.
+3. Pilih pesanan lain pada bilah Parameter bila perlu.
+
+### Hasil yang dirasakan
+
+- Satu desain melayani semua pesanan. Pesanan baru langsung dapat dibuka tanpa pekerjaan tambahan.
+- Peringatan muncul sendiri ketika pesanan melewati jatuh tempo.
+- Rincian satu pesanan dapat dikirim ke pelanggan lewat [[^field|Copy public link]] tanpa membuka pesanan lain. Lihat [[Docs/Modul Interface/Canvas/Mempublikasi#Membagikan Satu Row|Membagikan Satu Row]].

@@ -21,6 +21,10 @@ Halaman kerja Canvas terdiri dari bilah navigasi di bagian atas dan area kerja d
 | [[^button/save|Save]]              | Menyimpan perubahan. Aktif ketika ada perubahan. Lihat [[#Menyimpan Perubahan]].                                                               |
 | [[^button/refresh|Refresh]]        | Memuat ulang tampilan. Lihat [[#Menyegarkan Canvas]].                                                                                          |
 
+### Bilah Parameter
+
+Di antara bilah navigasi dan area kerja terdapat bilah [[Docs/Modul Interface/Canvas/Parameter|Parameter]] untuk mengganti nilai yang dipakai Canvas. Pada layar kecil, bilah ini menjadi satu tombol [[^field|Parameters]]. Bilah tidak tampil di View Mode bila tidak ada Parameter yang ditampilkan.
+
 ### Mode View dan Edit
 
 Canvas memiliki dua mode yang dapat dipilih melalui toggle [[^field|mode]]:
@@ -73,7 +77,9 @@ Perintah yang ditampilkan sebagai contoh pada Canvas kosong:
 | `/vertical` | Tambah Layout mode Vertical     |
 | `/horizontal` | Tambah Layout mode Horizontal |
 | `/text`     | Tambah Teks Kosong              |
-| `/table`    | Tamabh Tabel Kosong             |
+| `/table`    | Tambah Tabel Kosong             |
+| `/button`   | Tambah Button                   |
+| `/gallery`, `/kanban`, `/timeline`, `/gantt`, `/space` | Tambah widget yang menampilkan Row |
 
 ### Header Toolbar dan Design Toolbar
 
@@ -81,7 +87,7 @@ Pada Edit Mode, klik kiri layout atau widget untuk memfokuskannya dan otomatis m
 
 | Toolbar                | Fungsi                                                                                                                              |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Header Toolbar         | Pintasan aksi widget, misalnya memilih data sumber, mengatur Query, memindahkan, dan menghapus widget.                              |
+| Header Toolbar         | Pintasan aksi widget, misalnya memilih data sumber, mengatur Query, [[^field|Visible]], [[^field|On click]], memindahkan, dan menghapus widget. |
 | Design Toolbar         | Pengaturan tata letak dan tampilan widget.                                                                                          |
 
 >**note** Isi toolbar berbeda pada layout dan setiap widget

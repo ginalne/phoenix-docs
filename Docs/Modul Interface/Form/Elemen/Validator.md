@@ -66,12 +66,16 @@ Expression membuat Elemen menjadi wajib hanya saat kondisinya terpenuhi. Hasil [
 Aturan penulisan expression pada Validator:
 
 - Hasil expression harus [[Docs/Tipe Data/Boolean|Boolean]]. *Checker* akan memeriksanya.
-- Parameter pada expression merujuk ke nama [[^field|Alias]] Input Elemen yang ada di Form.
+- Nilai pada expression merujuk ke [[Docs/Modul Interface/Form/Elemen/Binding#Alias|Alias]] Elemen input di Form. Ketik `@` untuk memilihnya.
 - Expression dihitung ulang saat pengisi mengisi Form, sehingga Elemen dapat berubah dari tidak wajib menjadi wajib selama pengisian.
 
 | Contoh expression | Arti |
 | ----------------- | ---- |
-| `Email not empty` | Elemen menjadi wajib bila isian dengan [[^field|Label]] "Email" sudah terisi. |
+| `email not empty` | Elemen menjadi wajib bila isian dengan [[^field|Alias]] `email` sudah terisi. |
+| `jenis_pelanggan == Perusahaan` | Elemen menjadi wajib bila pilihan yang diambil adalah [[^value/enumdata|Perusahaan]]. |
+
+>**note** Diperiksa kembali oleh server
+> Saat Form dikirim, server menghitung ulang [[^field|Required]] dan menolak isian wajib yang kosong. Bila expression kosong atau gagal dihitung, Elemen dianggap tidak wajib.
 
 ## Praktik Terbaik
 
@@ -86,7 +90,7 @@ Aturan penulisan expression pada Validator:
 - Validator adalah aturan yang harus dipenuhi isian sebelum Form dapat dikirim.
 - Saat ini hanya ada [[^field|Required]], dan hanya pada Elemen input.
 - [[^field|Required]] diisi dengan nilai statis atau [[Docs/Tipe Data/Expression]], dipilih lewat ikon saklar di sebelah kanan label.
-- Expression harus menghasilkan [[Docs/Tipe Data/Boolean|Boolean]] dan merujuk ke nama [[^field|Label]] Elemen di Form.
+- Expression harus menghasilkan [[Docs/Tipe Data/Boolean|Boolean]] dan merujuk ke [[^field|Alias]] Elemen di Form.
 - [[^field|Required]] tidak berlaku bila [[^field|Visible]] atau [[^field|Enable]] bernilai [[^value/boolean/false]].
 
 ## FAQ : Pertanyaan yang Sering Diajukan
@@ -99,5 +103,5 @@ Aturan penulisan expression pada Validator:
 >**Apakah akan ada Validator selain Required?**
 >Saat ini hanya [[^field|Required]] yang tersedia.
 >**Bagaimana membuat isian wajib hanya pada kondisi tertentu?**
->Beralih ke expression lewat ikon saklar di sebelah kanan label [[^field|Required]], lalu tulis kondisinya, misalnya `Email not empty`.
+>Beralih ke expression lewat ikon saklar di sebelah kanan label [[^field|Required]], lalu tulis kondisinya, misalnya `email not empty`.
 

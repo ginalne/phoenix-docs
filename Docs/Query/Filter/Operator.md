@@ -31,8 +31,18 @@ Operator menentukan cara nilai [[Docs/Tipe Data/Column]] dibandingkan dengan [[D
 > **note** Like membedakan huruf besar dan kecil
 > Operand `cilegon` tidak menemukan nilai `Cilegon`. Tulis Operand dengan huruf besar dan kecil yang sama seperti datanya.
 
-> **warning** Operator yang belum dapat digunakan
-> [[^field|Belong To]] (`3`), [[^field|Not Belong To]] (`!3`), [[^field|Have]] (`E`), [[^field|Don't Have]] (`!E`), dan [[^field|Group]] (`G`) tampil pada daftar, tetapi belum dapat digunakan. Query menampilkan pesan [[^field|Filter Operator Belong/Have Cannot Be Used Yet]].
+## Relation
+
+Relation menyaring Row berdasarkan data di Table lain yang terhubung lewat Column bertipe [[Docs/Tipe Data/Row]].
+
+| Pilihan | Row lolos bila |
+| --- | --- |
+| [[^field|Has data in]] | Ada Row di Table lain yang menunjuk ke Row ini. |
+| [[^field|Has no data in]] | Tidak ada Row di Table lain yang menunjuk ke Row ini. |
+| [[^field|Is part of]] | Row yang dirujuk memenuhi kondisi di bagian [[^field|Where]]. |
+| [[^field|Is not part of]] | Row yang dirujuk tidak memenuhi kondisi di bagian [[^field|Where]]. |
+
+Bagian [[^field|Where]] bersifat opsional pada dua pilihan pertama. Contohnya, Table pelanggan dengan [[^field|Has no data in]] Table pesanan dan [[^field|Where]] tanggal lebih besar dari `TODAY() - 90` menampilkan pelanggan yang tidak memesan selama 90 hari terakhir.
 
 ## Menambahkan Filter
 
@@ -41,6 +51,10 @@ Operator menentukan cara nilai [[Docs/Tipe Data/Column]] dibandingkan dengan [[D
 3. Pilih Column. Selain Column milik Table, tersedia [[^field|ID]], [[^field|Created At]], dan [[^field|Updated At]].
 4. Pilih operator.
 5. Isi [[Docs/Query/Filter/Operand|Operand]] bila operator membutuhkannya.
+
+Selain [[^button/add|Filter]], tersedia [[^button/add|Group]] untuk menyatukan beberapa kondisi dan [[^button/add|Relation]] untuk memeriksa Table lain. Menu pada setiap kondisi berisi [[^field|Make a group]], [[^field|Take out of the group]], [[^field|Move up]], [[^field|Move down]], [[^field|Duplicate]], dan [[^field|Delete]].
+
+Bila kondisinya lebih dari satu, kalimat di bawah Filter merangkum cara kondisi tersebut dibaca.
 
 ## Menggabungkan Beberapa Filter
 
@@ -60,6 +74,8 @@ Bila [[^field|AND]] dan [[^field|OR]] dipakai bersamaan, [[^field|AND]] didahulu
 | 3 | [[^field|AND]] | [[^field/column|Total]] lebih besar dari [[^value/number|150000]] |
 
 Kondisi 2 dan 3 dihitung lebih dulu. Hasilnya adalah semua pesanan berstatus [[^value/enumdata|Menunggu]], ditambah pesanan berstatus [[^value/enumdata|Diproses]] yang totalnya lebih dari [[^value/number|150000]].
+
+Untuk mengubah urutannya, satukan kondisi 1 dan 2 ke dalam satu [[^field|Group]]. Hasilnya menjadi pesanan berstatus [[^value/enumdata|Menunggu]] atau [[^value/enumdata|Diproses]], dan semuanya bertotal lebih dari [[^value/number|150000]]. Group yang belum berisi kondisi tidak disimpan.
 
 ## Pesan Error
 

@@ -1,9 +1,7 @@
 ---
-    status: draft
+    status: release
     title: Widget Timeline
     description: Widget Timeline menampilkan satu data Table dalam urutan waktu pada Canvas.
-    tags:
-      draft
 ---
 # Widget Timeline
 
@@ -15,11 +13,11 @@ Berbeda dengan komponen [[Docs/Modul Interface/Timeline/Apa itu Timeline|Timelin
 
 ## Menambahkan Widget Timeline
 
-Ketik `/timeline` dalam [[^field|Type something here to add...]] untuk menampilkan variasi timeline lalu pilih salah satunya. Langkah lengkapnya ada di [[Docs/Modul Interface/Canvas/Widget/Menambahkan|Menambahkan Widget]].
+Ketik `/timeline` dalam [[^field|Type something here to add...]] untuk menambahkannya. Langkah lengkapnya ada di [[Docs/Modul Interface/Canvas/Widget/Menambahkan|Menambahkan Widget]].
 
 ## Antarmuka Widget Timeline
 
-![[Docs/Modul Interface/Form/Widget/Timeline/interface-widget-timeline.png]]
+![[Docs/Modul Interface/Canvas/Widget/Interface/interface-widget-timeline.png|Widget Timeline di Edit Mode]]
 Pada [[^mode/edit|Edit]], klik kiri widget untuk menampilkan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar]] di atas widget, [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel]] di bawah widget.
 
 ### Header Toolbar
@@ -28,8 +26,20 @@ Pada [[^mode/edit|Edit]], klik kiri widget untuk menampilkan [[Docs/Modul Interf
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | Ikon Timeline (paling kiri)                  | Menandai jenis widget.                                                                                                         |
 | Ikon pegangan ⋮⋮                          | Memindahkan widget ke posisi atau Layout lain.                                                                                 |
-| [[^field|Data]]                          | [[Docs/Tipe Data/Query]] untuk data yang ditampilkan widget. Klik [[^button/nolabel/q]] untuk membuka konfigurasi [[Docs/Tipe Data/Query]] yang mengikuti kaidah [[Docs/Tipe Data/Query#Timeline Output]] |
+| [[^field|Data]]                          | [[Docs/Tipe Data/Query]] untuk data yang ditampilkan widget. Klik [[^button/nolabel/q]] untuk membuka konfigurasi [[Docs/Tipe Data/Query]] dengan sumber [[Docs/Modul Data/Table/Apa itu Table|Table]]. |
+| [[^field|On click]] | Menentukan apa yang terjadi saat Row diklik. Lihat [[Docs/Tipe Data/Action]]. |
+| [[^field|Visible]] | Menampilkan widget hanya bila syaratnya terpenuhi. Lihat [[Docs/Modul Interface/Canvas/Binding#Menampilkan Widget dengan Syarat|Binding dalam Canvas]]. |
 | [[^button/delete|Remove]]                | Menghapus widget dari Canvas. Lihat [[#Menghapus Widget Timeline]].                                                               |
+
+### Pemilihan Column
+
+Setelah Query diatur, tampil bilah untuk memilih [[Docs/Tipe Data/Column]] yang dipakai widget. Pilihan bertanda [[^field|(auto)]] ditentukan oleh Phoenix dari Column pertama yang cocok.
+
+| Isian | Tipe data | Fungsi |
+| --- | --- | --- |
+| [[^field|Title]] | Column yang dapat ditulis sebagai teks | Nama setiap baris. |
+| [[^field|Start]] | Tanggal atau waktu | Awal bilah. |
+| [[^field|End]] | Tanggal atau waktu | Akhir bilah. |
 
 ### Layout Panel
 
@@ -58,17 +68,23 @@ Langkah menghapus Widget Timeline sama dengan menghapus widget lain. Lihat [[Doc
 >**danger** Dampak penghapusan
 > Menghapus widget akan menghapus semua konfigurasi yang ada termasuk Query yang sudah dibuat. Data sumber dan barisnya tetap aman. Setelah terhapus, aksi tidak bisa dikembalikan.
 
+## Batasan dan Catatan
+
+- Widget menampilkan paling banyak 200 Row. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
+- Data hanya ditampilkan dan tidak dapat diubah dari widget.
+- Row tanpa waktu tidak tampil. Jumlahnya tertulis di bawah widget.
+
 ## Praktik Terbaik
 
 - **Batasi data lewat [[Docs/Tipe Data/Query|Query]].** Tampilkan hanya data yang dibutuhkan pembaca agar widget tetap ringkas dan mudah dibaca.
 - **Atur [[^field|min.]] tinggi dan lebar.** Beri ruang cukup agar isi widget tidak terpotong oleh widget lain pada Canvas.
-- **Pastikan kolom Start dan End berformat waktu.** Gunakan format [[Docs/Tipe Data/DateTime]], [[Docs/Tipe Data/Date]], atau [[Docs/Tipe Data/DateTimeZone]] sesuai kaidah [[Docs/Tipe Data/Query#Timeline Output]].
+- **Pastikan kolom Start dan End berformat waktu.** Gunakan format [[Docs/Tipe Data/DateTime]], [[Docs/Tipe Data/Date]], atau [[Docs/Tipe Data/DateTimeZone]].
 
 ## FAQ : Pertanyaan yang Sering Diajukan
 
 > **faq**
 > **Query seperti apa yang dipakai Widget Timeline?**
-> Query harus mengikuti kaidah [[Docs/Tipe Data/Query#Timeline Output|Timeline Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
+> Query harus mengikuti kaidah [[Docs/Query/Output/Table|Table Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
 > **Mengapa widget hanya menampilkan satu data?**
 > Widget Timeline hanya menyajikan satu data. Untuk banyak Timeline Data dan Timeline Event, gunakan komponen [[Docs/Modul Interface/Timeline/Apa itu Timeline|Timeline]].
 > **Mengapa saya tidak dapat menggeser blok?**

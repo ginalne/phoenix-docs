@@ -29,6 +29,27 @@ Contoh berikut memakai Column pada Table pesanan.
 | [[^field/column|Status]] | [[Docs/Tipe Data/EnumData]] | Pilihan EnumData dari Enum pada Header Column |
 | [[^field/column|Diambil]] | [[Docs/Tipe Data/DateTime]] | Pemilih tanggal dan waktu |
 
+## Operand yang Dihitung
+
+Klik `fx` pada baris Filter untuk mengganti Operand menjadi [[Docs/Tipe Data/Expression]]. Nilainya dihitung setiap kali Query dijalankan.
+
+| Contoh | Arti |
+| --- | --- |
+| `TODAY()` | Tanggal hari ini. |
+| `TODAY() - 7` | Tujuh hari yang lalu. |
+| `pelanggan` | Nilai [[Docs/Modul Interface/Canvas/Parameter|Parameter]] bernama `pelanggan` pada Canvas. |
+
+Pilihan [[^field|When empty]] menentukan apa yang terjadi bila hasilnya kosong.
+
+| Pilihan | Hasil |
+| --- | --- |
+| [[^field|Automatic]] | Kondisi dilewati. Bila Expression memakai Parameter yang [[^field|Required]], tidak ada Row yang ditampilkan. |
+| [[^field|Skip this condition]] | Kondisi dilewati. |
+| [[^field|Show no Row]] | Tidak ada Row yang ditampilkan. |
+
+> **note** Canvas publik
+> Pada tautan publik, kondisi dengan Parameter kosong selalu tidak menampilkan Row, apa pun pilihannya. Dengan begitu, tautan tanpa nilai tidak membuka seluruh data.
+
 ## Hal yang Perlu Diperhatikan
 
 - Operand yang wajib tetapi dibiarkan kosong menampilkan pesan [[^field|Filter Value Must Be Filled]], dan perubahan Query belum disimpan.

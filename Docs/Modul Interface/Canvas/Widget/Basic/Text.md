@@ -1,9 +1,7 @@
 ---
-status: draft
+status: release
 title: Widget Text
 description: Widget Text menampilkan teks berformat pada Canvas, dengan bagian teks yang dapat diganti oleh nilai dari Query.
-tags:
-  draft
 ---
 # Widget Text
 
@@ -49,6 +47,17 @@ Data Panel (ikon kode) berisi daftar binding untuk mengganti teks dengan nilai d
 | --- | --- |
 | [[^button/add|Parse Query]] | Menambahkan binding ke daftar. Setiap binding mengganti teks dengan nilai dari Query yang mengikuti kaidah Single Output. |
 
+### Nilai Parameter di Dalam Teks
+
+Ketik `@` di dalam teks, lalu pilih [[Docs/Modul Interface/Canvas/Parameter|Parameter]] untuk menampilkan nilainya. Untuk Parameter bertipe [[Docs/Tipe Data/Row]], ketik titik untuk memilih Column, misalnya `{pesanan.Pelanggan}`.
+
+| Yang ditulis | Yang tampil |
+| --- | --- |
+| `Pesanan {pesanan.Nomor}` | Pesanan 1024 |
+| `Jatuh tempo {TEXT(pesanan.Tanggal, "dd/mm/yyyy")}` | Jatuh tempo 24/12/2026 |
+
+Isi kurung kurawal ditulis sebagai [[Docs/Tipe Data/Expression]]. Bila penulisannya salah, pesan kesalahan tampil di bawah widget selama Edit Mode. Selengkapnya lihat [[Docs/Modul Interface/Canvas/Binding|Binding dalam Canvas]].
+
 ## Menghapus Widget Text
 
 Langkah menghapus Widget Text sama dengan menghapus widget lain. Lihat [[Docs/Modul Interface/Canvas/Widget/Menghapus|Menghapus Elemen]].
@@ -60,6 +69,7 @@ Langkah menghapus Widget Text sama dengan menghapus widget lain. Lihat [[Docs/Mo
 
 - **Bedakan judul dan keterangan lewat ukuran font.** Gunakan font lebih besar dan [[^toggle/bold|Bold]] untuk judul, dan font lebih kecil untuk keterangan.
 - **Gunakan binding untuk teks yang berubah.** Ganti bagian teks dengan nilai dari Query pada Data Panel agar teks mengikuti data.
+- **Gunakan `@` untuk nilai Parameter.** Cara ini lebih sederhana daripada Parse Query bila nilainya sudah ada pada [[Docs/Modul Interface/Canvas/Parameter|Parameter]].
 - **Pastikan Query mengikuti kaidah [[Docs/Tipe Data/Query#Single Output|Single Output]].** Query yang tidak sesuai membuat nilai tidak tampil dengan benar.
 - **Atur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].** Beri ruang cukup agar teks tidak terpotong oleh widget lain pada Canvas.
 

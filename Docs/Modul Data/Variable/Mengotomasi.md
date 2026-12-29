@@ -25,7 +25,7 @@ Variable Data baru yang ditambahkan tidak memicu Event karena Variable tidak mem
 
 1. Buat [[Docs/Modul Logic/Flow/Flow Block/Event/Variable Event|Variable Event]] di [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] yang akan dipicu.
 2. Buka halaman kerja [[Docs/Modul Data/Variable/Apa itu Variable|Variable]].
-3. Klik [[^button/event|Event]] pada baris Variable Data yang diinginkan, atau klik kanan pada daftar Variable ➜ [[^field|Setup Event]].
+3. Klik [[^button/event|Event]] pada baris Variable Data yang diinginkan.
 4. Pada dialog Event, pilih Variable Event pada [[^field|Update]] dan/atau [[^field|Delete]] sesuai peristiwa yang ingin Anda tangani.
 5. Klik [[^button|Update]].
 

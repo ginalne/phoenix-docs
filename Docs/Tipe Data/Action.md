@@ -1,25 +1,57 @@
 ---
-    status: draft
+    status: release
     title: "Action"
-    description: Tipe Data untuk mendefinisikan aksi yang dijalankan oleh sebuah tombol
+    description: Penjelasan aksi yang dijalankan saat Button atau Row pada Canvas diklik
     pageDecoration:
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Action
 
-Action adalah [[Docs/Tipe Data/Pengenalan|Tipe Data]] yang mendefinisikan aksi, yaitu aksi terhadap [[Docs/Tipe Data/Row]] pada [[Docs/Modul Data/Table/Apa itu Table|Table]], membuka suatu halaman, atau membuka popup Interface.
+Action menentukan apa yang terjadi saat pembaca mengklik [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Widget Button]] atau sebuah [[Docs/Tipe Data/Row]] pada widget [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]].
 
 ## Penggunaan
 
-Action dipakai pada field [[^field|Action]] di [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Widget Button]] untuk menentukan apa yang terjadi saat tombol ditekan.
+| Widget | Yang diklik |
+| --- | --- |
+| [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Button]] | Tombol |
+| [[Docs/Modul Interface/Canvas/Widget/Interface/Table|Table]] | Row |
+| [[Docs/Modul Interface/Canvas/Widget/Interface/Gallery|Gallery]] dan [[Docs/Modul Interface/Canvas/Widget/Interface/Kanban|Kanban]] | Kartu |
+| [[Docs/Modul Interface/Canvas/Widget/Interface/Timeline|Timeline]] dan [[Docs/Modul Interface/Canvas/Widget/Interface/Gantt|Gantt]] | Bilah |
+| [[Docs/Modul Interface/Canvas/Widget/Interface/Space|Space]] | Objek |
+
+## Pilihan Aksi
+
+| Aksi | Hasil |
+| --- | --- |
+| [[^field|Nothing]] | Tidak terjadi apa-apa. |
+| [[^field|Fill Parameters]] | Mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]] pada Canvas yang sedang dibuka. |
+| [[^field|Open a Canvas]] | Membuka Canvas lain dan mengisi Parameternya. |
+| [[^field|Open a link]] | Membuka tautan `https://`, `mailto:`, atau `tel:`. |
+| [[^field|Start a Flow]] | Memulai [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]] yang dipilih. |
+
+## Mengatur Action
+
+1. Pada [[Docs/Modul Interface/Canvas/Antarmuka#Mode View dan Edit|Edit Mode]], pilih widget.
+2. Klik tombol [[^field|On click]] pada Header Toolbar.
+3. Pilih aksi, lalu lengkapi isiannya.
+
+Pada [[^field|Fill Parameters]] dan [[^field|Open a Canvas]], tentukan nilai untuk setiap Parameter. Pilihannya hanya yang cocok dengan tipe Parameter tersebut.
+
+| Nilai | Penjelasan |
+| --- | --- |
+| [[^field|Leave as it is]] | Parameter tidak diubah. |
+| [[^field|The Row that is clicked]] | Row yang diklik. |
+| Column | Nilai Column pada Row yang diklik. |
+| Parameter | Nilai Parameter pada Canvas yang sedang dibuka. |
+| Teks | Nilai yang Anda tulis. |
+
+## Hal yang Perlu Diperhatikan
+
+- Aksi berjalan di View Mode. Di Edit Mode, klik dipakai untuk memilih widget.
+- Pulser yang dimulai dari Row tidak menerima data Row tersebut.
+- Pada tautan publik, [[^field|Start a Flow]] harus diizinkan di konfigurasi [[Docs/Modul Interface/Canvas/Mempublikasi#Button pada Tautan Publik|Publish]].
 
 ## Format
 
->**note** Tipe data ini tidak memiliki format khusus.
-
-<!--
-  * [TODO] Action belum tersedia di aplikasi v0.15. Lengkapi cara mengisi Action, pilihan aksinya, dan screenshot setelah fiturnya ada. Lihat [[Improvement/06 - Kesenjangan dan Perbaikan]].
--->
+>**note** Action tidak dapat dipilih sebagai tipe data [[Docs/Tipe Data/Column]]. Action hanya diatur pada widget Canvas.

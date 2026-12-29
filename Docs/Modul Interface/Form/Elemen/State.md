@@ -93,19 +93,40 @@ Expression membuat State berubah mengikuti kondisi saat pengisi mengisi Form.
 Aturan penulisan expression pada State:
 
 - Hasil expression harus [[Docs/Tipe Data/Boolean|Boolean]]. *Checker* akan memeriksanya.
-- Parameter pada expression merujuk ke nama [[^field|Alias]] Elemen yang ada di Form.
+- Nilai pada expression merujuk ke [[Docs/Modul Interface/Form/Elemen/Binding#Alias|Alias]] Elemen input di Form. Ketik `@` untuk memilihnya.
 - Expression dihitung ulang saat pengisi mengisi Form, sehingga State dapat berubah selama pengisian.
+- Operator dan fungsi yang tersedia ada di [[Docs/Expression/Operator|Expression Operator]].
 
 | Contoh expression | Arti |
 | ----------------- | ---- |
-| `Asal Instansi not empty` | Bernilai [[^value/boolean/true]] bila isian dengan [[^field|Alias]] "Asal Instansi" sudah terisi. |
+| `asal_instansi not empty` | [[^value/boolean/true]] bila isian dengan Alias `asal_instansi` sudah terisi. |
+| `jenis_pelanggan == Perusahaan` | [[^value/boolean/true]] bila pilihan yang diambil adalah [[^value/enumdata|Perusahaan]]. Pilihannya diambil dari daftar yang muncul. |
+| `jumlah > 10 AND kota == "Cilegon"` | [[^value/boolean/true]] bila kedua kondisi terpenuhi. |
+| `SUM(item.jumlah) > 100` | [[^value/boolean/true]] bila jumlah semua baris pada Elemen [[Docs/Modul Interface/Form/Elemen/Input/Table]] dengan Alias `item` lebih dari [[^value/number|100]]. |
+
+### Nilai yang Dibaca Expression
+
+| Keadaan Elemen yang dirujuk | Nilai yang dibaca |
+| --- | --- |
+| [[^field|Visible]] bernilai [[^value/boolean/false]] | Isian terakhir. |
+| [[^field|Enable]] bernilai [[^value/boolean/false]] | Kosong, karena isiannya tidak disimpan. |
+| Berada pada baris Table atau List yang sama | Isian pada baris itu. |
+| Berada pada Table atau List lain | Semua baris, sehingga perlu diringkas dengan fungsi seperti `SUM` atau `COUNT`. |
+
+Bila expression kosong atau gagal dihitung, Elemen tetap dapat dipakai: Elemen tampil, aktif, tidak terkunci, dan tidak wajib.
+
+>**warning** Elemen yang saling bergantung
+> [[^field|Enable]] sebuah Elemen tidak boleh bergantung pada Elemen lain yang bergantung kembali padanya. *Binding checker* menampilkan pesan [[^field|Enable goes in circles]] beserta urutan Elemennya.
+
+>**note** Diperiksa kembali oleh server
+> Saat Form dikirim, server menghitung ulang [[^field|Enable]] dan [[^field|Required]]. Isian dari Elemen yang tidak aktif tidak disimpan.
 
 ## Praktik Terbaik
 
 * Gunakan **[[^field|Visible]] pada Layout** untuk menyembunyikan sekelompok Elemen sekaligus, daripada mengatur satu per satu.
 * Pilih **[[^field|Readonly]]** bila nilainya harus tetap tersimpan, dan **[[^field|Enable]]** bila nilainya tidak boleh tersimpan.
 * Mulailah dengan **nilai statis**, lalu beralih ke expression hanya bila State perlu berubah mengikuti isian.
-* Beri **[[^field|Label]] yang jelas dan berbeda** pada Elemen yang akan dirujuk oleh expression.
+* Beri **[[^field|Label]] yang jelas dan berbeda** pada Elemen yang akan dirujuk oleh expression, karena [[^field|Alias]] dibuat dari Label.
 * Periksa hasil ***checker*** sebelum menyimpan agar expression pasti menghasilkan Boolean.
 
 
@@ -114,7 +135,7 @@ Aturan penulisan expression pada State:
 - State menentukan apakah Elemen tampil, aktif, atau hanya dibaca oleh pengisi Form.
 - Ada tiga State: [[^field|Visible]], [[^field|Enable]], dan [[^field|Readonly]]. Elemen layout dan display hanya punya [[^field|Visible]].
 - Setiap State diisi dengan nilai statis atau [[Docs/Tipe Data/Expression]], dipilih lewat ikon saklar di sebelah kanan label.
-- Expression harus menghasilkan [[Docs/Tipe Data/Boolean|Boolean]] dan merujuk ke nama [[^field|Label]] Elemen di Form.
+- Expression harus menghasilkan [[Docs/Tipe Data/Boolean|Boolean]] dan merujuk ke [[^field|Alias]] Elemen di Form.
 - Elemen input hanya menyimpan ke [[Docs/Tipe Data/Row|Row]] bila [[^field|Enable]] aktif.
 - Elemen input baru selalu dimulai dengan [[^field|Visible]] dan [[^field|Enable]] aktif, [[^field|Readonly]] nonaktif.
 
@@ -128,7 +149,7 @@ Aturan penulisan expression pada State:
 >**Bila Layout disembunyikan, apakah isian di dalamnya tetap tersimpan?**
 >Elemen input di dalamnya tetap menyimpan ke [[Docs/Tipe Data/Row|Row]] selama [[^field|Enable]] miliknya aktif, karena [[^field|Visible]] tidak memengaruhi penyimpanan.
 >**Kapan memilih nilai statis dan kapan expression?**
->Pilih nilai statis untuk aturan yang selalu sama. Pilih expression bila State perlu berubah mengikuti isian lain, misalnya `Asal Instansi not empty`.
+>Pilih nilai statis untuk aturan yang selalu sama. Pilih expression bila State perlu berubah mengikuti isian lain, misalnya `asal_instansi not empty`.
 >**Bagaimana bila expression tidak menghasilkan Boolean?**
 >*Checker* pada kolom isian expression akan memeriksa dan memberi tahu Anda.
 

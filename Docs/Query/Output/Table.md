@@ -21,14 +21,18 @@ Contoh di atas menampilkan [[^field/column|Penerima]] dan [[^field/column|Pelaya
 3. Atur Column yang ditampilkan lewat [[^button/add|Show]] atau [[^button/add|Hide]]. Lewati langkah ini bila semua Column ingin ditampilkan.
 4. Tambahkan [[^button/add|Group]] dan [[^button/add|Aggregate]] bila data perlu diringkas.
 5. Tambahkan [[^button/add|Filter]] bila hanya sebagian Row yang dibutuhkan. Lihat [[Docs/Query/Filter/Operator|Query Filter Operator]].
+6. Atur [[Docs/Query/Order dan Limit|Order dan Limit]] bila urutan atau jumlah Row perlu ditentukan.
 
 | Bagian | Fungsi |
 | --- | --- |
 | [[^field|Show]] | Menampilkan hanya Column yang dipilih. |
 | [[^field|Hide]] | Menyembunyikan Column yang dipilih, Column lainnya tetap tampil. |
-| [[^field|Group]] | Mengelompokkan data berdasarkan nilai Column. |
+| [[^field|Group]] | Mengelompokkan data berdasarkan nilai Column. Column tanggal dapat dikelompokkan per hari, minggu, bulan, triwulan, atau tahun. |
 | [[^field|Aggregate]] | Menghitung nilai Column, misalnya jumlah (*sum*), rata-rata (*avg*), atau banyaknya data (*count*). |
 | [[^field|Filter]] | Menyaring Row berdasarkan nilai Column. |
+| [[^field|Filter on the summary]] | Menyaring hasil Group berdasarkan nilai Aggregate, misalnya hanya pelanggan dengan total di atas [[^value/number|150000]]. |
+| [[^field|Order]] | Mengurutkan hasil. |
+| [[^field|Limit]] | Membatasi jumlah hasil. |
 
 Pilih salah satu dari Show atau Hide. Setelah Show diisi, pilihan Hide tidak lagi tersedia.
 
@@ -46,5 +50,6 @@ Query yang belum diisi atau hasilnya tidak sesuai kaidah Table Output menampilka
 ## Lihat Juga
 
 - [[Docs/Tipe Data/Query]]
+- [[Docs/Query/Order dan Limit|Query Order dan Limit]]
 - [[Docs/Query/Filter/Operator|Query Filter Operator]]
 - [[Docs/Query/Filter/Operand|Query Filter Operand]]
