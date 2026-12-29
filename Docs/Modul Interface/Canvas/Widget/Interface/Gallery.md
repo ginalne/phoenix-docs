@@ -78,7 +78,7 @@ Langkah menghapus Widget Gallery sama dengan menghapus widget lain. Lihat [[Docs
 > **faq**
 > **Query seperti apa yang dipakai Widget Gallery?**
 > Query harus mengikuti kaidah [[Docs/Query/Output/Table|Table Output]]. Atur melalui [[^button/nolabel/q]] pada [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Header Toolbar|Header Toolbar]].
-> **Mengapa saya tidak dapat mengubah isi kartu?**
+> **Apakah isi kartu dapat diubah dari widget?**
 > Ya, lewat [[Docs/Modul Data/Table/Row Form|Row Form]]. Pilih [[^field|Open the Row Form]] pada [[^field|On click]], lalu klik kartu. Lihat [[Docs/Tipe Data/Action]].
 > **Bagaimana mengatur ukuran dan jarak widget?**
 > Gunakan [[Docs/Modul Interface/Canvas/Widget/Mengonfigurasi#Layout Panel|Layout Panel]] untuk mengatur [[^field|min.]], [[^field|padding]], dan [[^field|margin]].
