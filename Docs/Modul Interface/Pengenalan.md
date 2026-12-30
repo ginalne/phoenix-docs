@@ -20,6 +20,7 @@ Berikut adalah beberapa komponen yang bisa digunakan dalam modul ini:
 5. [[#Kanban]]
 6. [[#Canvas]]
 7. [[#Space]]
+8. [[#Page]]
 
 ## Table View
 
@@ -63,3 +64,8 @@ Space adalah ruang kerja yang menaungi dan mengorganisasi data dalam bentuk 3D (
 
 Lihat selengkapnya [[Docs/Modul Interface/Space/Apa itu Space]].
 
+## Page
+
+Page adalah komponen untuk menulis dokumen, seperti panduan kerja, penjelasan data, atau laporan. Angka dan tabel di dalamnya dapat diambil langsung dari Table dengan [[Docs/Tipe Data/Query]], sehingga isinya selalu mengikuti data terbaru.
+
+Lihat selengkapnya [[Docs/Modul Interface/Page/Apa itu Page]].

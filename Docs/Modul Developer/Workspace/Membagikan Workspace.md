@@ -149,6 +149,7 @@ Tim pengadaan perlu vendor memperbarui status pengiriman. Vendor tidak boleh mel
 
 - Siapa pun yang memiliki tautan dapat membuka Workspace, termasuk jika tautan itu diteruskan ke orang lain. Phoenix tidak mengetahui identitas tamu.
 - Batas tamu paling tinggi adalah [[^field|Build]].
+- Isi [[Docs/Modul Data/Table/Column Sensitive|Column Sensitive]] selalu tampil sebagai [[^field|(hidden)]] bagi tamu dan AI agent miliknya.
 - [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]], [[Docs/Modul Developer/Group/Apa itu Group|Group]], dan Workspace selalu tertutup bagi tamu.
 - Perubahan data oleh tamu dapat memicu [[Docs/Dasar/Apa itu Event|Event]] yang terhubung ke Flow.
 - Perubahan hak akses di halaman kerja Workspace langsung berlaku bagi tamu yang sedang membuka tautan.

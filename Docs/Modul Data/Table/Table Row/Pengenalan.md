@@ -16,6 +16,7 @@ Berikut adalah aksi yang bisa dilakukan untuk mengelolanya dalam halaman kerja T
 2. [[Docs/Modul Data/Enum/Enum Data/Mengubah]]
 3. [[Docs/Modul Data/Enum/Enum Data/Menghapus]]
 4. [[Docs/Modul Data/Enum/Enum Data/Menggabungkan]]
+5. [[Docs/Modul Data/Table/Table Row/Melihat Riwayat]]
 
 
 ### Menambahkan Row

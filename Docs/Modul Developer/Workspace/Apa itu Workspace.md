@@ -61,6 +61,7 @@ Berikut adalah halaman yang menjelaskan cara untuk mengelolanya:
 3. [[Docs/Modul Developer/Workspace/Menghapus]] Workspace.
 4. [[Docs/Modul Developer/Workspace/Menghubungkan AI|Menghubungkan AI ke Workspace]]
 5. [[Docs/Modul Developer/Workspace/Membagikan Workspace|Membagikan Workspace]] lewat tautan.
+6. [[Docs/Modul Developer/Workspace/Glossary|Mengatur Glossary]], daftar istilah yang dipakai anggota dan AI agent.
 
 ## Antarmuka
 

@@ -42,5 +42,6 @@ Bagian [[^field|Column]] pada dialog [[^field|Create New Table]] atau [[^field|U
 | [[^field|Format]]          | Format data Column. Pilih lewat [[^field|Select Data Format...]]. Selengkapnya lihat [[Docs/Tipe Data/Column]]. |
 | [[^field|Header]]          | Header yang dibutuhkan oleh Format tertentu. Bernilai [[^field|N/A]] (*not applicable*) jika Format tidak membutuhkannya. Contoh: Format bertipe [[Docs/Tipe Data/EnumData|EnumData]] membutuhkan Header [[Docs/Tipe Data/Enum|Enum]], dan Format bertipe [[Docs/Tipe Data/Node|Node]] membutuhkan Header [[Docs/Tipe Data/Tree|Tree]]. |
 | [[^field|Description]]     | Penjelasan singkat tentang isi Column.                                                                        |
+| [[^field|Sensitive]]       | Penanda Column berisi data pribadi atau rahasia. Isinya tidak terlihat oleh AI agent dan tamu. Lihat [[Docs/Modul Data/Table/Column Sensitive]]. |
 | [[^field|Alias]]           | Penanda Column yang dipilih sebagai Alias. Hanya satu Column yang dapat dipilih.                              |
 | [[^field|Action]]          | Berisi tombol [[^button/delete|Delete]] untuk menghapus Column dari dialog.                                  |

@@ -16,6 +16,9 @@ Publish adalah konfigurasi untuk mengubah Canvas menjadi dipublikasikan. Klik [[
 
 Tautan yang Active dapat dibuka oleh publik dalam View Mode saja. Jika Status [[^value/radio|Non-Active]], tautan tidak dapat dibuka karena Canvas tidak dalam status dipublikasikan.
 
+>**warning** Data pribadi ikut terbuka
+> Isi [[Docs/Modul Data/Table/Column Sensitive|Column Sensitive]] yang dipakai Canvas tetap tampil pada tautan publik. Konfigurasi Publish menampilkan peringatan bila Canvas memakainya.
+
 ## Parameter pada Tautan Publik
 
 Untuk setiap [[Docs/Modul Interface/Canvas/Parameter|Parameter]] yang diisi pembaca, tentukan siapa yang dapat mengubah nilainya.

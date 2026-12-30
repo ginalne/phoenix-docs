@@ -11,12 +11,13 @@
 ![[Docs/Modul Developer/Workspace/preview-workspace.png]]
 Halaman kerja Workspace menampilkan seluruh struktur ruang kerja dalam satu tabel. Kolom paling kiri berisi daftar [[^field|Folder/ Component]], sedangkan kolom di sebelah kanannya berisi hak akses yang dikelompokkan menjadi [[^field|Component Access]], [[^field|Data Access]], dan [[^field|Function Access]].
 
-Bilah navigasi Workspace memiliki empat tombol:
+Bilah navigasi Workspace memiliki lima tombol:
 
 | Tombol | Fungsi |
 | --- | --- |
 | [[^button/ai|Connect AI]] | Menghubungkan AI agent ke Workspace. Lihat [[Docs/Modul Developer/Workspace/Menghubungkan AI]]. |
 | [[^button/share|Share]] | Membagikan Workspace lewat tautan. Lihat [[Docs/Modul Developer/Workspace/Membagikan Workspace]]. |
+| [[^button/glossary|Glossary]] | Mengatur daftar istilah yang dipakai anggota dan AI agent. Lihat [[Docs/Modul Developer/Workspace/Glossary]]. |
 | [[^button/edit|Edit]] | Mengubah atribut Workspace seperti [[^field|Name]] dan [[^field|Description]]. |
 | [[^button/refresh|Refresh]] | Memuat ulang halaman kerja. |
 
