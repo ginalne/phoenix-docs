@@ -172,16 +172,31 @@ Anda dapat memakai broker sendiri, misalnya Mosquitto, atau layanan broker di in
 >**note** Broker harus dapat dijangkau dari internet
 > Server Phoenix yang menghubungi broker Anda. Broker yang hanya dapat dibuka dari jaringan rumah atau kantor tidak dapat dijangkau. Pakai TLS dan kata sandi pada broker yang terbuka ke internet.
 
-### Broker dari Phoenix
+### Phoenix Hub
 
 >**note** Segera hadir
-> Phoenix sedang menyiapkan broker siap pakai, sehingga Anda tidak perlu memasang broker sendiri. Alamatnya diumumkan di halaman ini setelah tersedia, dan rincian di bawah masih dapat berubah.
+> Phoenix Hub adalah broker siap pakai dari Phoenix, sehingga Anda tidak perlu memasang broker sendiri. Layanan ini belum dibuka, dan rincian di bawah masih dapat berubah.
 
-Format `info`, `state`, dan `online` di broker tersebut sama persis dengan halaman ini. Agar perangkat Anda siap memakainya, sediakan pengaturan berikut:
+Format `info`, `state`, dan `online` di Phoenix Hub sama persis dengan halaman ini. Setiap perangkat memiliki akun sendiri dan hanya dapat mengirim ke topic miliknya.
 
-- **Alamat dan port**, dengan dukungan TLS dan sertifikat publik. Port yang direncanakan adalah `8883`.
-- **Username dan password** untuk setiap perangkat. Satu akun direncanakan hanya untuk satu perangkat.
-- **Awalan topic** yang ditentukan Phoenix dan memuat garis miring.
+1. Buat Connection dengan pilihan [[^field|Phoenix hub]]
+2. Pada halaman kerja Connection, isi Device ID lalu klik [[^button/empty|Add device]]
+3. Salin nilai yang tampil ke pengaturan perangkat
+4. Tautkan perangkat ke sel bertipe [[Docs/Tipe Data/Thing]]. Lihat [[#Memeriksa Perangkat di Phoenix]]
+
+| Yang tampil | Kegunaan |
+| --- | --- |
+| [[^field|Server]] dan [[^field|Port (TLS)]] | Alamat broker. Perangkat harus mendukung TLS. |
+| [[^field|Username]] dan [[^field|Password]] | Akun untuk satu perangkat. |
+| [[^field|Topics start with]] | Awal topic yang sudah memuat Device ID, misalnya `phoenix/ab12cd34ef56/lamp-1`. Tambahkan `/info`, `/state`, atau `/online` di belakangnya. |
+
+>**warning** Password hanya tampil sekali
+> Phoenix tidak menyimpan password perangkat. Bila hilang, klik [[^button/empty|New password]] pada perangkat tersebut. Perangkat terputus sampai diisi dengan password yang baru.
+
+- **Satu akun hanya untuk satu perangkat.** Bila dua perangkat memakai akun yang sama, yang masuk belakangan memutus yang pertama.
+- **Tambahkan perangkat di Connection terlebih dahulu.** Device ID yang belum ditambahkan tidak dapat ditautkan.
+- Satu Connection dapat memuat paling banyak 200 perangkat.
+- [[^button/empty|Remove]] mencabut akun perangkat, sehingga perangkat tidak dapat masuk lagi.
 
 ## Mencoba Tanpa Perangkat
 
@@ -346,7 +361,7 @@ Bila ada pesan yang ditolak, alasannya tampil saat Anda membuka Thing dan pada h
 >Belum. Saat ini Phoenix hanya membaca data dari perangkat.
 
 <!--
-  * [TODO] Lengkapi [[#Broker dari Phoenix]] setelah broker Phoenix tersedia: alamat, port, cara mendapatkan akun perangkat, dan awalan topic.
+  * [TODO] Hapus catatan "Segera hadir" di [[#Phoenix Hub]] setelah layanannya dibuka, dan cocokkan lagi langkahnya dengan aplikasi.
   * [TODO] Tautkan kata Connection ke halaman komponennya setelah halaman itu ditulis (usulan: Docs/Modul Developer/Connection/Apa itu Connection).
 -->
 
