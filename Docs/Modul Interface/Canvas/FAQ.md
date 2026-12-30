@@ -20,15 +20,15 @@ Berikut adalah pertanyaan yang sering diajukan pada komponen Canvas:
 > **Apakah menghapus Canvas menghapus data sumber?**
 > Tidak. Menghapus Canvas hanya menghapus template dan propertinya, termasuk [[Docs/Tipe Data/Query]] pada widget. Namun tautan yang sudah dibagikan melalui [[#Mempublikasikan Canvas|Publish]] menjadi tidak valid.
 > **Apakah widget dapat dipakai untuk mengubah data sumber?**
-> Tidak. Widget bersifat lite: Query diatur melalui [[^button/nolabel/q]] pada Edit Mode, tetapi data hasil [[Docs/Tipe Data/Query|Query]] tidak dapat dimanipulasi dari Canvas. Untuk mengelola data, gunakan [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
+> Sebagian. Pembaca dapat mengubah satu Row lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]], dan memindahkan kartu pada [[Docs/Modul Interface/Canvas/Widget/Interface/Kanban|Kanban]] bila [[^field|Move cards]] aktif. Untuk mengelola data sepenuhnya, gunakan [[Docs/Modul Data/Table/Apa itu Table|Table]] atau [[Docs/Modul Interface/Table View/Apa itu Table View|Table View]].
 > **Untuk apa Parameter pada Canvas?**
-> [[Docs/Modul Interface/Canvas/Parameter|Parameter]] adalah nilai yang dapat diganti dan dipakai dalam Query widget. Dengan Parameter, satu desain Canvas dapat menampilkan informasi berbeda, misalnya dari satu pesanan ke pesanan lain, tanpa membuat Canvas baru.
+> [[Docs/Modul Interface/Canvas/Parameter|Parameter]] adalah nilai yang dapat diganti dan dipakai oleh widget. Dengan Parameter, satu desain Canvas dapat menampilkan informasi berbeda, misalnya dari satu pesanan ke pesanan lain, tanpa membuat Canvas baru.
 > **Apa bedanya Parameter dengan Binding?**
-> Parameter adalah nilai yang disiapkan pada Canvas, sedangkan [[Docs/Modul Interface/Canvas/Binding|Binding]] adalah pengikatan nilai tersebut ke Query pada widget.
+> Parameter adalah nilai yang disiapkan pada Canvas, sedangkan [[Docs/Modul Interface/Canvas/Binding|Binding]] adalah pengikatan nilai tersebut ke widget, misalnya pada Query, teks, dan [[^field|Visible]].
 > **Apa itu Template Canvas?**
 > [[#Template Canvas|Template]] adalah gabungan banyak widget yang sudah didesain dan siap dipakai. Tambahkan melalui perintah `/template` pada Edit Mode.
 > **Apakah Canvas yang dipublikasikan dapat dibuka siapa saja?**
-> Ya. Tautan [[^field|Link]] dengan Status [[^value/radio|Active]] dapat dibuka publik dalam View Mode, termasuk menekan widget Button. Pastikan Flow yang dipicu aman dijalankan publik.
+> Ya. Tautan [[^field|Link]] dengan Status [[^value/radio|Active]] dapat dibuka publik dalam View Mode. Nilai Parameter dan Flow pada widget Button hanya dapat dipakai publik setelah Anda izinkan di konfigurasi [[Docs/Modul Interface/Canvas/Mempublikasi|Publish]].
 > **Apa yang dapat dilakukan widget Button?**
-> Widget [[#Widget Canvas|Button]] dapat memicu [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui Flow Block [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]], atau membuka komponen apa pun.
+> Widget [[#Widget Canvas|Button]] dapat memicu [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] melalui Flow Block [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser]], mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]], atau membuka Canvas dan tautan lain.
 

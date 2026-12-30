@@ -33,6 +33,7 @@ Pada [[^mode/edit|Edit]], klik kiri widget untuk menampilkan [[Docs/Modul Interf
 | [[^toggle/search|Search]] (ikon kaca pembesar) | Toggle toolbar search. Memunculkan atau menyembunyikan toolbar search di bagian atas widget.                                   |
 | [[^field|Data]]                      | [[Docs/Tipe Data/Query]] untuk data yang ditampilkan widget. Klik [[^button/nolabel/q]] untuk membuka konfigurasi [[Docs/Tipe Data/Query]] yang mengikuti kaidah  [[Docs/Tipe Data/Query#Series Output]].  |
 | [[^field|Limit]]                         | Jumlah maksimal data yang muncul pada pie. Menampilkan [[^field|Empty]] bila belum diisi.                                     |
+| [[^field|On click]] | Menentukan apa yang terjadi saat irisan diklik, misalnya mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]]. Lihat [[Docs/Tipe Data/Action]]. |
 | [[^button/delete|Remove]]                | Menghapus widget dari Canvas. Lihat [[#Menghapus Widget Table]].                                                               |
 
 Tombol toggle yang aktif ditandai dengan latar berwarna.
@@ -84,6 +85,8 @@ Langkah menghapus Widget Table sama dengan menghapus widget lain. Lihat [[Docs/M
 ## FAQ : Pertanyaan yang Sering Diajukan
 
 > **faq**
+> **Bagaimana menyaring widget lain dengan mengklik irisan?**
+> Pilih [[^field|Fill Parameters]] pada [[^field|On click]], lalu isi Parameter dengan [[^field|What is clicked]]. Ikat Parameter tersebut ke [[Docs/Query/Filter/Operand|Filter]] widget lain. Klik irisan yang sama sekali lagi untuk mengosongkannya.
 > **Query seperti apa yang dipakai Widget Chart Pie?**
 > Query harus mengikuti kaidah [[Docs/Tipe Data/Query#Series Output|Series Output]]. Atur melalui [[^button/nolabel/q]] pada header toolbar.
 > **Apa fungsi Limit?**

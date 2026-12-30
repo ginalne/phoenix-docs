@@ -13,7 +13,14 @@ Klik kiri pada Widget di [[^mode/edit|Edit]] untuk memfokuskannya. Setelah itu m
 
 ## Header Toolbar
 
-Bilah konfigurasi atribut dan pintasan aksi yang selalu memiliki tombol [[^button/delete|Remove]] untuk menghapus Elemen.
+Bilah konfigurasi atribut dan pintasan aksi. Isinya berbeda pada setiap widget, kecuali tombol berikut:
+
+| Tombol | Fungsi |
+| --- | --- |
+| Daftar Parameter | Tampil bila widget memakai [[Docs/Modul Interface/Canvas/Parameter|Parameter]]. |
+| [[^field|On click]] | Menentukan apa yang terjadi saat widget diklik. Tampil pada [[Docs/Modul Interface/Canvas/Widget/Basic/Button|Button]] dan widget yang menampilkan [[Docs/Tipe Data/Row]]. Lihat [[Docs/Tipe Data/Action]]. |
+| [[^field|Visible]] | Menampilkan widget hanya bila syaratnya terpenuhi. Lihat [[Docs/Modul Interface/Canvas/Binding#Menampilkan Widget dengan Syarat|Binding dalam Canvas]]. |
+| [[^button/delete|Remove]] | Menghapus Elemen. |
 
 ## Layout Panel
 
@@ -28,7 +35,9 @@ Panel untuk mengatur ukuran, *padding*, *margin*, dan beberapa *styling* Elemen.
 
 ## Data Panel
 
-Panel untuk mengatur data widget. Setiap Elemen memiliki isi yang berbeda-beda dan mungkin tidak memiliki panel ini.
+Panel untuk mengatur data widget. Widget yang belum memiliki Query menampilkan [[^field|Pick the data to show]], dan widget yang memakai Parameter [[^field|Required]] menunggu sampai Parameter itu diisi.
+
+Setiap Elemen memiliki isi yang berbeda-beda dan mungkin tidak memiliki panel ini.
 
 ## Design Panel
 

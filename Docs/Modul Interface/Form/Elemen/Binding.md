@@ -49,15 +49,21 @@ Elemen input multi row seperti [[Docs/Modul Interface/Form/Elemen/Input/Table]] 
 
 ### Alias
 
-Alias bersifat opsional dan berfungsi mendaftarkan Elemen input sebagai parameter yang dapat dipakai Elemen lain, misalnya pada [[Docs/Tipe Data/Expression]] di [[Docs/Modul Interface/Form/Elemen/State]] dan [[Docs/Modul Interface/Form/Elemen/Validator]]. Tampilannya berupa checkbox. Saat checkbox bernilai [[^value/boolean/true]], kolom isian teks tampil untuk menulis nama Alias.
+Alias adalah nama Elemen input di dalam [[Docs/Tipe Data/Expression]], misalnya pada [[Docs/Modul Interface/Form/Elemen/State]] dan [[Docs/Modul Interface/Form/Elemen/Validator]]. Setiap Elemen input sudah memiliki Alias yang dibuat dari [[^field|Label]]. Elemen dengan Label "Jenis Pelanggan" memiliki Alias `jenis_pelanggan`. Bila Labelnya kosong, Alias mengikuti nama [[Docs/Tipe Data/Column]].
 
-Nama Alias harus unik dalam satu Form dan boleh memakai karakter ASCII apa pun.
+Isi kolom [[^field|Alias]] di Properties Panel bila Anda ingin memakai nama sendiri. Alias harus unik dalam satu Form, tanpa membedakan huruf besar dan kecil. Kata yang sudah dipakai Expression, seperti `and` dan `true`, tidak dapat dipakai.
+
+Mengganti Label atau Alias tidak merusak Expression yang sudah ditulis, karena Expression menyimpan Elemennya, bukan namanya.
 
 Contoh: Elemen dengan Alias `email` dapat dirujuk dengan expression `email not empty`.
 
+Alias juga dipakai untuk mengisi Form dari tautan, misalnya `?email=...`. Lihat [[Docs/Modul Interface/Form/Elemen/Value#Mengisi dari Tautan|Mengisi dari Tautan]].
+
 ### Title Submission
 
-Bagian [[^field|Binding]] pada Elemen input memiliki label [[^field|As Title]] dengan toggle [[^value/boolean|Yes]] atau [[^value/boolean|No]]. Isian yang diatur [[^value/radio|Yes]] menjadi title [[Docs/Modul Interface/Form/Submission]] dan ditandai bintang di samping [[^field|Column]]. Biasanya isian yang dipilih adalah nama pengisi, sehingga pencarian di Submission List menjadi mudah berdasarkan title.
+Saklar [[^field|As Title]] pada Elemen input menjadikan isiannya sebagai title [[Docs/Modul Interface/Form/Submission]]. Biasanya isian yang dipilih adalah nama pengisi, sehingga Submission mudah dicari di Submission List.
+
+Hanya satu Elemen dalam satu Form yang dapat menjadi title. Mengaktifkan [[^field|As Title]] pada Elemen lain memindahkannya. Pengaturan ini tersedia pada Elemen [[Docs/Modul Interface/Form/Elemen/Input/Basic]] dan [[Docs/Modul Interface/Form/Elemen/Input/Quiz]].
 
 ## Antarmuka Binding
 
@@ -68,9 +74,9 @@ Binding berada di Properties Panel, di bagian paling atas. Bagian yang tampil be
 | Bagian | Fungsi |
 | ------ | ------ |
 | [[^field|Table]] | Table header. Pada Elemen input terisi otomatis dari Layout. |
-| [[^field|Column]] | Column yang diikat oleh Elemen input. Bintang di sampingnya menandai isian title Submission. |
-| Checkbox Alias | Mengaktifkan Alias. Saat bernilai [[^value/boolean/true]], kolom isian teks Alias tampil. |
-| [[^field|As Title]] | Toggle [[^value/radio|Yes]] atau [[^value/radio|No]] untuk menjadikan isian sebagai title Submission. |
+| [[^field|Column]] | Column yang diikat oleh Elemen input. |
+| [[^field|Alias]] | Nama Elemen di dalam Expression, pada bagian [[^field|Name]]. Bila dibiarkan kosong, Alias otomatis yang dipakai tampil sebagai petunjuk. |
+| [[^field|As Title]] | Saklar untuk menjadikan isian sebagai title Submission. |
 
 ### Label Binding di Edit Mode
 
@@ -100,8 +106,8 @@ Pada [[Docs/Modul Interface/Form/Apa itu Form#Mode View dan Edit|Edit Mode]], Ph
 2. Klik kiri Elemen input yang berada di dalam Layout yang sudah terikat
 3. Pada bagian [[^field|Binding]], periksa [[^field|Table]] yang terisi otomatis
 4. Isi [[^field|Column]]
-5. Centang checkbox Alias lalu isi namanya bila Elemen ini akan dirujuk Elemen lain (opsional)
-6. Atur [[^field|As Title]] ke [[^value/radio|Yes]] bila isian ini menjadi title Submission (opsional)
+5. Isi [[^field|Alias]] bila Anda ingin mengganti nama otomatisnya (opsional)
+6. Aktifkan [[^field|As Title]] bila isian ini menjadi title Submission (opsional)
 7. Klik [[^button/save|Save]], atau tunggu *auto save* sekitar 3 detik
 
 ## Binding dan Submission
@@ -139,7 +145,7 @@ Pengisi tidak membutuhkan pengaturan akses tambahan. Saat pembuat Form memilih T
  - Tentukan **Table header pada Layout paling atas** sebelum mengatur Elemen input.
  - Pastikan **relasi Table sudah ada** (Column bertipe Row) sebelum memakai pivot.
  - Pilih **satu isian yang mudah dicari**, seperti nama pengisi, sebagai title Submission.
- - Beri **Alias singkat, jelas, dan unik** hanya pada Elemen yang akan dirujuk Elemen lain.
+ - Beri **[[^field|Label]] yang jelas** agar Alias otomatisnya mudah dikenali, dan isi Alias sendiri hanya bila perlu.
  - Setelah mengganti Table pada Layout, **periksa ulang Column** pada setiap Elemen input di dalamnya.
  - Perhatikan **pesan *binding checker*** dan selesaikan sebelum membagikan Form.
 
@@ -150,7 +156,8 @@ Pengisi tidak membutuhkan pengaturan akses tambahan. Saat pembuat Form memilih T
 - Pilihan pivot hanya tersedia bila Table header memiliki relasi, dan pilihannya kosong bila tidak ada.
 - Elemen input multi row ([[Docs/Modul Interface/Form/Elemen/Input/Table|Table]] dan [[Docs/Modul Interface/Form/Elemen/Input/List|List]]) mengisi Column dari Table lain yang memiliki Column bertipe [[Docs/Tipe Data/Row|Row]].
 - Setiap pengisian baru menambah [[Docs/Tipe Data/Row|Row]] baru. Mengubah isian yang sudah dikirim membutuhkan Submission ID.
-- Alias bersifat opsional, harus unik, boleh memakai karakter ASCII apa pun, dan dipakai Elemen lain sebagai parameter expression.
+- Alias dibuat otomatis dari [[^field|Label]], dapat diganti, dan harus unik dalam satu Form.
+- Hanya satu Elemen input yang dapat menjadi title Submission.
 - Mengganti Table pada Layout membuat Elemen input di dalamnya menampilkan pesan dari *binding checker*. Pesan tidak menghalangi Save maupun Publish.
 - Tautan update Submission tersimpan di *local cache* sehingga bergantung pada perangkat pengisi. Admin dapat mengirim ulang tautan lewat tombol Copy.
 - Pengisi tidak membutuhkan pengaturan akses tambahan untuk menambah Row lewat Form.
@@ -161,7 +168,7 @@ Pengisi tidak membutuhkan pengaturan akses tambahan. Saat pembuat Form memilih T
 - Binding mengikat Layout ke Table (table atau pivot) dan Elemen input ke Column.
 - Setiap pengisian baru menambah Row baru. Mengubah isian lama membutuhkan Submission ID.
 - Pivot membutuhkan relasi, yaitu Column bertipe [[Docs/Tipe Data/Row|Row]] dengan Header berupa Table header.
-- Alias mendaftarkan Elemen input sebagai parameter bagi Elemen lain, dan As Title menjadikan isian sebagai title Submission.
+- Alias adalah nama Elemen input di dalam Expression, dan As Title menjadikan isian sebagai title Submission.
 - Label binding di Edit Mode: Table ungu, pivot biru, Column oranye.
 - *Binding checker* menampilkan pesan bila binding belum lengkap atau tidak cocok, tanpa menghalangi Save atau Publish.
 
@@ -173,7 +180,7 @@ Pengisi tidak membutuhkan pengaturan akses tambahan. Saat pembuat Form memilih T
 >**Apakah mengisi Form lagi mengubah data yang lama?**
 >Tidak. Setiap pengisian baru menambah [[Docs/Tipe Data/Row|Row]] baru. Untuk mengubah isian yang sudah dikirim, gunakan Submission ID dari [[Docs/Modul Interface/Form/Apa itu Form#Submission List|Submission List]].
 >**Bagaimana Elemen lain memakai isian sebuah Elemen?**
->Aktifkan Alias pada Elemen input, lalu rujuk Alias tersebut pada expression, misalnya `email not empty`.
+>Tulis Alias Elemen tersebut pada expression, misalnya `email not empty`. Ketik `@` untuk memilihnya dari daftar.
 >**Apa fungsi As Title?**
 >[[^field|As Title]] menjadikan isian sebagai title Submission, biasanya nama pengisi, agar mudah dicari di Submission List.
 >**Mengapa muncul pesan bahwa header belum ditentukan?**

@@ -1,13 +1,11 @@
 ---
-    status: draft
+    status: release
     title: "Form Display : Tooltip"
     description: Tooltip adalah Elemen Display pada Form untuk menampilkan kotak informasi berisi label dan keterangan yang selalu terlihat oleh pengisi.
     pageDecoration:
       icon: x
       tree:
         priority: 0
-    tags:
-      draft
 ---
 # Form Display : Tooltip
 

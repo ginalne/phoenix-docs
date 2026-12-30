@@ -36,6 +36,7 @@ Pada area tabel terdapat:
 | --- | --- |
 | [[^button/add|Add Row]] | Menambahkan baris [[Docs/Tipe Data/Variable|Variable Data]] baru. |
 | [[^button/save|Save]] | Menyimpan perubahan data. |
+| [[^button/event|Event]] | Menghubungkan Variable Data dengan Event. Lihat [[Docs/Modul Data/Variable/Mengotomasi|Mengotomasi Variable]]. |
 | [[^button/delete|Delete]] | Menghapus data. |
 
 ## Interaksi Antarmuka Variable

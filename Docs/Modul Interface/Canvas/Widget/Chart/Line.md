@@ -29,6 +29,7 @@ Pada [[^mode/edit|Edit]], klik kiri widget untuk menampilkan [[Docs/Modul Interf
 | Ikon garis (paling kiri) | Menandai jenis widget. |
 | Ikon pegangan ⋮⋮ | Memindahkan widget ke posisi atau Layout lain. |
 | [[^field|Data]] | [[Docs/Tipe Data/Query]] untuk data yang ditampilkan widget. Klik [[^button/nolabel/q]] untuk membuka konfigurasi [[Docs/Tipe Data/Query]] yang mengikuti kaidah [[Docs/Tipe Data/Query#Series Output]] |
+| [[^field|On click]] | Menentukan apa yang terjadi saat titik diklik, misalnya mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]]. Lihat [[Docs/Tipe Data/Action]]. |
 | [[^button/delete|Remove]] | Menghapus widget dari Canvas. Lihat [[#Menghapus Widget Chart Line]]. |
 
 ### Layout Panel
@@ -45,6 +46,7 @@ Data Panel (ikon database) mengatur tiga sumbu chart: X, Y, dan Y2. Setiap sumbu
 | Ikon label (tag) | Toggle untuk menggunakan label pada sumbu. |
 | [[^field|tick]] | Banyaknya label pada sumbu. |
 | [[^field|format]] | Penulisan label. Kosong berarti default. |
+| Sumbu X berisi nama | Bila Query dikelompokkan berdasarkan [[Docs/Tipe Data/Row]], [[Docs/Tipe Data/EnumData]], atau [[Docs/Tipe Data/String]], sumbu X menampilkan namanya dengan jarak yang sama. |
 | [[^toggle/y2]] | Sumbu Y kedua (sisi kanan) dengan isi konfigurasi yang sama dengan sumbu Y. |
 
 ### Design Panel
@@ -97,6 +99,8 @@ Langkah menghapus Widget Chart Line sama dengan menghapus widget lain. Lihat [[D
 ## FAQ : Pertanyaan yang Sering Diajukan
 
 > **faq**
+> **Bagaimana menyaring widget lain dengan mengklik titik?**
+> Pilih [[^field|Fill Parameters]] pada [[^field|On click]], lalu isi Parameter dengan [[^field|What is clicked]]. Ikat Parameter tersebut ke [[Docs/Query/Filter/Operand|Filter]] widget lain. Klik titik yang sama sekali lagi untuk mengosongkannya.
 > **Query seperti apa yang dipakai Widget Chart Line?**
 > Query harus mengikuti kaidah [[Docs/Tipe Data/Query#Series Output|Series Output]]. Atur melalui [[^button/nolabel/q]] pada Header Toolbar.
 > **Apa arti toggle A pada min/max?**

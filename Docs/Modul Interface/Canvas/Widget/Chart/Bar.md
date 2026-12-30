@@ -30,6 +30,7 @@ Pada [[^mode/edit|Edit]], klik kiri widget untuk menampilkan [[Docs/Modul Interf
 | Ikon batang (paling kiri) | Menandai jenis widget. |
 | Ikon pegangan ⋮⋮ | Memindahkan widget ke posisi atau Layout lain. |
 | [[^field|Data]] | [[Docs/Tipe Data/Query]] untuk data yang ditampilkan widget. Klik [[^button/nolabel/q]] untuk membuka konfigurasi [[Docs/Tipe Data/Query]] yang mengikuti kaidah [[Docs/Tipe Data/Query#Series Output]] |
+| [[^field|On click]] | Menentukan apa yang terjadi saat batang diklik, misalnya mengisi [[Docs/Modul Interface/Canvas/Parameter|Parameter]]. Lihat [[Docs/Tipe Data/Action]]. |
 | [[^button/delete|Remove]] | Menghapus widget dari Canvas. Lihat [[#Menghapus Widget Chart Bar]]. |
 
 ### Layout Panel
@@ -105,6 +106,8 @@ Langkah menghapus Widget Chart Bar sama dengan menghapus widget lain. Lihat [[Do
 ## FAQ : Pertanyaan yang Sering Diajukan
 
 > **faq**
+> **Bagaimana menyaring widget lain dengan mengklik batang?**
+> Pilih [[^field|Fill Parameters]] pada [[^field|On click]], lalu isi Parameter dengan [[^field|What is clicked]]. Ikat Parameter tersebut ke [[Docs/Query/Filter/Operand|Filter]] widget lain. Klik batang yang sama sekali lagi untuk mengosongkannya.
 > **Query seperti apa yang dipakai Widget Chart Bar?**
 > Query harus mengikuti kaidah [[Docs/Tipe Data/Query#Series Output|Series Output]]. Atur melalui [[^button/nolabel/q]] pada Header Toolbar.
 > **Apa saja mode batang?**
