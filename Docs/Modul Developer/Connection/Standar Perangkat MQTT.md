@@ -186,7 +186,7 @@ Format `info`, `state`, dan `online` di Phoenix Hub sama persis dengan halaman i
 
 | Yang tampil | Kegunaan |
 | --- | --- |
-| [[^field|Server]] dan [[^field|Port (TLS)]] | Alamat broker. Perangkat harus mendukung TLS. |
+| [[^field|Server]] dan [[^field|Port (TLS)]] | Alamat broker, yaitu `mqtt.ginalne.com` dengan port `8883`. Perangkat harus mendukung TLS. |
 | [[^field|Username]] dan [[^field|Password]] | Akun untuk satu perangkat. |
 | [[^field|Topics start with]] | Awal topic yang sudah memuat Device ID, misalnya `phoenix/ab12cd34ef56/lamp-1`. Tambahkan `/info`, `/state`, atau `/online` di belakangnya. |
 
