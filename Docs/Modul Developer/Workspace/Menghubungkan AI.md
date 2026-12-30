@@ -177,6 +177,9 @@ Setiap Senin, tim penjualan menyiapkan ringkasan omzet per wilayah dan menandai 
 - **Satu koneksi untuk satu perangkat atau aplikasi**, agar mudah dicabut lewat [[^button/empty|Remove]] tanpa mengganggu yang lain.
 - **Hubungkan beberapa Workspace hanya jika saling berkaitan.** Semakin banyak Workspace, semakin banyak pula yang harus dibaca AI agent.
 - **Isi [[^field|Description]] komponen.** AI agent membacanya untuk memahami isi komponen.
+- **Jelaskan istilah tim di [[Docs/Modul Developer/Workspace/Glossary|Glossary]]**, dan cara kerjanya di [[Docs/Modul Interface/Page/Apa itu Page|Page]]. AI agent membaca keduanya.
+- **Tandai data pribadi sebagai [[Docs/Modul Data/Table/Column Sensitive|Sensitive]]** sebelum menghubungkan AI agent.
+- **[[Docs/Dasar/Mengarsipkan dan Menandai Komponen|Arsipkan]] komponen yang tidak dipakai** agar AI agent tidak salah memilih.
 - **Periksa [[^field|Activity]] secara berkala**, terutama dengan pilihan [[^field|Only changes]].
 
 ## Batasan dan Catatan
@@ -187,6 +190,7 @@ Setiap Senin, tim penjualan menyiapkan ringkasan omzet per wilayah dan menandai 
 - Perubahan data oleh AI agent memicu [[Docs/Dasar/Apa itu Event|Event]] seperti perubahan oleh pengguna.
 - Koneksi lewat halaman masuk berakhir jika tidak dipakai selama 30 hari. Koneksi lewat Token mengikuti [[^field|Works for]].
 - Catatan pada [[^field|Activity]] disimpan selama 90 hari.
+- Isi [[Docs/Modul Data/Table/Column Sensitive|Column Sensitive]] tampil sebagai [[^field|(hidden)]] bagi AI agent, kecuali Anda mengaktifkan [[^field|Also show values of columns marked as sensitive]] pada koneksinya.
 - Penghapusan yang dilakukan AI agent tidak dapat dikembalikan, sama seperti penghapusan oleh pengguna.
 
 <!--

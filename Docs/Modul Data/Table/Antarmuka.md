@@ -30,6 +30,7 @@ Tabel data memiliki dua kolom tambahan di luar Column yang Anda buat: [[^field|I
 | ------------------------------------- | -------------------------------------------------------------- |
 | [[^button/add|Add Row]]               | Menambahkan Row baru. Tersedia di bawah baris terakhir dan di bagian bawah halaman, keduanya berfungsi sama. |
 | [[^button/save|Save]]                 | Menyimpan perubahan pada Row. Aktif hanya ketika ada perubahan. |
+| [[^button/nolabel/history]]           | Melihat siapa yang menambah dan mengubah Row. Lihat [[Docs/Modul Data/Table/Table Row/Melihat Riwayat]]. |
 | [[^button/delete|Delete]]             | Menghapus Row.                                                 |
 
 ### Interaksi Antarmuka Table

@@ -85,6 +85,7 @@ Penjelasan lengkap area ini ada di [[Docs/Antarmuka#Area Manajemen Folder|Antarm
 | Mengubah nama folder | Klik kanan folder ➜ [[^field/rename|Rename]], selengkapnya lihat [[Docs/Dasar/Mengubah Nama Folder]] |
 | Menghapus folder atau komponen | Klik kanan folder atau komponen ➜ [[^button/delete|Delete]], selengkapnya lihat [[Docs/Dasar/Menghapus Folder]]. |
 | Memindahkan folder atau komponen | Nyalakan toggle [[^toggle/move]] di bagian atas Area Manajemen Folder, lalu *drag and drop*. Selengkapnya lihat [[Docs/Dasar/Memindahkan Komponen dan Folder]] |
+| Mengarsipkan atau menandai komponen utama | Klik kanan ➜ [[^field/archive|Archive]] atau [[^field/main|Mark as Main]], selengkapnya lihat [[Docs/Dasar/Mengarsipkan dan Menandai Komponen]]. |
 | Berpindah Workspace | Klik tombol berisi nama Workspace aktif, lalu pilih Workspace pada popup. |
 
 ## Praktik Terbaik

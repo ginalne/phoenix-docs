@@ -57,6 +57,7 @@ Modul [[Docs/Modul Interface/Pengenalan|Interface]] berisi komponen untuk menamp
 | [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] | Menyusun, menghubungkan, dan memetakan data atau presentasi secara visual. | [[Docs/Modul Interface/Canvas/Template/Pengenalan|Canvas Template]] dan [[Docs/Modul Interface/Canvas/Widget/Pengenalan|Canvas Widget]] |
 | [[Docs/Modul Interface/Space/Apa itu Space|Space]] | Menaungi dan mengorganisasi data dalam bentuk tiga dimensi. | [[Docs/Modul Interface/Space/Weather/Pengenalan|Space Weather]], [[Docs/Modul Interface/Space/Environment/Pengenalan|Space Environment]], dan [[Docs/Modul Interface/Space/Object/Pengenalan|Space Object]] |
 | [[Docs/Modul Interface/Form/Apa itu Form|Form]] | Membuat halaman isian yang dapat dipublikasikan agar pengisi mengirim data ke Table sebagai Row baru. | [[Docs/Modul Interface/Form/Elemen/Pengenalan|Elemen Form]] |
+| [[Docs/Modul Interface/Page/Apa itu Page|Page]] | Menulis dokumen seperti panduan dan laporan, dengan nilai yang mengikuti data terbaru. | [[Docs/Modul Interface/Page/Versi|Versi Page]] |
 
 ### Modul Logic
 
@@ -89,7 +90,7 @@ Komponen dari modul yang berbeda bekerja bersama. Data disimpan oleh modul Data,
 ```mermaid
 flowchart TB
     D["Data<br/>Variable, Enum, Table, Tree"]
-    I["Interface<br/>Table View, Gallery, Kanban,<br/>Timeline, Canvas, Space, Form"]
+    I["Interface<br/>Table View, Gallery, Kanban,<br/>Timeline, Canvas, Space, Form, Page"]
     L["Logic<br/>Flow"]
     V["Developer<br/>Group, Workspace, Model"]
     I -->|"&nbsp;membaca dan mengelola lewat Query&nbsp;"| D
@@ -147,6 +148,7 @@ Berikut adalah tautan penjelasan cara membuat komponen:
 *  [[Docs/Modul Interface/Canvas/Membuat Baru|Membuat Canvas]]
 *  [[Docs/Modul Interface/Space/Membuat Baru|Membuat Space]]
 *  [[Docs/Modul Interface/Form/Membuat Baru|Membuat Form]]
+*  [[Docs/Modul Interface/Page/Membuat Baru|Membuat Page]]
 *  [[Docs/Modul Developer/Group/Membuat Baru|Membuat Group]]
 *  [[Docs/Modul Developer/Workspace/Membuat Baru|Membuat Workspace]]
 *  [[Docs/Modul Developer/Model/Membuat Baru|Membuat Model]]
@@ -169,6 +171,7 @@ Menghapus komponen dapat menghilangkan isinya dan memutus relasi dari komponen l
 | [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]] | Template dan properti, termasuk Query. | Data sumber aman, tetapi tautan yang sudah dibagikan menjadi tidak valid. |
 | [[Docs/Modul Interface/Space/Apa itu Space|Space]] | Seluruh data dan konfigurasi Space, termasuk file 3D Environment. | Row sumber tidak terhapus. |
 | [[Docs/Modul Interface/Form/Apa itu Form|Form]] | Templat Form dan riwayat Submission. | Data yang sudah tersimpan tidak langsung terhapus, tautan publish menjadi tidak valid, dan pengisi yang sedang mengisi akan mengalami error saat mengirim. |
+| [[Docs/Modul Interface/Page/Apa itu Page|Page]] | Isi Page dan seluruh versinya. | Data sumber tetap aman. Tautan ke Page ini dari Page lain tidak dapat dibuka lagi. |
 | [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] | Flow Block dan riwayat Activity. | Flow Block Action yang sudah digunakan komponen lain terputus. |
 | [[Docs/Modul Developer/Group/Apa itu Group|Group]] | Daftar Workspace pada Group. | Group anak ikut terhapus dan Group tidak boleh masih memiliki pengguna. |
 | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Pengaturan akses Workspace. | Pemetaan pada Group terputus, tetapi komponen dan data tidak terhapus. Workspace *root* terakhir yang terhubung ke Group tidak dapat dihapus. |
@@ -176,7 +179,7 @@ Menghapus komponen dapat menghilangkan isinya dan memutus relasi dari komponen l
 | [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] | Tidak dapat dihapus. | Komponen unik per Pro. |
 
 >**danger** Penghapusan komponen tidak dapat dikembalikan
-> Saat ini komponen yang sudah dihapus tidak dapat dipulihkan. Pastikan komponen dan isinya memang sudah tidak dibutuhkan sebelum menghapus.
+> Saat ini komponen yang sudah dihapus tidak dapat dipulihkan. Bila komponen hanya sudah tidak dipakai, [[Docs/Dasar/Mengarsipkan dan Menandai Komponen|arsipkan]] saja. Pastikan komponen dan isinya memang sudah tidak dibutuhkan sebelum menghapus.
 
 ## Jelajahi Lebih Lanjut
 
