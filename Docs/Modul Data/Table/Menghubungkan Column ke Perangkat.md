@@ -48,6 +48,8 @@ Setiap Row menampilkan nilai perangkatnya masing-masing. Satu Column Thing dapat
 
 ## Mengubah Perangkat dari Sel
 
+![[Docs/Modul Data/Table/two-way-table.png|Kecerahan lampu yang sedang menunggu jawaban perangkat]]
+
 1. Buka halaman kerja Table
 2. Klik sel pada Column [[^field|Two-way (changes the device)]]
 3. Nilai [[Docs/Tipe Data/Boolean]] langsung berganti. Untuk tipe lain, ketik nilainya lalu tekan `Enter`, atau `Esc` untuk membatalkan
