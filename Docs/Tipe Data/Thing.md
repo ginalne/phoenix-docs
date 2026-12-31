@@ -34,17 +34,23 @@ Satu perangkat dapat ditautkan ke beberapa sel. Namun, setiap sel memiliki riway
 
 Klik sel Thing untuk membukanya.
 
-![[Docs/Tipe Data/history-thing.png|Thing yang dibuka, dengan riwayat suhu selama satu jam terakhir]]
+![[Docs/Tipe Data/history-thing.png|Thing yang dibuka, dengan riwayat suhu selama setahun terakhir]]
 
 | Bagian | Isi |
 | --- | --- |
 | Status | Lihat [[#Status Perangkat]]. |
 | [[^field|Last heard]] | Waktu terakhir perangkat mengirim pesan. |
 | Daftar nilai | Setiap properti perangkat dengan nilai terbarunya. Nilai tampak pudar bila perangkat tidak [[^field|Online]], karena mungkin sudah tidak sesuai. |
-| [[^button/empty|History]] | Menampilkan grafik properti tersebut untuk satu [[^field|Hour]], [[^field|Day]], [[^field|Week]], atau [[^field|Month]]. |
+| [[^button/empty|History]] | Menampilkan grafik properti tersebut untuk [[^field|Hour]], [[^field|Day]], [[^field|Week]], [[^field|Month]], [[^field|Year]], atau seluruh riwayatnya ([[^field|All]]). |
 | [[^field|Show as a list]] | Menampilkan riwayat sebagai daftar waktu dan nilai. |
 
-Riwayat disimpan selama 30 hari. Yang dicatat hanya perubahan nilai, sejak perangkat ditautkan. Pada periode yang panjang, grafik menampilkan nilai rata-rata beserta nilai terendah dan tertingginya.
+Riwayat mencatat setiap perubahan nilai sejak perangkat ditautkan, dan disimpan tanpa batas waktu.
+
+- **Angka.** Pada periode yang panjang, garis menunjukkan nilai rata-rata. Area yang lebih terang menunjukkan rentang dari nilai terendah sampai tertinggi.
+- **Teks dan nyala atau mati.** Nilai ini tidak memiliki rata-rata, sehingga grafik menampilkan paling banyak 500 perubahan terakhir pada periode tersebut.
+
+>**note** Pengelola server dapat membatasi riwayat
+> Bila server Phoenix Anda diatur untuk menghapus riwayat lama, rincian setiap perubahan hilang setelah batas tersebut. Rata-rata, nilai terendah, dan nilai tertinggi setiap jam tetap tersimpan.
 
 ## Status Perangkat
 
