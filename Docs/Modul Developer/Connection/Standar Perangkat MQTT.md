@@ -12,7 +12,7 @@
 # Standar Perangkat MQTT
 
 >**note** Standar ini berlaku mulai Phoenix v0.17
-> Saat ini Phoenix hanya **membaca** data dari perangkat. Mengirim perintah ke perangkat, misalnya menyalakan lampu dari Phoenix, belum tersedia.
+> Dengan standar ini, Phoenix dapat membaca nilai dari perangkat dan mengubahnya, misalnya menyalakan lampu dari sebuah sel.
 
 Halaman ini menjelaskan cara sebuah perangkat berbicara dengan Phoenix lewat MQTT, protokol pesan ringan yang umum dipakai perangkat IoT. Siapa pun boleh memakainya, baik untuk perangkat rakitan sendiri maupun produk yang dijual.
 
@@ -27,6 +27,12 @@ Perangkat mengirim tiga jenis pesan. Ketiganya dikirim dengan *retain*, sehingga
 | `{prefix}/{device}/info` | [[#Pesan info]]: perkenalan perangkat, berisi nama, model, dan daftar properti. | Setiap kali terhubung ke broker. |
 | `{prefix}/{device}/state` | [[#Pesan state]]: nilai terbaru dari properti. | Setelah terhubung, lalu setiap kali ada nilai yang berubah. |
 | `{prefix}/{device}/online` | [[#Pesan online]]: tanda hidup, `1` atau `0`. | `1` setelah terhubung, `0` saat dimatikan atau terputus. |
+
+Perangkat yang boleh diubah dari Phoenix juga mendengarkan satu topic:
+
+| Topic | Isi | Kapan diterima |
+| --- | --- | --- |
+| `{prefix}/{device}/set` | [[#Pesan set]]: nilai yang diminta Phoenix. | Saat pengguna atau Flow mengubah nilai. |
 
 Contoh untuk lampu dengan Device ID `lamp-1`:
 
@@ -47,12 +53,16 @@ devices/lamp-1/online
 flowchart LR
     P["Perangkat"] -->|&nbsp;info, state, online&nbsp;| B["Broker MQTT"]
     B -->|&nbsp;Diteruskan&nbsp;| C["Connection"]
+    C -.->|&nbsp;set&nbsp;| B
+    B -.->|&nbsp;set&nbsp;| P
     C -->|&nbsp;Nilai terbaru&nbsp;| T["Thing"]
 ```
 
 1. Perangkat terhubung ke broker MQTT dan mengirim pesannya di sana, bukan langsung ke Phoenix.
 2. Phoenix terhubung ke broker yang sama lewat komponen Connection, lalu mendengarkan ketiga topic.
 3. Nilai yang diterima tampil pada [[Docs/Tipe Data/Thing]] yang ditautkan ke perangkat tersebut.
+
+Garis putus-putus menandakan permintaan perubahan dari Phoenix, yang hanya berlaku untuk perangkat yang mendukungnya.
 
 ## Topic
 
@@ -62,11 +72,10 @@ Setiap topic terdiri dari tiga bagian: `{prefix}/{device}/{jenis}`.
 | --- | --- |
 | `{prefix}` | Awalan yang sama dengan [[^field|Topic prefix]] pada Connection. Nilai bawaannya `devices`. Awalan boleh memuat garis miring, misalnya `gedung-a/lantai-2`. |
 | `{device}` | Device ID, penanda unik perangkat di bawah satu awalan. Pakai 1 sampai 64 karakter dari `A-Z`, `a-z`, `0-9`, `_`, dan `-`. Huruf besar dan kecil dibedakan. |
-| `{jenis}` | `info`, `state`, atau `online`, ditulis dengan huruf kecil. |
+| `{jenis}` | `info`, `state`, `online`, atau `set`, ditulis dengan huruf kecil. |
 
 - Buat awalan sebagai **pengaturan** di perangkat, bukan nilai tetap di dalam kode, karena setiap broker dapat memakai awalan yang berbeda.
 - Jangan mengganti Device ID setelah perangkat dipakai. Phoenix menganggap Device ID baru sebagai perangkat lain, dan riwayat nilainya dimulai dari awal.
-- Nama `{prefix}/{device}/set` dicadangkan untuk keperluan Phoenix di kemudian hari. Jangan memakainya untuk hal lain.
 
 ## Pesan info
 
@@ -77,13 +86,14 @@ Pesan `info` memperkenalkan perangkat. Isinya satu objek JSON.
   "name": "Lampu Meja",
   "model": "Lampu 1",
   "properties": {
-    "power": { "type": "boolean", "name": "Daya" },
+    "power": { "type": "boolean", "name": "Daya", "writable": true },
     "brightness": {
       "type": "number",
       "name": "Kecerahan",
       "unit": "%",
       "min": 0,
-      "max": 100
+      "max": 100,
+      "writable": true
     },
     "temperature": {
       "type": "number",
@@ -110,6 +120,7 @@ Kunci di dalam `properties` adalah nama properti, misalnya `brightness`. Pakai 1
 | `name` | Tidak | Nama yang tampil kepada pengguna. Paling panjang 100 karakter. |
 | `unit` | Tidak | Satuan, misalnya `%` atau `°C`. Paling panjang 20 karakter. |
 | `min` dan `max` | Tidak | Batas nilai untuk `number`. Nilai di luar batas ditolak. |
+| `writable` | Tidak | `true` bila properti boleh diubah dari Phoenix. Lihat [[#Pesan set]]. |
 
 >**warning** Satu kesalahan membatalkan seluruh info
 > Bila ada properti tanpa `type` yang benar atau dengan nama yang tidak sesuai aturan, seluruh pesan `info` ditolak dan Phoenix tetap memakai `info` yang terakhir diterima.
@@ -154,16 +165,54 @@ Bila perangkat dimatikan dengan sengaja, kirim `0` sebelum memutus koneksi, kare
 >**warning** Tanpa last will, perangkat yang mati tetap tampil Online
 > Phoenix tidak menebak dari lamanya perangkat diam, karena banyak sensor memang jarang mengirim nilai.
 
+## Pesan set
+
+Bagian ini hanya untuk perangkat yang boleh diubah dari Phoenix. Sensor yang hanya melaporkan nilai tidak memerlukannya.
+
+Tandai properti yang boleh diubah dengan `"writable": true` di [[#Pesan info]], lalu dengarkan topic `{prefix}/{device}/set`. Phoenix mengirim nilai yang diminta dengan bentuk yang sama seperti [[#Pesan state]]:
+
+```json
+{ "brightness": 40 }
+```
+
+Nilai `boolean` selalu dikirim sebagai `true` atau `false`.
+
+### Menjawab Permintaan
+
+Jawabannya adalah pesan `state`. Tidak ada pesan konfirmasi lain.
+
+1. Periksa nama properti, tipe, dan batas nilainya
+2. Terapkan nilai tersebut
+3. Segera kirim `state` yang berisi nilai itu, **termasuk bila nilainya sama dengan sebelumnya**
+
+Selama menunggu, sel di Phoenix menampilkan perubahan itu sebagai belum selesai. Hasilnya bergantung pada jawaban perangkat:
+
+| Jawaban perangkat | Hasil di Phoenix |
+| --- | --- |
+| `state` dengan nilai yang diminta | Perubahan berhasil. |
+| `state` dengan nilai lain, misalnya `40` untuk permintaan `43` | Sel menampilkan `40`, dengan keterangan bahwa perangkat memilih nilai lain. |
+| Tidak ada jawaban dalam 10 detik | Perubahan gagal, dan sel kembali ke nilai terakhir dari perangkat. |
+
+### Aturan Pengiriman
+
+- Setiap permintaan dikirim **satu kali**, dengan QoS 0 dan tanpa *retain*. Phoenix tidak mengulanginya.
+- Dengarkan `set` **sebelum** mengirim `online` berisi `1`, agar tidak ada permintaan yang terlewat.
+- Phoenix menolak perubahan selama perangkat [[^field|Offline]], dan tidak mengirimkannya setelah perangkat kembali. Lampu tidak akan menyala di malam hari karena permintaan di siang hari.
+- Abaikan properti yang tidak dikenal atau tidak boleh diubah.
+
+>**warning** Perangkat tetap harus memeriksa nilainya
+> Phoenix memeriksa tipe, `min`, dan `max` sebelum mengirim. Namun, siapa pun yang boleh mengirim ke topic `set` di broker Anda dapat mengirim nilai apa saja. Batasi hak kirim di broker, dan jangan mengandalkan Phoenix untuk keamanan alat seperti pemanas atau motor.
+
 ## Terhubung ke Broker
 
 | Pengaturan | Anjuran |
 | --- | --- |
 | Versi MQTT | 3.1.1 |
-| QoS | `1` untuk ketiga topic |
-| *Retain* | Ya, untuk ketiga topic |
+| QoS | `1` untuk `info`, `state`, dan `online` |
+| *Retain* | Ya, untuk `info`, `state`, dan `online` |
 | Ukuran pesan | Paling besar 65.536 byte. Pesan yang lebih besar ditolak. |
-| Frekuensi `state` | Hanya saat nilai berubah, dan sebaiknya tidak lebih dari sekali per detik |
-| Koneksi terputus | Sambungkan kembali secara otomatis, lalu kirim ulang `info`, `state`, dan `online` |
+| Frekuensi `state` | Saat nilai berubah atau saat menjawab `set`. Untuk nilai yang terus berubah, sebaiknya tidak lebih dari sekali per detik |
+| Koneksi terputus | Sambungkan kembali secara otomatis, dengarkan `set` bila dipakai, lalu kirim ulang `info`, `state`, dan `online` |
 
 ### Broker Milik Anda
 
@@ -176,7 +225,7 @@ Anda dapat memakai broker sendiri, misalnya Mosquitto, atau layanan broker di in
 
 Phoenix Hub adalah broker siap pakai dari Phoenix, sehingga Anda tidak perlu memasang broker sendiri.
 
-Format `info`, `state`, dan `online` di Phoenix Hub sama persis dengan halaman ini. Setiap perangkat memiliki akun sendiri dan hanya dapat mengirim ke topic miliknya.
+Format pesan di Phoenix Hub sama persis dengan halaman ini. Setiap perangkat memiliki akun sendiri, serta hanya dapat mengirim dan mendengarkan topic miliknya.
 
 1. Buat Connection dengan pilihan [[^field|Phoenix hub]]
 2. Pada halaman kerja Connection, isi Device ID lalu klik [[^button/empty|Add device]]
@@ -187,7 +236,7 @@ Format `info`, `state`, dan `online` di Phoenix Hub sama persis dengan halaman i
 | --- | --- |
 | [[^field|Server]] dan [[^field|Port (TLS)]] | Alamat broker, yaitu `mqtt.ginalne.com` dengan port `8883`. Perangkat harus mendukung TLS. |
 | [[^field|Username]] dan [[^field|Password]] | Akun untuk satu perangkat. |
-| [[^field|Topics start with]] | Awal topic yang sudah memuat Device ID, misalnya `phoenix/ab12cd34ef56/lamp-1`. Tambahkan `/info`, `/state`, atau `/online` di belakangnya. |
+| [[^field|Topics start with]] | Awal topic yang sudah memuat Device ID, misalnya `phoenix/ab12cd34ef56/lamp-1`. Tambahkan `/info`, `/state`, `/online`, atau `/set` di belakangnya. |
 
 >**warning** Password hanya tampil sekali
 > Phoenix tidak menyimpan password perangkat. Bila hilang, klik [[^button/empty|New password]] pada perangkat tersebut. Perangkat terputus sampai diisi dengan password yang baru.
@@ -227,7 +276,7 @@ mosquitto_sub -h localhost -v -t 'devices/#'
 
 ### Dengan Python
 
-Program ini berperan sebagai sensor suhu lengkap dengan *last will*. Pasang pustakanya dengan `pip install "paho-mqtt>=2"`.
+Program ini berperan sebagai lampu dengan pengukur suhu, lengkap dengan *last will*. Lampunya dapat diubah lewat `set`. Pasang pustakanya dengan `pip install "paho-mqtt>=2"`.
 
 ```python
 import json
@@ -238,13 +287,22 @@ import paho.mqtt.client as mqtt
 
 HOST, PORT, TLS = "localhost", 1883, False
 USERNAME, PASSWORD = None, None
-PREFIX, DEVICE = "devices", "sensor-1"
+PREFIX, DEVICE = "devices", "lamp-2"
 TOPIC = f"{PREFIX}/{DEVICE}"
 
 INFO = {
-    "name": "Sensor Gudang",
+    "name": "Lampu Gudang",
     "model": "Contoh Python",
     "properties": {
+        "power": {"type": "boolean", "name": "Daya", "writable": True},
+        "brightness": {
+            "type": "number",
+            "name": "Kecerahan",
+            "unit": "%",
+            "min": 0,
+            "max": 100,
+            "writable": True,
+        },
         "temperature": {
             "type": "number",
             "name": "Suhu",
@@ -254,7 +312,7 @@ INFO = {
         },
     },
 }
-state = {"temperature": 24.0}
+state = {"power": True, "brightness": 80, "temperature": 24.0}
 
 
 def send(kind, message):
@@ -267,13 +325,34 @@ def on_connect(client, userdata, flags, reason_code, properties):
     if reason_code.is_failure:
         print("Broker menolak:", reason_code)
         return
+    # Mendengarkan dulu, baru menyatakan diri hidup
+    client.subscribe(f"{TOPIC}/set", qos=1)
     send("info", json.dumps(INFO))
     send("state", json.dumps(state))
     send("online", "1")
 
 
+def on_message(client, userdata, message):
+    try:
+        wanted = json.loads(message.payload)
+    except ValueError:
+        return
+    if not isinstance(wanted, dict):
+        return
+    print("Diminta:", wanted)
+    power = wanted.get("power")
+    if isinstance(power, bool):
+        state["power"] = power
+    level = wanted.get("brightness")
+    if type(level) in (int, float) and 0 <= level <= 100:
+        state["brightness"] = level
+    # Jawaban untuk Phoenix, juga bila tidak ada yang berubah
+    send("state", json.dumps(state))
+
+
 client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.on_connect = on_connect
+client.on_message = on_message
 client.will_set(f"{TOPIC}/online", "0", qos=1, retain=True)
 if USERNAME:
     client.username_pw_set(USERNAME, PASSWORD)
@@ -295,7 +374,15 @@ except KeyboardInterrupt:
     client.loop_stop()
 ```
 
-Hentikan dengan `Ctrl+C` untuk mematikan sensor dengan benar. Tutup paksa prosesnya untuk melihat *last will* bekerja.
+Selama program berjalan, minta perubahan seperti yang dilakukan Phoenix:
+
+```bash
+mosquitto_pub -h localhost -t devices/lamp-2/set -m '{"brightness": 40}'
+```
+
+Program mencetak permintaan itu, lalu mengirim `state` dengan `brightness` bernilai `40`.
+
+Hentikan dengan `Ctrl+C` untuk mematikan lampu dengan benar. Tutup paksa prosesnya untuk melihat *last will* bekerja.
 
 ## Memeriksa Perangkat di Phoenix
 
@@ -306,6 +393,21 @@ Hentikan dengan `Ctrl+C` untuk mematikan sensor dengan benar. Tutup paksa proses
 5. Klik [[^button/empty|Save]]
 
 [[^button/empty|Find devices]] hanya mendengarkan sebentar. Perangkat yang mengirim pesan dengan *retain* selalu ditemukan, sedangkan yang tidak hanya ditemukan bila kebetulan sedang mengirim.
+
+### Mengubah Perangkat dari Phoenix
+
+Properti dapat ditampilkan di Column lain pada [[Docs/Tipe Data/Row]] yang sama, dan Column itu dapat dipakai untuk mengubah perangkat.
+
+1. Buka Table yang memiliki Column bertipe [[Docs/Tipe Data/Thing]]
+2. Klik [[^button/edit|Edit]]
+3. Pada Column yang akan mengikuti perangkat, ganti [[^field|Filled in by people]] menjadi [[^field|Follows]] diikuti nama Column Thing. Column ini harus bertipe [[Docs/Tipe Data/Number]], [[Docs/Tipe Data/Boolean]], [[Docs/Tipe Data/String]], atau [[Docs/Tipe Data/Text]]
+4. Isi nama propertinya, misalnya `brightness`
+5. Pilih cara kerjanya, lalu klik [[^button|Update]]
+
+| Pilihan | Fungsi |
+| --- | --- |
+| [[^field|Read-only]] | Sel hanya diisi oleh perangkat. |
+| [[^field|Two-way (changes the device)]] | Mengubah sel mengirim permintaan ke perangkat. Berlaku untuk pengguna yang boleh mengubah Table dan untuk [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]]. |
 
 ### Status Perangkat
 
@@ -330,6 +432,15 @@ Bila ada pesan yang ditolak, alasannya tampil saat Anda membuka Thing dan pada h
 | `The device sent a state that is not a JSON object.` | JSON rusak, atau isinya bukan objek. |
 | `The device says whether it is online with something other than 1 or 0.` | Isi `online` tidak dikenali. |
 
+Pesan berikut tampil bila perubahan dari Phoenix tidak berhasil:
+
+| Yang tampil | Penyebab |
+| --- | --- |
+| `"temperature" of "Lampu Meja" can only be read.` | Properti tidak memiliki `"writable": true` di `info`. |
+| `"Lampu Meja" is offline, so it can't be changed now.` | Perangkat sedang tidak terhubung ke broker. |
+| `The device did not confirm this in 10 seconds.` | Perangkat tidak mendengarkan `set`, atau tidak mengirim `state` setelahnya. |
+| `The device chose 40 instead of 43.` | Perangkat menerapkan nilai yang berbeda. |
+
 ## Praktik Terbaik
 
 - **Selalu kirim `info`.** Tanpa `info`, Phoenix menebak tipe dari nilai yang diterima, dan satuan serta batasnya tidak diketahui.
@@ -340,7 +451,8 @@ Bila ada pesan yang ditolak, alasannya tampil saat Anda membuka Thing dan pada h
 
 ## Batasan dan Catatan
 
-- Phoenix hanya membaca. Mengubah sel di Phoenix belum mengubah perangkat.
+- Perubahan yang dikirim Phoenix tidak dijamin sampai. Hanya `state` dari perangkat yang membuktikan bahwa nilainya sudah diterapkan.
+- Impor data, [[Docs/Modul Interface/Form/Apa itu Form|Form]] publik, dan AI agent tidak dapat mengubah perangkat lewat Column yang mengikutinya.
 - Satu perangkat memiliki paling banyak 50 properti, dengan tipe `boolean`, `number`, atau `string`.
 - Nilai bertingkat seperti `{"sensor": {"temperature": 24}}` tidak didukung. Kirim sebagai `{"temperature": 24}`.
 - Perangkat dengan format lain, misalnya Home Assistant *discovery*, belum dikenali secara otomatis.
@@ -357,7 +469,9 @@ Bila ada pesan yang ditolak, alasannya tampil saat Anda membuka Thing dan pada h
 >**Bagaimana jika Phoenix sedang tidak terhubung ke broker?**
 >Phoenix membaca pesan terakhir yang disimpan broker setelah terhubung kembali. Nilai yang sempat berubah di antaranya tidak tercatat di riwayat.
 >**Apakah saya dapat menyalakan perangkat dari Phoenix?**
->Belum. Saat ini Phoenix hanya membaca data dari perangkat.
+>Dapat, bila perangkat mendukung [[#Pesan set]] dan Column-nya diatur sebagai [[^field|Two-way (changes the device)]].
+>**Bagaimana jika perangkat saya tidak mengirim `info`?**
+>Phoenix tetap dapat mencoba mengubahnya, karena tidak diketahui apakah perangkat mendengarkan. Bila tidak ada jawaban, perubahan dianggap gagal.
 
 <!--
   * [TODO] Tautkan kata Connection ke halaman komponennya setelah halaman itu ditulis (usulan: Docs/Modul Developer/Connection/Apa itu Connection).
