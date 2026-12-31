@@ -8,7 +8,7 @@
 ---
 # Thing
 
-Thing adalah [[Docs/Tipe Data/Pengenalan|Tipe Data]] yang menautkan satu perangkat, misalnya lampu atau sensor, ke sebuah sel. Sel tersebut menampilkan nama perangkat dan statusnya. Saat dibuka, terlihat nilai terbaru dan riwayatnya.
+Thing adalah [[Docs/Tipe Data/Pengenalan|Tipe Data]] yang menautkan satu perangkat, misalnya lampu atau sensor, ke sebuah sel. Sel tersebut menampilkan nama perangkat dan tanda statusnya. Saat dibuka, terlihat nilai terbaru dan riwayatnya.
 
 Phoenix menjangkau perangkat lewat [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]]. Buat Connection dan [[Docs/Modul Developer/Connection/Menambahkan Perangkat|tambahkan perangkat]] terlebih dahulu.
 
@@ -48,15 +48,19 @@ Riwayat disimpan selama 30 hari. Yang dicatat hanya perubahan nilai, sejak peran
 
 ## Status Perangkat
 
-| Status | Arti | Yang dapat dilakukan |
-| --- | --- | --- |
-| [[^field|Online]] | Perangkat terhubung. | Tidak ada. |
-| [[^field|Offline]] | Perangkat mati atau kehilangan koneksi. Yang tampil adalah nilai terakhirnya. | Periksa daya dan jaringan perangkat. |
-| [[^field|Waiting for the device]] | Perangkat sudah ditautkan, tetapi belum memberi tanda. | Pastikan perangkat menyala dan [[^field|Device ID]]-nya benar. |
-| [[^field|No connection]] | Phoenix tidak terhubung ke broker, sehingga perangkat mungkin menyala atau mati. | Periksa [[Docs/Modul Developer/Connection/Antarmuka#Keadaan Koneksi|keadaan Connection]]. |
-| [[^field|Not linked yet]] | Belum ada perangkat, atau Connection-nya sudah dihapus. | [[#Menautkan Perangkat]]. |
+![[Docs/Tipe Data/status-thing.png|Tanda status di samping nama perangkat pada Table]]
 
-Teks tambahan di bawah status berarti perangkat mengirim data yang ditolak, misalnya nilai di luar batas. Penjelasannya ada di [[Docs/Modul Developer/Connection/Standar Perangkat MQTT#Pesan Kesalahan|daftar pesan kesalahan]].
+Di dalam sel, status tampil sebagai tanda kecil di samping nama perangkat. Arahkan kursor ke tanda tersebut untuk membaca artinya, atau ketuk tandanya di ponsel.
+
+| Status | Tanda | Arti | Yang dapat dilakukan |
+| --- | --- | --- | --- |
+| [[^field|Online]] | Titik hijau | Perangkat terhubung. | Tidak ada. |
+| [[^field|Offline]] | Lingkaran abu-abu | Perangkat mati atau kehilangan koneksi. Yang tampil adalah nilai terakhirnya. | Periksa daya dan jaringan perangkat. |
+| [[^field|Waiting for the device]] | Lingkaran putus-putus | Perangkat sudah ditautkan, tetapi belum memberi tanda. | Pastikan perangkat menyala dan [[^field|Device ID]]-nya benar. |
+| [[^field|No connection]] | Belah ketupat merah | Phoenix tidak terhubung ke broker, sehingga perangkat mungkin menyala atau mati. | Periksa [[Docs/Modul Developer/Connection/Antarmuka#Keadaan Koneksi|keadaan Connection]]. |
+| [[^field|Not linked yet]] | Lingkaran putus-putus | Belum ada perangkat, atau Connection-nya sudah dihapus. | [[#Menautkan Perangkat]]. |
+
+Teks tambahan di bawah status pada Thing yang dibuka berarti perangkat mengirim data yang ditolak, misalnya nilai di luar batas. Penjelasannya ada di [[Docs/Modul Developer/Connection/Standar Perangkat MQTT#Pesan Kesalahan|daftar pesan kesalahan]].
 
 ## Mengganti atau Mengosongkan Perangkat
 

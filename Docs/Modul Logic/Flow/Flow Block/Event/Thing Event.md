@@ -15,9 +15,7 @@ Thing Event adalah Flow Block Event yang memulai alur ketika sesuatu terjadi pad
 
 Dengan satu block ini, Anda dapat mengirim peringatan, membuat tugas perbaikan, atau mengatur perangkat lain tanpa menunggu seseorang melihat layar.
 
-<!--
-  * [TODO] Tambahkan gambar Thing Event Block pada Blueprint: Docs/Modul Logic/Flow/Flow Block/Event/thing-event.png
--->
+![[Docs/Modul Logic/Flow/Flow Block/Event/thing-event.png|Thing Event Block pada Blueprint]]
 
 ## Kapan Thing Event Terpicu
 
