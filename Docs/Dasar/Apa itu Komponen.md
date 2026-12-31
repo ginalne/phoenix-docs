@@ -74,7 +74,7 @@ Modul [[Docs/Modul Developer/Pengenalan|Developer]] berisi komponen untuk mengat
 | --- | --- | --- |
 | [[Docs/Modul Developer/Group/Apa itu Group|Group]] | Mengatur komposisi tim dan Workspace yang dapat diakses setiap anggota. | Group anak, pengguna, dan Workspace |
 | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Mengatur komponen yang dapat dilihat, dikelola, dan diubah, serta fungsi di dalamnya. | [[Docs/Modul Developer/Workspace/Component Access|Component Access]], [[Docs/Modul Developer/Workspace/Data Access|Data Access]], dan [[Docs/Modul Developer/Workspace/Function Access|Function Access]] |
-| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Menyimpan konfigurasi aset 3D beserta animasi dan logikanya yang dipakai Object pada Space. | Konfigurasi aset 3D, animasi, dan logika |
+| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Menyiapkan benda 3D yang berubah mengikuti data atau perangkat, dan dipakai Object pada Space. | File 3D, Key, Behavior, dan suara |
 | [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | Menghubungkan Phoenix dengan perangkat IoT seperti lampu dan sensor. | Perangkat yang terdaftar |
 
 ## Cara Kerja
@@ -174,7 +174,7 @@ Menghapus komponen dapat menghilangkan isinya dan memutus relasi dari komponen l
 | [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] | Flow Block dan riwayat Activity. | Flow Block Action yang sudah digunakan komponen lain terputus. |
 | [[Docs/Modul Developer/Group/Apa itu Group|Group]] | Daftar Workspace pada Group. | Group anak ikut terhapus dan Group tidak boleh masih memiliki pengguna. |
 | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Pengaturan akses Workspace. | Pemetaan pada Group terputus, tetapi komponen dan data tidak terhapus. Workspace *root* terakhir yang terhubung ke Group tidak dapat dihapus. |
-| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Seluruh data yang tersimpan di Model, yaitu konfigurasi aset 3D beserta animasi dan logikanya. | Space Object yang memakai Model ini ikut terdampak. |
+| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | File 3D, Key, Behavior, dan suara. | [[Docs/Modul Interface/Space/Object/Pengenalan|Space Object]] yang memakainya tampil sebagai kotak. |
 | [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | Alamat, akun, dan daftar perangkat. | Perangkatnya tidak lagi terhubung. Nilai terakhir di Table tetap tersimpan. |
 | [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] | Tidak dapat dihapus. | Komponen unik per Pro. |
 

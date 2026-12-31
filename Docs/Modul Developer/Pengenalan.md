@@ -15,6 +15,7 @@ Berikut adalah komponen yang tersedia dalam modul ini:
 1. [[#Group]]
 2. [[#Workspace]]
 3. [[#Connection]]
+4. [[#Model]]
 
 ## Group
 
@@ -33,3 +34,9 @@ Lihat selengkapnya [[Docs/Modul Developer/Workspace/Apa itu Workspace]].
 _Connection_ merupakan komponen yang dapat digunakan untuk menghubungkan Phoenix dengan perangkat IoT, misalnya lampu dan sensor. Perangkatnya ditautkan di Table lewat tipe data [[Docs/Tipe Data/Thing]].
 
 Lihat selengkapnya [[Docs/Modul Developer/Connection/Apa itu Connection]].
+
+## Model
+
+_Model_ merupakan komponen yang dapat digunakan untuk menyiapkan benda 3D yang berubah mengikuti data atau perangkat, misalnya lampu yang menyala dan kipas yang berputar. Model ditampilkan di [[Docs/Modul Interface/Space/Apa itu Space|Space]].
+
+Lihat selengkapnya [[Docs/Modul Developer/Model/Apa itu Model]].

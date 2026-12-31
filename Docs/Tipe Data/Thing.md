@@ -78,6 +78,10 @@ Teks tambahan di bawah status pada Thing yang dibuka berarti perangkat mengirim 
 
 Dialog Thing hanya untuk membaca. Untuk menyalakan lampu atau mengatur nilainya, buat Column [[^field|Two-way (changes the device)]]. Lihat [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat]].
 
+## Menampilkan Perangkat dalam 3D
+
+Perangkat dapat tampil sebagai benda 3D yang menyala, berputar, atau berubah warna sesuai keadaannya. Lihat [[Docs/Modul Interface/Space/Object/Menghubungkan ke Perangkat]].
+
 ## Batasan dan Catatan
 
 - Menautkan perangkat memerlukan [[Docs/Modul Developer/Workspace/Data Access|Data Access]] [[^field|Update]] pada Table dan akses melihat Connection. Membaca nilai cukup dengan akses melihat Table.
