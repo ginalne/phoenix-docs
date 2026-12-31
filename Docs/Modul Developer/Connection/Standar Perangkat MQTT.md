@@ -59,7 +59,7 @@ flowchart LR
 ```
 
 1. Perangkat terhubung ke broker MQTT dan mengirim pesannya di sana, bukan langsung ke Phoenix.
-2. Phoenix terhubung ke broker yang sama lewat komponen Connection, lalu mendengarkan ketiga topic.
+2. Phoenix terhubung ke broker yang sama lewat komponen [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]], lalu mendengarkan ketiga topic.
 3. Nilai yang diterima tampil pada [[Docs/Tipe Data/Thing]] yang ditautkan ke perangkat tersebut.
 
 Garis putus-putus menandakan permintaan perubahan dari Phoenix, yang hanya berlaku untuk perangkat yang mendukungnya.
@@ -472,8 +472,4 @@ Pesan berikut tampil bila perubahan dari Phoenix tidak berhasil:
 >Dapat, bila perangkat mendukung [[#Pesan set]] dan Column-nya diatur sebagai [[^field|Two-way (changes the device)]].
 >**Bagaimana jika perangkat saya tidak mengirim `info`?**
 >Phoenix tetap dapat mencoba mengubahnya, karena tidak diketahui apakah perangkat mendengarkan. Bila tidak ada jawaban, perubahan dianggap gagal.
-
-<!--
-  * [TODO] Tautkan kata Connection ke halaman komponennya setelah halaman itu ditulis (usulan: Docs/Modul Developer/Connection/Apa itu Connection).
--->
 

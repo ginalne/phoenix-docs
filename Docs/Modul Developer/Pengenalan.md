@@ -14,6 +14,7 @@ Berikut adalah komponen yang tersedia dalam modul ini:
 
 1. [[#Group]]
 2. [[#Workspace]]
+3. [[#Connection]]
 
 ## Group
 
@@ -27,3 +28,8 @@ _Workspace_ merupakan komponen yang dapat digunakan untuk mengatur ruang kerja p
 
 Lihat selengkapnya [[Docs/Modul Developer/Workspace/Apa itu Workspace]].
 
+## Connection
+
+_Connection_ merupakan komponen yang dapat digunakan untuk menghubungkan Phoenix dengan perangkat IoT, misalnya lampu dan sensor. Perangkatnya ditautkan di Table lewat tipe data [[Docs/Tipe Data/Thing]].
+
+Lihat selengkapnya [[Docs/Modul Developer/Connection/Apa itu Connection]].

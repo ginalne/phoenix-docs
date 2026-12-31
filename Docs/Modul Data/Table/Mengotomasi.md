@@ -42,6 +42,9 @@ Anda tidak harus mengisi ketiganya. Peristiwa yang dibiarkan kosong tidak memicu
 > **note** Perubahan oleh Flow tidak memicu Flow kembali
 > Aksi menambah, mengubah, atau menghapus Row yang dilakukan oleh Flow tidak memicu Flow mana pun, sehingga tidak terjadi perulangan.
 
+> **note** Perubahan dari perangkat
+> Nilai yang diubah oleh perangkat pada Column yang [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat|mengikuti perangkat]] tidak memicu Table Row Event. Gunakan [[Docs/Modul Logic/Flow/Flow Block/Event/Thing Event|Thing Event]].
+
 > **warning** Menghapus Table memutus Event
 > Bila Table dihapus, Event yang sudah terhubung tidak lagi menerima data. Lihat [[Docs/Modul Data/Table/Menghapus]].
 

@@ -24,6 +24,7 @@ Anda menyusun beberapa [[Docs/Tipe Data/Column|Column]] yang masing-masing memil
 - **Mudah dikenali saat dipilih.** Alias menampilkan nilai kolom pilihan Anda pada field berformat Row, sehingga Row tidak hanya dikenali lewat angka ID.
 - **Expression langsung berfungsi.** [[Docs/Tipe Data/Expression|Expression]] dapat digunakan langsung pada Table.
 - **Siap terhubung ke komponen lain.** Fungsi [[^button/merge|Merge]], [[^button/publish|Publish]], dan [[^button/event|Event]] membuat data Table dapat digabungkan, dipublikasikan, dan dihubungkan ke logika otomasi.
+- **Terhubung dengan perangkat.** Column dapat [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat|mengikuti perangkat]] seperti sensor dan lampu, sehingga nilainya tampil tanpa diketik.
 
 ## Konsep Utama
 

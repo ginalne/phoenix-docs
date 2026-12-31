@@ -75,6 +75,7 @@ Modul [[Docs/Modul Developer/Pengenalan|Developer]] berisi komponen untuk mengat
 | [[Docs/Modul Developer/Group/Apa itu Group|Group]] | Mengatur komposisi tim dan Workspace yang dapat diakses setiap anggota. | Group anak, pengguna, dan Workspace |
 | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Mengatur komponen yang dapat dilihat, dikelola, dan diubah, serta fungsi di dalamnya. | [[Docs/Modul Developer/Workspace/Component Access|Component Access]], [[Docs/Modul Developer/Workspace/Data Access|Data Access]], dan [[Docs/Modul Developer/Workspace/Function Access|Function Access]] |
 | [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Menyimpan konfigurasi aset 3D beserta animasi dan logikanya yang dipakai Object pada Space. | Konfigurasi aset 3D, animasi, dan logika |
+| [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | Menghubungkan Phoenix dengan perangkat IoT seperti lampu dan sensor. | Perangkat yang terdaftar |
 
 ## Cara Kerja
 
@@ -91,7 +92,7 @@ flowchart TB
     D["Data<br/>Variable, Enum, Table, Tree"]
     I["Interface<br/>Table View, Gallery, Kanban,<br/>Timeline, Canvas, Space, Form"]
     L["Logic<br/>Flow"]
-    V["Developer<br/>Group, Workspace, Model"]
+    V["Developer<br/>Group, Workspace, Model, Connection"]
     I -->|"&nbsp;membaca dan mengelola lewat Query&nbsp;"| D
     D -.->|"&nbsp;Event&nbsp;"| L
     L -->|"&nbsp;Flow Block Data&nbsp;"| D
@@ -126,7 +127,7 @@ Akses ke komponen diatur oleh Workspace dalam tiga lapis.
 | --- | --- | --- |
 | [[Docs/Modul Developer/Workspace/Component Access|Component Access]] | Komponen tampil, diubah, dan dihapus, serta penambahan komponen ke dalam folder. | Komponen yang [[^field|Visible]]-nya [[^value/boolean/disallow]] tidak tampil di Area Manajemen Folder dan tidak dapat dipilih pada *field* Query. |
 | [[Docs/Modul Developer/Workspace/Data Access|Data Access]] | Penambahan, perubahan, dan penghapusan data di dalam komponen. | Row Table hanya dapat diubah bila Data Access Table mengizinkan. |
-| [[Docs/Modul Developer/Workspace/Function Access|Function Access]] | Fungsi khusus komponen. | Merge pada Table dan Enum, Event pada Table, Enum, Tree, dan Timeline Event, serta Publish pada Table, Tree, Canvas, dan Form. |
+| [[Docs/Modul Developer/Workspace/Function Access|Function Access]] | Fungsi khusus komponen. | Merge pada Table dan Enum, Event pada Table, Enum, Tree, Timeline Event, dan Connection, serta Publish pada Table, Tree, Canvas, dan Form. |
 
 >**note** Akses berlapis pada komponen Interface
 > Baris dan isi sel pada komponen Interface hanya dapat dikelola bila Data berstatus `editable` dan Data Access data sumber mengizinkan. Selengkapnya lihat [[Docs/Modul Developer/Workspace/Data Access#Akses Berlapis pada Komponen Interface|Akses Berlapis pada Komponen Interface]].
@@ -150,6 +151,7 @@ Berikut adalah tautan penjelasan cara membuat komponen:
 *  [[Docs/Modul Developer/Group/Membuat Baru|Membuat Group]]
 *  [[Docs/Modul Developer/Workspace/Membuat Baru|Membuat Workspace]]
 *  [[Docs/Modul Developer/Model/Membuat Baru|Membuat Model]]
+*  [[Docs/Modul Developer/Connection/Membuat Baru|Membuat Connection]]
 
 >**note** Komponen Variable tidak dapat dibuat baru, diduplikasi ataupun dihapus.
 
@@ -173,6 +175,7 @@ Menghapus komponen dapat menghilangkan isinya dan memutus relasi dari komponen l
 | [[Docs/Modul Developer/Group/Apa itu Group|Group]] | Daftar Workspace pada Group. | Group anak ikut terhapus dan Group tidak boleh masih memiliki pengguna. |
 | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Pengaturan akses Workspace. | Pemetaan pada Group terputus, tetapi komponen dan data tidak terhapus. Workspace *root* terakhir yang terhubung ke Group tidak dapat dihapus. |
 | [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Seluruh data yang tersimpan di Model, yaitu konfigurasi aset 3D beserta animasi dan logikanya. | Space Object yang memakai Model ini ikut terdampak. |
+| [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | Alamat, akun, dan daftar perangkat. | Perangkatnya tidak lagi terhubung. Nilai terakhir di Table tetap tersimpan. |
 | [[Docs/Modul Data/Variable/Apa itu Variable|Variable]] | Tidak dapat dihapus. | Komponen unik per Pro. |
 
 >**danger** Penghapusan komponen tidak dapat dikembalikan
