@@ -70,6 +70,11 @@ flowchart LR
 | Pintu gudang yang terbuka | [[^field|While]] Terbuka is on, daun pintu [[^field|move]]. |
 | Isi tangki | [[^field|As far as]] Isi goes, air [[^field|change size]] ke arah y. |
 | Jarum tekanan | [[^field|As far as]] Tekanan goes, jarum [[^field|turn]]. |
+| Palang parkir | [[^field|While]] Terbuka is on, palang [[^field|turn]] 90 derajat. |
+| Kipas yang menoleh | [[^field|While]] Berjalan is on, kepala kipas [[^field|swing back and forth]]. |
+| Lampu peringatan | [[^field|While]] Suhu is above 80, lampu [[^field|glow]] dengan [[^field|blinking every]] 1 detik. |
+| Lengan robot yang mengikuti mesin aslinya | [[Docs/Modul Developer/Model/Menggerakkan Mesin#Mengikuti Sendi Perangkat|Satu Key untuk setiap sendi]]. |
+| Peragaan cara kerja alat berat | [[Docs/Modul Developer/Model/Menggerakkan Mesin#Memutar Motion|Motion]] yang berjalan berulang. |
 | Status pekerjaan dari Table | [[^field|While]] Status is `rusak`, badan mesin [[^field|get a color]]. |
 | Bel saat ada tamu | [[^field|When it changes]], [[^field|play a sound]]. |
 

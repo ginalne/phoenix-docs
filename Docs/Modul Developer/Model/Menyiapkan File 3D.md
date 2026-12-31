@@ -27,6 +27,14 @@ Behavior bekerja pada bagian, yaitu objek terpisah di dalam file. Periksa empat 
 | Letakkan titik pusat (*origin*) bagian pada porosnya | Bagian berputar mengelilingi titik pusatnya sendiri. |
 | Susun bagian sebagai induk dan anak | Bagian anak ikut bergerak bersama induknya. Contohnya, lengan bawah ikut saat lengan atas berputar. |
 
+### File dengan Kerangka
+
+Bila bagian yang bergerak harus melengkung halus, misalnya lengan ekskavator beserta selangnya, gunakan kerangka (*skeleton* atau *armature*). Beri nama setiap tulangnya, misalnya `Boom` dan `Bucket`. Setelah diunggah, semua tulang dapat digerakkan lewat satu [[Docs/Modul Developer/Model/Menggerakkan Mesin#Menyimpan Pose|pose]].
+
+### File dari Program CAD
+
+Program CAD sering menyimpan setiap bagian secara terpisah dengan titik pusat yang sama. Anda tidak harus memperbaiki filenya. Susun hubungan antarbagian di Phoenix lewat [[Docs/Modul Developer/Model/Menggerakkan Mesin#Memperbaiki Sendi dari File CAD|Joints]].
+
 >**note** Mengganti file tanpa mengatur ulang Behavior
 > Bila nama bagian tetap sama, Behavior yang sudah dibuat tetap berlaku setelah file diganti.
 

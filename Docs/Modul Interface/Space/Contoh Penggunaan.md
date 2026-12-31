@@ -52,6 +52,7 @@ flowchart LR
 | --- | --- |
 | Lokasi aset | Object menampilkan setiap aset pada denah, dengan posisi dari Column bertipe [[Docs/Tipe Data/Complex]]. |
 | Kondisi mesin | Object mengikuti [[Docs/Tipe Data/Thing|perangkat]] pada setiap mesin. Lihat [[Docs/Modul Developer/Model/Contoh Penggunaan|contoh kipas pendingin]]. |
+| Lengan robot dan alat berat | Sendinya bergerak mengikuti mesin asli atau gerakan yang tersimpan. Lihat [[Docs/Modul Developer/Model/Menggerakkan Mesin]]. |
 | Lampu setiap ruangan | Lampu menyala di denah dan dapat dikendalikan dari Space. Lihat [[Docs/Modul Interface/Space/Object/Menghubungkan ke Perangkat]]. |
 | Tata ruang | Environment menampilkan bangunan atau perabot statis sebagai latar data yang dipantau. |
 

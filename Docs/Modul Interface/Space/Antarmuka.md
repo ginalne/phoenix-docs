@@ -8,7 +8,7 @@
 ---
 # Antarmuka Space
 
-![[Docs/Modul Interface/Space/preview-space.png|Halaman kerja Space dengan empat lampu, dua di antaranya tidak terhubung]]
+![[Docs/Modul Interface/Space/preview-space.png|Halaman kerja Space dengan sebuah lampu tidak terhubung yang sedang dipilih]]
 
 Halaman kerja Space terdiri dari bilah navigasi di bagian atas dan ruang 3D di bawahnya. Di atas ruang 3D terdapat Outliner di sisi kiri serta tombol dan Panel Properti di sisi kanan.
 
@@ -71,7 +71,7 @@ Panel Properti tampil di sisi kanan saat sebuah benda dipilih. Perubahan langsun
 | --- | --- |
 | Nama | Nama benda. Dapat diganti, kecuali bila nama setiap Row tidak berasal dari Column bertipe [[Docs/Tipe Data/String]]. |
 | Perangkat dan status | Nama perangkat, modelnya, dan [[Docs/Tipe Data/Thing#Status Perangkat|statusnya]]. |
-| Key | Nilai yang berbeda untuk setiap benda, dalam bentuk sakelar, penggeser, warna, atau teks. |
+| Key | Nilai yang berbeda untuk setiap benda, dalam bentuk sakelar, penggeser, warna, teks, atau angka. Isi [[Docs/Tipe Data/Matrices]] dibuka dengan [[^button/empty|Edit]]. |
 | [[^field|Position]], [[^field|Rotation (°)]], [[^field|Scale]] | Letak, arah, dan ukuran benda. |
 | [[^field|All of]] ... | Pengaturan yang berlaku untuk semua benda pada Object tersebut: [[^button/empty|Edit object]], [[^button/empty|Delete]], [[^field|Starts at]], dan Key bernilai tetap. |
 

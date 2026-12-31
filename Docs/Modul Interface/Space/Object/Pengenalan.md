@@ -33,7 +33,7 @@ Setelah Model dipilih, bagian [[^field|What fills it]] menampilkan setiap [[Docs
 | [[^field|Always the same...]] | Satu nilai tetap untuk semua benda pada Object ini. |
 | Properti pada kelompok [[^field|Device in]] ... | Nilai dari perangkat di Row tersebut, misalnya kecerahan lampu. Lihat [[Docs/Modul Interface/Space/Object/Menghubungkan ke Perangkat]]. |
 | [[^field|Is live]] | Apakah perangkatnya sedang terhubung. Hanya untuk Key [[^field|On or off]]. |
-| Nama pada kelompok [[^field|Column]] | Nilai dari sel di Row tersebut. |
+| Nama pada kelompok [[^field|Column]] | Nilai dari sel di Row tersebut. Untuk Column [[Docs/Tipe Data/EnumData]], yang dipakai adalah nilai dari pilihannya, atau namanya bila Key bertipe [[^field|Text]]. |
 
 Hanya pengisi dengan jenis nilai yang cocok yang tampil. Pengisi yang ditandai titik dipilih oleh Phoenix berdasarkan nama dan jenisnya, jadi periksa kembali sebelum menyimpan.
 

@@ -83,7 +83,7 @@ Penjelasan tentang pengelolaan Hak Akses dalam komponen Space lihat selengkapnya
 
 - Satu Object menampilkan paling banyak 500 Row. Gunakan [[^field|Only some rows]] untuk memilih Row yang tampil.
 - Paling banyak 8 lampu menerangi sekitarnya pada saat yang sama, yaitu yang paling terang dan paling dekat dengan pandangan. Lampu lain tetap berpendar.
-- Nilai diperbarui setiap 5 detik selama halaman terbuka, dan lebih sering saat menunggu perangkat.
+- Nilai diperbarui setiap 5 detik selama halaman terbuka, dan lebih sering saat menunggu perangkat atau saat ada mesin yang bergerak.
 - [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] bersifat statis tanpa logika. Untuk benda yang berubah, gunakan [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] dengan [[Docs/Modul Developer/Model/Apa itu Model|Model]].
 - Perubahan perangkat yang tampil di Space tidak memulai [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]]. Untuk itu, gunakan [[Docs/Modul Developer/Connection/Mengotomasi|Event pada Connection]].
 - Satu pengaturan [[Docs/Modul Developer/Workspace/Data Access|Data Access]] di Workspace mewakili seluruh isi Space.

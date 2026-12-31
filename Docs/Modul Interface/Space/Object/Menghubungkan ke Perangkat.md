@@ -40,6 +40,8 @@ Phoenix mengusulkan pasangan yang namanya cocok dan menandainya dengan titik.
 >**success** Lampu di Space mengikuti lampu aslinya
 > Bila lampu dinyalakan dari sakelar di dinding, lampu di Space ikut menyala dalam beberapa detik.
 
+Mesin yang memiliki beberapa sendi, misalnya lengan robot, dihubungkan dengan cara yang sama: satu Key untuk setiap sendi. Lihat [[Docs/Modul Developer/Model/Menggerakkan Mesin#Mengikuti Sendi Perangkat|Mengikuti Sendi Perangkat]].
+
 >**note** Properti perangkat tidak ada di daftar?
 > Bila tertulis bahwa belum ada perangkat yang melaporkan kemampuannya, nyalakan salah satu perangkat, tunggu sampai statusnya [[^field|Online]], lalu buka dialog ini lagi. Keterangan seperti [[^field|2 of 5 devices]] berarti tidak semua perangkat memiliki properti itu.
 
@@ -69,7 +71,7 @@ Bila Table sudah memiliki [[Docs/Modul Data/Table/Menghubungkan Column ke Perang
 
 ## Saat Perangkat Tidak Terhubung
 
-Benda menjadi abu-abu dan memiliki tanda di atasnya. Cahaya, putaran, dan suara berhenti, sedangkan warna, sudut, dan letaknya tetap pada nilai terakhir. Klik benda untuk melihat statusnya dan kapan perangkat terakhir terdengar.
+Benda menjadi abu-abu dan memiliki tanda di atasnya. Cahaya, putaran, gerakan, dan suara berhenti, sedangkan warna, sudut, dan letaknya tetap pada nilai terakhir. Klik benda untuk melihat statusnya dan kapan perangkat terakhir terdengar.
 
 ## Batasan dan Catatan
 

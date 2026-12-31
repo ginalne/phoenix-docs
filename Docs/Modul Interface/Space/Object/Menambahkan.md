@@ -18,6 +18,8 @@ Siapkan [[Docs/Modul Developer/Model/Membuat Baru|Model]] terlebih dahulu.
 6. Pada [[^field|What fills it]], periksa pengisi setiap Key (lihat [[Docs/Modul Interface/Space/Object/Pengenalan#Pengisi Key|Pengisi Key]])
 7. Klik [[^button|Add]]
 
+![[Docs/Modul Interface/Space/Object/add-object.png|Menambahkan satu lampu untuk setiap ruangan. Baris yang bertitik dipilih oleh Phoenix]]
+
 >**success** Object berhasil ditambahkan
 > Setiap Row tampil sebagai satu benda. Klik [[^button/empty|See all]] bila bendanya berada di luar pandangan.
 

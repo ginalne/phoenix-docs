@@ -24,5 +24,5 @@ flowchart LR
 
 1. Setiap Object memakai satu Model. Bila Anda memilih Table, setiap Row hasil [[Docs/Tipe Data/Query]] tampil sebagai satu benda.
 2. Setiap Key pada Model diisi oleh nilai tetap, [[Docs/Tipe Data/Column]], atau properti perangkat.
-3. Space memeriksa nilai terbaru setiap 5 detik selama halamannya terbuka, lalu mengubah benda sesuai [[Docs/Modul Developer/Model/Mengatur Key dan Behavior|Behavior]] pada Model.
+3. Space memeriksa nilai terbaru setiap 5 detik selama halamannya terbuka, atau setiap detik selama ada mesin yang bergerak, lalu mengubah benda sesuai [[Docs/Modul Developer/Model/Mengatur Key dan Behavior|Behavior]] pada Model.
 4. Saat Anda mengubah nilai milik perangkat, Phoenix mengirim permintaan ke perangkat tersebut. Benda berubah setelah perangkat mengonfirmasi.

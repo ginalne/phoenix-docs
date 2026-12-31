@@ -21,6 +21,7 @@ Anda tidak perlu menulis kode. Perubahan benda disusun sebagai kalimat, misalnya
 
 - **Kondisi terlihat tanpa membaca angka.** Lampu yang menyala, kipas yang berputar, atau mesin yang memerah dapat dikenali sekilas.
 - **Dibuat satu kali, dipakai di mana saja.** Satu Model lampu dapat mewakili semua lampu di beberapa Space.
+- **Mesin bergerak seperti aslinya.** Lengan robot atau ekskavator dapat mengikuti sudut sendi dari perangkat, pose di Table, atau gerakan yang tersimpan.
 - **Dapat dicoba tanpa perangkat.** Setiap nilai dapat dicoba di halaman kerja sebelum Model dipakai.
 - **Tidak bergantung pada satu merek.** Model tidak mengenal perangkat mana pun. Perangkat dipilih saat Model ditempatkan di Space.
 
@@ -64,8 +65,9 @@ Key yang tidak diisi memakai nilai bawaannya, sehingga Model selalu dapat ditamp
 1. [[Docs/Modul Developer/Model/Membuat Baru]]
 2. [[Docs/Modul Developer/Model/Menyiapkan File 3D]]
 3. [[Docs/Modul Developer/Model/Mengatur Key dan Behavior]]
-4. [[Docs/Modul Developer/Model/Mengubah]]
-5. [[Docs/Modul Developer/Model/Menghapus]]
+4. [[Docs/Modul Developer/Model/Menggerakkan Mesin]]
+5. [[Docs/Modul Developer/Model/Mengubah]]
+6. [[Docs/Modul Developer/Model/Menghapus]]
 
 Bagian halaman kerja dijelaskan di [[Docs/Modul Developer/Model/Antarmuka]].
 
@@ -102,6 +104,6 @@ Hak akses Model diatur di [[Docs/Modul Developer/Workspace/Apa itu Workspace|Wor
 
 - Model adalah benda 3D yang siap mengikuti data, tanpa menulis kode.
 - [[Docs/Modul Developer/Model/Mengatur Key dan Behavior#Menambahkan Key|Key]] menentukan apa yang berubah, [[Docs/Modul Developer/Model/Mengatur Key dan Behavior#Menambahkan Behavior|Behavior]] menentukan akibatnya.
-- Untuk lampu, [[^button/empty|Start as a lamp]] menyiapkan semuanya.
+- Untuk lampu, [[^button/empty|Start as a lamp]] menyiapkan semuanya. Untuk mesin yang memiliki sendi, lihat [[Docs/Modul Developer/Model/Menggerakkan Mesin]].
 - Model tidak mengenal perangkat. Perangkat dipilih di [[Docs/Modul Interface/Space/Object/Menghubungkan ke Perangkat|Space]].
 - Perubahan pada Model berlaku di semua Space yang memakainya.
