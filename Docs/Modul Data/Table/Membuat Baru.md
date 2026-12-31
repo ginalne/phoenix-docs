@@ -44,3 +44,5 @@ Bagian [[^field|Column]] pada dialog [[^field|Create New Table]] atau [[^field|U
 | [[^field|Description]]     | Penjelasan singkat tentang isi Column.                                                                        |
 | [[^field|Alias]]           | Penanda Column yang dipilih sebagai Alias. Hanya satu Column yang dapat dipilih.                              |
 | [[^field|Action]]          | Berisi tombol [[^button/delete|Delete]] untuk menghapus Column dari dialog.                                  |
+
+Bila Table memiliki Column bertipe [[Docs/Tipe Data/Thing]], [[^field|Header]] pada Column angka, teks, dan Boolean juga menawarkan pilihan untuk mengikuti perangkat. Lihat [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat]].

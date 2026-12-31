@@ -46,6 +46,7 @@ flowchart LR
     ME --> E
     ME --> TR["Tree"]
     ME --> TL["Timeline Event"]
+    ME --> CN["Connection"]
     P["View Publish dan Publish"] -->|&nbsp;Tersedia pada&nbsp;| T
     P --> TR
     P --> C["Canvas"]
@@ -72,7 +73,7 @@ Aturan penting:
 | Fungsi | Komponen | Penjelasan |
 | --- | --- | --- |
 | [[^field|Merge]] | [[Docs/Modul Data/Table/Apa itu Table|Table]], [[Docs/Modul Data/Enum/Apa itu Enum|Enum]] | Lihat [[Docs/Modul Data/Table/Merge]] dan [[Docs/Modul Data/Enum/Merge]]. |
-| [[^field|Modify Event]] | [[Docs/Modul Data/Table/Apa itu Table|Table]], [[Docs/Modul Data/Enum/Apa itu Enum|Enum]], [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], [[Docs/Modul Interface/Timeline/Apa itu Timeline#Mengelola Timeline Event|Timeline Event]] | Mengubah Event yang terhubung ke [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]], termasuk tombol Event untuk menghubungkan Flow Block Event dari komponen. Lihat [[Docs/Dasar/Menghubungkan Event]]. |
+| [[^field|Modify Event]] | [[Docs/Modul Data/Table/Apa itu Table|Table]], [[Docs/Modul Data/Enum/Apa itu Enum|Enum]], [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], [[Docs/Modul Interface/Timeline/Apa itu Timeline#Mengelola Timeline Event|Timeline Event]], [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | Mengubah Event yang terhubung ke [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]], termasuk tombol Event untuk menghubungkan Flow Block Event dari komponen. Lihat [[Docs/Dasar/Menghubungkan Event]]. |
 | [[^field|View Publish]] dan [[^field|Publish]] | [[Docs/Modul Data/Table/Apa itu Table|Table]], [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], [[Docs/Modul Interface/Canvas/Apa itu Canvas#Mempublikasikan Canvas|Canvas]], [[Docs/Modul Interface/Form/Apa itu Form|Form]] | Mengatur tautan publikasi komponen. |
 | [[^field|View Publish]] dan [[^field|Publish]] | [[Docs/Modul Developer/Workspace/Apa itu Workspace|Workspace]] | Melihat dan mengatur tautan Workspace. Mengaturnya juga memerlukan [[^field|Component Access]] [[^field|Update]]. Lihat [[Docs/Modul Developer/Workspace/Membagikan Workspace]]. |
 
@@ -141,7 +142,7 @@ Dengan Function Access, fungsi yang berdampak luas hanya dapat dijalankan oleh p
 
 - Function Access hanya tersedia pada komponen yang memiliki fungsi terkait. Sel yang kosong berarti hak akses tidak relevan untuk komponen tersebut.
 - Fungsi yang diatur [[^value/boolean/disallow]] hilang dari antarmuka komponen.
-- [[^field|Merge]] tersedia pada [[Docs/Modul Data/Table/Apa itu Table|Table]] dan [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]. [[^field|Modify Event]] tersedia pada Table, Enum, [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], dan Timeline Event. [[^field|Publish]] dan [[^field|View Publish]] tersedia pada Table, Tree, [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]], dan [[Docs/Modul Interface/Form/Apa itu Form|Form]].
+- [[^field|Merge]] tersedia pada [[Docs/Modul Data/Table/Apa itu Table|Table]] dan [[Docs/Modul Data/Enum/Apa itu Enum|Enum]]. [[^field|Modify Event]] tersedia pada Table, Enum, [[Docs/Modul Data/Tree/Apa itu Tree|Tree]], Timeline Event, dan Connection. [[^field|Publish]] dan [[^field|View Publish]] tersedia pada Table, Tree, [[Docs/Modul Interface/Canvas/Apa itu Canvas|Canvas]], dan [[Docs/Modul Interface/Form/Apa itu Form|Form]].
 - Tautan publikasi dapat dibuka oleh publik, dan pengunjung tautan tidak dibatasi Workspace.
 - Perubahan Function Access tersimpan langsung dan langsung berlaku bagi anggota yang sedang membuka Phoenix.
 - Function Access berdiri sendiri, tidak bergantung pada [[Docs/Modul Developer/Workspace/Data Access]] maupun [[Docs/Modul Developer/Workspace/Component Access]].
@@ -159,7 +160,7 @@ Dengan Function Access, fungsi yang berdampak luas hanya dapat dijalankan oleh p
 >**Apa bedanya View Publish dan Publish?**
 >[[^field|View Publish]] hanya untuk melihat konfigurasi publikasi, misalnya menyalin [[^field|Publish Link]]. [[^field|Publish]] dapat memperbarui konfigurasi publikasi.
 >**Komponen apa saja yang memiliki Function Access?**
->[[^field|Merge]] pada Table dan Enum, [[^field|Modify Event]] pada Table, Enum, Tree, dan Timeline Event, serta [[^field|View Publish]] dan [[^field|Publish]] pada Table, Tree, Canvas, dan Form.
+>[[^field|Merge]] pada Table dan Enum, [[^field|Modify Event]] pada Table, Enum, Tree, Timeline Event, dan Connection, serta [[^field|View Publish]] dan [[^field|Publish]] pada Table, Tree, Canvas, dan Form.
 >**Apa arti sel yang kosong pada kolom Function Access?**
 >Hak akses tersebut tidak relevan untuk komponen yang bersangkutan.
 >**Mengapa tombol Merge, Publish, atau Event tidak muncul pada komponen saya?**

@@ -1,7 +1,7 @@
 ---
     status: release
-    title: "Membuat Table View Baru"
-    description: Penjelasan cara membuat komponen Table View baru.
+    title: "Membuat Space Baru"
+    description: Penjelasan cara membuat komponen Space baru.
     pageDecoration:
       tree:
         priority: 8
@@ -17,5 +17,4 @@
 Bagian di kiri tanda `/` pada [[^field|Name]] menunjukkan folder tempat Space ditempatkan, dan dapat dikosongkan agar Space berada di root.
 
 >**success** Space berhasil dibuat
-> Space yang baru dibuat belum memiliki data. Tambahkan [[#Mengelola Weather|Weather]], [[#Mengelola Environment|Environment]], atau [[#Mengelola Object|Object]] melalui [[#Antarmuka Space|Outliner]].
-
+> Space yang baru dibuat masih kosong. Tambahkan [[Docs/Modul Interface/Space/Object/Menambahkan|Object]] atau [[Docs/Modul Interface/Space/Environment/Menambahkan|Environment]] melalui [[Docs/Modul Interface/Space/Antarmuka#Outliner|Outliner]].

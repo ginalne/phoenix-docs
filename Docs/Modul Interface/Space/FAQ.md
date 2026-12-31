@@ -8,19 +8,28 @@
 ---
 # FAQ : Space
 
-Berikut adalah pertanyaan yang sering diajukan pada komponenSpace:
+Berikut adalah pertanyaan yang sering diajukan pada komponen Space:
 
 > **faq**
 > **Apa perbedaan Environment dan Object?**
-> [[#Mengelola Environment|Environment]] adalah benda statis tanpa logika yang dibuat dari file 3D. [[#Mengelola Object|Object]] memiliki logika yang disiapkan di [[Docs/Modul Developer/Model/Apa itu Model|Model]] dan mengambil data riil lewat [[Docs/Tipe Data/Query|Query]] Table Output.
-> **Mengapa Weather yang saya tambahkan tidak berlaku?**
-> Hanya satu Weather untuk setiap [[^field|Type]] yang berlaku. Pastikan [[^field|Status]] bernilai [[^value/boolean/true]] dan [[^field|Priority]]-nya paling kecil dibanding Weather lain dengan [[^field|Type]] yang sama.
-> **Mengapa semua objek 3D pada Object tampil sama?**
-> Periksa kolom [[^field|Static]] pada [[#Mengatur Model Attribute|Model Attribute]]. Atribut [[^value/radio|static]] bernilai sama untuk semua objek 3D, pilih [[^value/radio|bind]] agar nilainya mengikuti kolom [[Docs/Tipe Data/Query|Query]].
-> **Apakah mengubah nilai di Panel Properti mengubah data sumber?**
-> Hanya untuk [[#Mengelola Object|Object]]. Perubahan memengaruhi [[Docs/Tipe Data/Row]] sebenarnya selama [[Docs/Modul Developer/Workspace/Data Access|Data Access]] sumber mengizinkan. Untuk [[#Mengelola Weather|Weather]] dan [[#Mengelola Environment|Environment]], perubahan tidak memengaruhi Row sumber.
-> **Mengapa saya tidak bisa menambah atau menghapus data di Outliner?**
-> Penambahan dan penghapusan data mengikuti [[Docs/Modul Developer/Workspace/Data Access|Data Access]] Space di Workspace. Hubungi pengelola Workspace Anda untuk memeriksa pengaturannya.
-> **Bagaimana cara mencari data di Space?**
-> Gunakan [[^field|Search Space Data...]] pada bilah navigasi untuk mencari data di Outliner berdasarkan Name, termasuk data yang jumlahnya banyak pada [[#Mengelola Object|Object]].
-
+> [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] adalah benda statis tanpa logika yang dibuat dari file 3D. [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] memakai [[Docs/Modul Developer/Model/Apa itu Model|Model]] dan berubah mengikuti data atau perangkat.
+> **Mengapa lampu saya berwarna abu-abu?**
+> Perangkatnya tidak terhubung. Klik benda itu untuk membaca statusnya, lalu lihat [[Docs/Tipe Data/Thing#Status Perangkat|Status Perangkat]].
+> **Mengapa lampu tidak langsung berubah saat saya menekan sakelarnya?**
+> Phoenix menunggu perangkat mengonfirmasi, agar yang tampil selalu keadaan sebenarnya. Bila perangkat tidak menjawab dalam 10 detik, permintaan dibatalkan.
+> **Mengapa semua benda berada dalam satu barisan?**
+> Letaknya belum diisi. Pilih Column bertipe [[Docs/Tipe Data/Complex]] pada [[^field|Position]] lewat [[Docs/Modul Interface/Space/Object/Mengubah|Edit object]].
+> **Mengapa semua benda pada Object tampil sama?**
+> Key-nya berisi nilai tetap atau tidak diisi. Pilih Column atau perangkat agar setiap benda mengikuti Row masing-masing. Lihat [[Docs/Modul Interface/Space/Object/Pengenalan#Pengisi Key|Pengisi Key]].
+> **Mengapa ada benda yang tampil sebagai kotak?**
+> Model-nya sudah dihapus atau belum memiliki file 3D. Unggah filenya, atau pilih Model lain lewat [[Docs/Modul Interface/Space/Object/Mengubah|Edit object]].
+> **Apakah mengubah nilai di panel mengubah data sumber?**
+> Ya, bila nilainya berasal dari Column. Bila berasal dari perangkat, yang berubah adalah perangkatnya. Lihat [[Docs/Modul Interface/Space/Antarmuka#Panel Properti|Panel Properti]].
+> **Apakah menghapus Object mematikan perangkatnya?**
+> Tidak. Menghapus Object, Model, atau Space tidak mengirim apa pun ke perangkat.
+> **Mengapa saya tidak bisa menambah atau menghapus isi Space?**
+> Penambahan dan penghapusan mengikuti [[Docs/Modul Developer/Workspace/Data Access|Data Access]] Space di Workspace. Hubungi pengelola Workspace Anda untuk memeriksa pengaturannya.
+> **Mengapa Weather tidak dapat ditambahkan?**
+> Pilihan [[^field|Weather]] belum berfungsi pada v0.17.
+> **Bagaimana cara mencari benda di Space?**
+> Gunakan [[^field|Search Space Data...]] pada bilah navigasi untuk mencari berdasarkan nama.

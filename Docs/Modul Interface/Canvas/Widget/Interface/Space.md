@@ -40,7 +40,7 @@ Setelah Query diatur, tampil bilah untuk memilih [[Docs/Tipe Data/Column]] yang 
 | [[^field|Size]] | [[Docs/Tipe Data/Complex]] | Ukuran objek. Bersifat opsional. |
 | [[^field|Rotation]] | [[Docs/Tipe Data/Complex]] | Rotasi objek. Bersifat opsional. |
 | [[^field|3D file]] | [[Docs/Tipe Data/File]] | Model 3D milik setiap Row, berupa file `.glb` atau `.gltf`. Bersifat opsional. |
-| [[^field|Model for all]] | Model yang tersedia di komponen [[Docs/Modul Interface/Space/Apa itu Space|Space]] | Model untuk Row yang tidak memiliki [[^field|3D file]]. Bersifat opsional. |
+| [[^field|Model for all]] | [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Model untuk Row yang tidak memiliki [[^field|3D file]]. Bersifat opsional. |
 
 ### Interaksi pada Widget Space
 
@@ -65,6 +65,7 @@ Langkah menghapus Widget Space sama dengan menghapus widget lain. Lihat [[Docs/M
 
 - Widget menampilkan 200 Row pertama. Klik [[^button/empty|Show more]] di bawah widget untuk memuat 200 Row berikutnya. Gunakan [[Docs/Query/Filter/Operator|Filter]], [[Docs/Query/Order dan Limit|Order dan Limit]] untuk memilih Row yang tampil.
 - Row dapat diubah lewat [[Docs/Modul Data/Table/Row Form|Row Form]] bila [[^field|On click]] berisi [[^field|Open the Row Form]].
+- [[Docs/Modul Developer/Model/Apa itu Model|Model]] tampil tanpa Behavior-nya. Untuk benda yang menyala atau berputar mengikuti perangkat, gunakan komponen [[Docs/Modul Interface/Space/Apa itu Space|Space]].
 - Objek tanpa model, atau yang modelnya gagal dimuat, digambar sebagai kotak.
 - Bila [[^field|Size]] diisi, model menyesuaikan ukuran tersebut tanpa mengubah bentuknya.
 - Row tanpa posisi tidak tampil. Jumlahnya tertulis di bawah widget.

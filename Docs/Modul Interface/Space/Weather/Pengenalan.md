@@ -8,6 +8,9 @@
 ---
 # Space Weather
 
+>**warning** Weather belum dapat ditambahkan
+> Pilihan [[^field|Weather]] pada menu [[^field|Add]] belum berfungsi pada v0.17. Halaman ini menjelaskan rancangannya.
+
 Weather adalah data yang tampil sebagai *world effect*, yaitu efek yang berlaku pada seluruh ruang 3D dan bukan pada satu benda tertentu.
 
 ## Atribut
@@ -52,7 +55,7 @@ Setiap properti pada [[^field|Type]] memiliki *toggle* pada field nilainya untuk
 
 Berikut adalah aksi yang bisa dilakukan untuk mengelola data Weather :
 
-1. [[Docs/Modul Interface/Space/Environment/Menambahkan]] Data Weather
-2. [[Docs/Modul Interface/Space/Environment/Mengubah]] Atribut atau Konfigurasi Weather
-3. [[Docs/Modul Interface/Space/Environment/Menghapus]] Weather dari Space
+1. [[Docs/Modul Interface/Space/Weather/Menambahkan]] Data Weather
+2. [[Docs/Modul Interface/Space/Weather/Mengubah]] Atribut atau Konfigurasi Weather
+3. [[Docs/Modul Interface/Space/Weather/Menghapus]] Weather dari Space
 

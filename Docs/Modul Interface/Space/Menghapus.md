@@ -13,5 +13,4 @@
 3. Konfirmasi dengan klik [[^button|Delete]]
 
 >**warning** Seluruh isi Space ikut terhapus
-> Seluruh data [[#Mengelola Weather|Weather]], [[#Mengelola Environment|Environment]], dan [[#Mengelola Object|Object]] beserta konfigurasi [[Docs/Tipe Data/Query|Query]] dan [[#Mengatur Model Attribute|Model Attribute]] akan hilang. [[Docs/Tipe Data/Row]] pada data sumber tidak ikut terhapus.
-
+> Seluruh [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] dan [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] beserta pengaturannya akan hilang. [[Docs/Tipe Data/Row]], [[Docs/Modul Developer/Model/Apa itu Model|Model]], dan perangkatnya tidak ikut terhapus.

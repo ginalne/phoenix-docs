@@ -63,6 +63,15 @@ Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Antarmuka#Output|aturan Ou
 
 Block ini hanya mengubah satu [[Docs/Tipe Data/TableData]] per eksekusi.
 
+### Column yang Mengikuti Perangkat
+
+Pada Column yang [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat|mengikuti perangkat]], block ini tidak langsung menulis nilainya.
+
+- **[[^field|Two-way (changes the device)]].** Block meminta perangkat berubah, lalu [[^output|Pass]] langsung meneruskan aliran tanpa menunggu jawaban perangkat. Bila permintaan ditolak, misalnya karena perangkat [[^field|Offline]], [[^output|Value Conflict]] meneruskan [[^value/boolean/true]].
+- **[[^field|Read-only]].** [[^output|Value Conflict]] selalu meneruskan [[^value/boolean/true]], karena hanya perangkat yang dapat mengisinya.
+
+Untuk mengetahui bahwa perangkat benar-benar berubah, gunakan [[Docs/Modul Logic/Flow/Flow Block/Event/Thing Event|Thing Event]].
+
 ## Contoh Penggunaan
 
 Mengisi status pada Row pesanan yang baru ditambahkan.

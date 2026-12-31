@@ -16,29 +16,29 @@
 
 Space adalah komponen yang menaungi dan mengorganisasi data dalam bentuk 3D (tiga dimensi).
 
-Dengan Space, Anda dapat memvisualisasikan data beserta hubungan antar data dalam ruang tiga dimensi dan menjelajahinya dari berbagai sudut pandang, sehingga pola dan keterkaitan yang sulit terlihat pada tampilan tabel menjadi lebih mudah dipahami. Isi Space dibangun dari tiga jenis data, yaitu [[#Mengelola Weather|Weather]] untuk suasana ruang, [[#Mengelola Environment|Environment]] untuk benda statis, dan [[#Mengelola Object|Object]] untuk data riil yang tampil sebagai objek 3D.
+Dengan Space, Anda dapat menampilkan data dan perangkat dalam ruang tiga dimensi dan menjelajahinya dari berbagai sudut pandang. Lampu yang menyala, kipas yang berputar, atau mesin yang terlalu panas langsung terlihat di tempatnya. Isi utama Space adalah [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] untuk data dan perangkat yang tampil sebagai benda 3D, serta [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] untuk benda statis seperti bangunan.
 
 ## Mengapa Menggunakan Space?
 
 - **Melihat pola yang tersembunyi di tabel.** Data dan hubungan antar data ditampilkan dalam ruang 3D, sehingga keterkaitan yang sulit terlihat pada [[Docs/Tipe Data/Table]] menjadi lebih mudah dipahami.
 - **Menjelajah dari berbagai sudut pandang.** Anda dapat memutar, menggeser, dan memperbesar tampilan untuk melihat data dari sisi mana pun.
-- **Terhubung langsung dengan data riil.** [[#Mengelola Object|Object]] memakai [[Docs/Tipe Data/Query|Query]] dengan kaidah Table Output, sehingga setiap [[Docs/Tipe Data/Row]] pada data sumber dapat tampil sebagai objek 3D.
-- **Ruang yang dapat dirancang sesuai kebutuhan.** [[#Mengelola Weather|Weather]], [[#Mengelola Environment|Environment]], dan [[#Mengelola Object|Object]] dapat digabungkan dalam satu ruang untuk membentuk suasana, latar, dan data yang dipantau.
-- **Mengubah nilai langsung dari panel.** Nilai pada [[#Panel Properti|Panel Properti]] dapat diubah dan, untuk Object, memengaruhi Row sebenarnya pada data sumber.
+- **Terhubung langsung dengan data riil.** [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] memakai [[Docs/Tipe Data/Query|Query]] dengan kaidah Table Output, sehingga setiap [[Docs/Tipe Data/Row]] pada data sumber dapat tampil sebagai objek 3D.
+- **Mengikuti perangkat secara langsung.** Object dapat mengikuti [[Docs/Tipe Data/Thing|perangkat]], misalnya lampu dan sensor, dan tampilannya diperbarui sendiri.
+- **Ruang yang dapat dirancang sesuai kebutuhan.** [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] dan [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] dapat digabungkan dalam satu ruang untuk membentuk latar dan data yang dipantau.
+- **Mengubah nilai langsung dari panel.** Lewat [[Docs/Modul Interface/Space/Antarmuka#Panel Properti|Panel Properti]], Anda dapat menyalakan lampu, menggeser benda, atau memperbarui [[Docs/Tipe Data/Row]].
 
 ## Konsep Utama
 
 | Istilah | Penjelasan |
 | --- | --- |
-| [[#Antarmuka Space|Outliner]] | Panel di sisi kiri halaman kerja yang mengelompokkan data Space menjadi Weather, Environment, dan Object beserta jumlah datanya. |
-| [[#Mengelola Weather|Weather]] | Data yang tampil sebagai *world effect*, yaitu efek yang berlaku pada seluruh ruang 3D. |
-| [[#Mengelola Environment|Environment]] | Data berupa benda statis tanpa logika yang dibuat dari file 3D. |
-| [[#Mengelola Object|Object]] | Data berlogika yang dirender sebagai objek 3D sesuai jumlah Row hasil Query. |
-| [[Docs/Tipe Data/Query]] | Pengambil data untuk Weather (kaidah Single Output) dan Object (kaidah Table Output). |
-| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Komponen di modul Developer yang menyiapkan wujud dan logika Object, termasuk daftar Key. |
-| [[#Mengatur Model Attribute|Model Attribute]] | Tabel yang menentukan nilai setiap Key Model pada Object, secara static atau bind. |
-| [[#Panel Properti]] | Panel di sisi kanan halaman kerja untuk melihat dan mengubah nilai data yang difokuskan. |
-| [[Docs/Modul Developer/Workspace/Data Access|Data Access]] | Pengaturan di Workspace yang menentukan siapa yang dapat menambah, mengubah, dan menghapus data. |
+| [[Docs/Modul Interface/Space/Antarmuka#Outliner|Outliner]] | Daftar di sisi kiri halaman kerja yang mengelompokkan isi Space menjadi Environment dan Object beserta jumlahnya. |
+| [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] | Data yang tampil sebagai benda 3D, satu benda saja atau satu untuk setiap Row. |
+| [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] | Benda statis tanpa logika yang dibuat dari file 3D. |
+| [[Docs/Modul Interface/Space/Weather/Pengenalan|Weather]] | Efek yang berlaku pada seluruh ruang 3D. Belum dapat ditambahkan pada v0.17. |
+| [[Docs/Modul Developer/Model/Apa itu Model|Model]] | Komponen di modul Developer yang menyiapkan wujud Object dan cara benda itu berubah. |
+| [[Docs/Modul Interface/Space/Object/Pengenalan#Pengisi Key|Key]] | Hal yang dapat berubah pada Model, diisi oleh nilai tetap, [[Docs/Tipe Data/Column]], atau perangkat. |
+| [[Docs/Modul Interface/Space/Antarmuka#Panel Properti|Panel Properti]] | Panel di sisi kanan halaman kerja untuk melihat dan mengubah nilai benda yang dipilih. |
+| [[Docs/Modul Developer/Workspace/Data Access|Data Access]] | Pengaturan di Workspace yang menentukan siapa yang dapat menambah, mengubah, dan menghapus isi Space. |
 
 ## Cara Kerja
 
@@ -49,9 +49,9 @@ Penjelasan cara kerja Space lihat selengkap nya di [[Docs/Modul Interface/Space/
 Berikut adalah halaman yang menjelaskan cara untuk mengelola Space:
 
 1. [[Docs/Modul Interface/Space/Membuat Baru]] Space dalam halaman kerja.
-2. [[Docs/Modul Interface/Space/Mengubah]] Atribut Space seperti [[^field|Name]], [[^field|Description]], atau [[^field|Table - Column]].
+2. [[Docs/Modul Interface/Space/Mengubah]] Atribut Space seperti [[^field|Name]] dan [[^field|Description]].
 3. [[Docs/Modul Interface/Space/Menghapus]] Space.
-4. [[#Mengelola Data]] Space seperti menambahkan, mengubah atau memperbarui Data.
+4. Mengelola isi Space seperti menambahkan, mengubah, atau menghapus Object dan Environment.
 
 ## Antarmuka
 
@@ -59,11 +59,11 @@ Penjelasan antarmuka lihat selengkapnya di [[Docs/Modul Interface/Space/Antarmuk
 
 ## Mengelola Data
 
-Space dapat didesain dan disesuaikan sesuai kebutuhan agar membuat tampilan 3D menjadi lebih interaktif, penyusun utama dalam Space adalah:
+Isi Space dapat disesuaikan dengan kebutuhan Anda:
 
-1. [[Docs/Modul Interface/Space/Weather/Pengenalan|Weather]]
+1. [[Docs/Modul Interface/Space/Object/Pengenalan|Object]], termasuk [[Docs/Modul Interface/Space/Object/Menghubungkan ke Perangkat|cara menghubungkannya ke perangkat]]
 2. [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]]
-3. [[Docs/Modul Interface/Space/Object/Pengenalan|Object]]
+3. [[Docs/Modul Interface/Space/Weather/Pengenalan|Weather]]
 
 ## Hak Akses
 
@@ -71,29 +71,30 @@ Penjelasan tentang pengelolaan Hak Akses dalam komponen Space lihat selengkapnya
 
 ## Praktik Terbaik
 
-- **Pisahkan benda tetap dan data yang berubah.** Gunakan [[#Mengelola Environment|Environment]] untuk benda statis seperti bangunan, dan [[#Mengelola Object|Object]] untuk data riil yang perlu dipantau.
-- **Beri [[^field|Priority]] yang berurutan pada Weather.** Dengan begitu Anda mudah menentukan Weather mana yang berlaku untuk setiap [[^field|Type]], dan mudah menyiapkan cadangan bila [[^field|Status]] diubah menjadi [[^value/boolean/false]].
-- **Pilih [[^value/radio|bind]] untuk nilai yang berbeda tiap data** dan [[^value/radio|static]] untuk nilai yang sama bagi semua objek 3D pada [[#Mengatur Model Attribute|Model Attribute]].
-- **Siapkan [[Docs/Modul Developer/Model/Apa itu Model|Model]] terlebih dahulu** sebelum membuat Object, karena daftar [[^field|Key]] mengikuti Model yang dipilih.
-- **Batasi [[Docs/Modul Developer/Workspace/Data Access|Data Access]]** bagi pengguna yang hanya perlu melihat, agar perubahan di [[#Panel Properti]] tidak mengubah Row sumber secara tidak sengaja.
-* **Mulai dari yang sederhana** dengan satu [[#Mengelola Environment|Environment]] sebagai latar dan satu [[#Mengelola Object|Object]] dengan [[Docs/Tipe Data/Query|Query]] kecil, lalu tambahkan [[#Mengelola Weather|Weather]] setelah ruang terasa pas.
+- **Pisahkan benda tetap dan data yang berubah.** Gunakan [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] untuk benda statis seperti bangunan, dan [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] untuk data dan perangkat yang perlu dipantau.
+- **Siapkan [[Docs/Modul Developer/Model/Apa itu Model|Model]] terlebih dahulu** sebelum membuat Object, karena daftar Key mengikuti Model yang dipilih.
+- **Simpan letak benda di Table** dalam Column bertipe [[Docs/Tipe Data/Complex]], agar setiap benda dapat digeser dan letaknya tersimpan.
+- **Periksa usulan Phoenix** saat menambahkan Object. Pengisi yang ditandai titik dipilih berdasarkan nama dan jenisnya.
+- **Batasi [[Docs/Modul Developer/Workspace/Data Access|Data Access]]** bagi pengguna yang hanya perlu melihat, agar perangkat dan Row tidak berubah tanpa sengaja.
+- **Mulai dari yang sederhana** dengan satu Object dan beberapa Row, lalu tambahkan Environment setelah ruang terasa pas.
+
 
 ## Batasan dan Catatan
 
-- [[#Mengelola Weather|Weather]] dengan [[^field|Type]] yang sama hanya diambil satu: [[^field|Status]] [[^value/boolean/true]] dengan [[^field|Priority]] terkecil.
-- [[#Mengelola Environment|Environment]] bersifat statis tanpa logika. Untuk logika, gunakan [[#Mengelola Object|Object]] dengan [[Docs/Modul Developer/Model/Apa itu Model|Model]].
-- Perubahan di [[#Panel Properti]] hanya memengaruhi Row pada data sumber untuk Object. Weather memakai Query Single Output (hasil kalkulasi) dan Environment berisi data statis.
-- Atribut [[^value/radio|static]] bernilai sama untuk seluruh objek 3D, sedangkan [[^value/radio|bind]] mengikuti Row masing-masing.
-- Satu pengaturan [[Docs/Modul Developer/Workspace/Data Access|Data Access]] di Workspace mewakili Weather, Environment, dan Object.
-- Alat bantu pemindah belum memiliki pergantian mode. [[#Mengelola Environment|Environment]] hanya dapat diubah lewat [[#Panel Properti]], dan [[^field|Origin]] hanya lewat [[^field/edit|Edit]] pada Outliner.
-- [[^field|Search Space Data...]] mencari berdasarkan Name data pada Outliner.
+- Satu Object menampilkan paling banyak 500 Row. Gunakan [[^field|Only some rows]] untuk memilih Row yang tampil.
+- Paling banyak 8 lampu menerangi sekitarnya pada saat yang sama, yaitu yang paling terang dan paling dekat dengan pandangan. Lampu lain tetap berpendar.
+- Nilai diperbarui setiap 5 detik selama halaman terbuka, dan lebih sering saat menunggu perangkat atau saat ada mesin yang bergerak.
+- [[Docs/Modul Interface/Space/Environment/Pengenalan|Environment]] bersifat statis tanpa logika. Untuk benda yang berubah, gunakan [[Docs/Modul Interface/Space/Object/Pengenalan|Object]] dengan [[Docs/Modul Developer/Model/Apa itu Model|Model]].
+- Perubahan perangkat yang tampil di Space tidak memulai [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]]. Untuk itu, gunakan [[Docs/Modul Developer/Connection/Mengotomasi|Event pada Connection]].
+- Satu pengaturan [[Docs/Modul Developer/Workspace/Data Access|Data Access]] di Workspace mewakili seluruh isi Space.
+- Pilihan [[^field|Weather]] pada menu [[^field|Add]] belum berfungsi pada v0.17.
+
 
 ## TL:DR
 
-- **Definisi:** Space menaungi dan mengorganisasi data dalam bentuk 3D agar pola dan keterkaitan lebih mudah dipahami.
-- **Antarmuka:** halaman kerja berisi view 3D, Outliner di kiri, dan [[#Panel Properti]] di kanan. Putar dengan klik kiri, geser dengan Shift + klik kiri, dan zoom dengan *wheel*.
-- **Membangun:** tambahkan [[#Mengelola Weather|Weather]], [[#Mengelola Environment|Environment]], dan [[#Mengelola Object|Object]] lewat klik kanan pada Outliner.
-- **Mengisi data:** Weather memakai nilai statis atau Query Single Output, Environment memakai file 3D, dan Object memakai Query Table Output dengan [[#Mengatur Model Attribute|Model Attribute]].
-- **Mengubah:** nilai diubah di [[#Panel Properti]], dan hanya perubahan pada Object yang memengaruhi Row sumber sesuai [[#Hak Akses Space|hak akses]].
-- **Hati-hati:** menghapus Space atau data menghilangkan konfigurasinya, dan [[^field|Priority]] serta [[^field|Status]] menentukan Weather yang berlaku.
-
+- **Definisi:** Space menampilkan data dan perangkat sebagai benda 3D yang dapat dijelajahi.
+- **Antarmuka:** view 3D di tengah, [[Docs/Modul Interface/Space/Antarmuka#Outliner|Outliner]] di kiri, dan [[Docs/Modul Interface/Space/Antarmuka#Panel Properti|Panel Properti]] di kanan. Putar dengan klik kiri, geser dengan klik kanan, dan perbesar dengan *wheel*.
+- **Membangun:** klik [[^button/empty|Add object]] atau [[^button/empty|Add environment]] pada Outliner.
+- **Mengisi data:** pilih [[Docs/Modul Developer/Model/Apa itu Model|Model]] dan Table, lalu tentukan Column atau perangkat yang mengisi setiap Key.
+- **Mengendalikan:** klik benda, lalu ubah nilainya pada panel. Lampu baru berubah setelah perangkat mengonfirmasi.
+- **Hati-hati:** nilai yang berasal dari Column mengubah Row, sedangkan nilai yang berasal dari perangkat mengubah perangkat aslinya.

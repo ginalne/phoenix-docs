@@ -1,27 +1,18 @@
 ---
     status: release
     title: "Menambahkan Environment"
-    description: 
+    description: Penjelasan cara menambahkan benda statis dari file 3D ke Space
     pageDecoration: 
       tree: 
-        priority: 0 
+        priority: 2
 ---
 # Menambahkan Environment
 
 1. Buka halaman kerja Space
-2. Klik kanan pada [[#Antarmuka Space|Outliner]] ➜ [[^field/add|Add Environment]]
+2. Klik [[^button/empty|Add environment]] pada [[Docs/Modul Interface/Space/Antarmuka#Outliner|Outliner]]
 3. Isi [[^field|Name]] dan [[^field|Description]]
-4. Upload file 3D pada [[^field|Model]]
-5. Atur [[^field|Position]], [[^field|Scale]], dan [[^field|Rotation]]
+4. Pilih file yang pernah dipakai pada [[^field|Select Model]], atau unggah file `.glb` pada [[^field|Upload New Model]]
+5. Sesuaikan [[^field|Origin]], [[^field|Scale]], dan [[^field|Rotation]] bila perlu. Ketiganya dapat diubah nanti
+6. Klik [[^button|Add]]
 
-## Mengatur Model Attribute
-
-Ketika [[^field|Query]] sudah diisi, tabel [[^field|Model Attribute]] akan tampil dengan kolom [[^field|Key]], [[^field|Static]], dan [[^field|Value]]. Kolom [[^field|Static]] berisi pilihan radio yang menentukan cara nilai atribut diisi:
-
-| Pilihan | Value yang diisi | Hasil pada objek 3D |
-| --- | --- | --- |
-| [[^value/radio|static]] | Nilai bebas sesuai kebutuhan. | Seluruh objek 3D yang dirender memiliki nilai atribut yang sama. |
-| [[^value/radio|bind]] | Kolom yang tersedia pada [[Docs/Tipe Data/Query|Query]]. | Nilai atribut tiap objek 3D mengikuti [[Docs/Tipe Data/Row]] masing-masing. |
-
-Perlu diketahui bahwa Query dapat memanggil banyak data. Jika atribut bernilai [[^value/radio|static]], semua objek 3D yang dirender akan memiliki nilai atribut yang sama, sedangkan atribut [[^value/radio|bind]] dapat berbeda pada setiap objek 3D.
-
+Syarat filenya sama dengan file untuk Model. Lihat [[Docs/Modul Developer/Model/Menyiapkan File 3D#Syarat File|Syarat File]].

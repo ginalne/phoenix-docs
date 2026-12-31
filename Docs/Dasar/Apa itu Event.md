@@ -35,6 +35,7 @@ Event adalah pemicu yang membuat [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] ber
 | [[Docs/Modul Data/Enum/Apa itu Enum|Enum]] | [[Docs/Modul Logic/Flow/Flow Block/Event/Enum Data Event|Enum Data Event]] | [[^field|Create]], [[^field|Update]], dan [[^field|Delete]] |
 | [[Docs/Modul Data/Table/Apa itu Table|Table]] | [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event|Table Row Event]] | [[^field|Create]], [[^field|Update]], dan [[^field|Delete]] |
 | [[Docs/Modul Data/Tree/Apa itu Tree|Tree]] | [[Docs/Modul Logic/Flow/Flow Block/Event/Tree Node Event|Tree Node Event]] | [[^field|Create]], [[^field|Update]], dan [[^field|Delete]] |
+| [[Docs/Modul Developer/Connection/Apa itu Connection|Connection]] | [[Docs/Modul Logic/Flow/Flow Block/Event/Thing Event|Thing Event]] | Nilai perangkat berubah, perangkat menyala atau mati, dan koneksi terputus atau pulih |
 
 Selain itu, Flow dapat dipicu manual oleh [[Docs/Modul Logic/Flow/Flow Block/Event/Pulser|Pulser Event Block]].
 
@@ -63,11 +64,12 @@ Cara menghubungkannya ada di [[Docs/Dasar/Menghubungkan Event|Menghubungkan Even
 - Aksi create, update, atau delete oleh Flow tidak memicu Flow kembali.
 - Import dan Upload tetap memicu [[^field|Create]].
 - Variable tidak memiliki peristiwa [[^field|Create]].
+- Nilai yang diubah oleh perangkat memicu Event pada Connection, bukan pada Table.
 
 ## TL:DR
 
 - Event menjalankan Flow ketika data berubah.
-- Komponen yang punya Event: Variable, Enum, Table, dan Tree.
+- Komponen yang punya Event: Variable, Enum, Table, Tree, dan Connection.
 - Hubungkan lewat tombol [[^button/event|Event]] ke [[Docs/Modul Logic/Flow/Flow Block/Event/Pengenalan|Flow Block Event]].
 - Perubahan oleh Flow tidak memicu Flow lagi.
 

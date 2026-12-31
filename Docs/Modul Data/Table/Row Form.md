@@ -52,6 +52,9 @@ Anda dapat klik [[^button/empty|Cancel]] untuk membatalkan perubahan Row.
 > **note** Hak akses
 > Menambah dan mengubah Row mengikuti [[Docs/Modul Developer/Workspace/Data Access|Data Access]] Table di Workspace.
 
+> **note** Column yang mengikuti perangkat
+> Column yang [[Docs/Modul Data/Table/Menghubungkan Column ke Perangkat|mengikuti perangkat]] hanya dapat dibaca di Row Form. Ubah perangkatnya dari halaman kerja Table.
+
 ## Lihat Juga
 
 - [[Docs/Modul Data/Table/Table Row/Mengubah|Mengubah Table Row]]

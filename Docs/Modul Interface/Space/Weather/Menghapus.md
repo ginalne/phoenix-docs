@@ -8,7 +8,10 @@
 ---
 # Menghapus Weather
 
-1. Klik kanan Weather pada [[#Antarmuka Space|Outliner]]
+>**warning** Weather belum dapat ditambahkan
+> Pilihan [[^field|Weather]] pada menu [[^field|Add]] belum berfungsi pada v0.17. Halaman ini menjelaskan rancangannya.
+
+1. Klik kanan Weather pada [[Docs/Modul Interface/Space/Antarmuka#Outliner|Outliner]]
 2. Klik [[^button/delete|Delete]]
 
 >**warning** Efek Weather hilang dari ruang
