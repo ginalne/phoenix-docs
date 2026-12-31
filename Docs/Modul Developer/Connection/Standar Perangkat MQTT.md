@@ -174,8 +174,7 @@ Anda dapat memakai broker sendiri, misalnya Mosquitto, atau layanan broker di in
 
 ### Phoenix Hub
 
->**note** Segera hadir
-> Phoenix Hub adalah broker siap pakai dari Phoenix, sehingga Anda tidak perlu memasang broker sendiri. Layanan ini belum dibuka, dan rincian di bawah masih dapat berubah.
+Phoenix Hub adalah broker siap pakai dari Phoenix, sehingga Anda tidak perlu memasang broker sendiri.
 
 Format `info`, `state`, dan `online` di Phoenix Hub sama persis dengan halaman ini. Setiap perangkat memiliki akun sendiri dan hanya dapat mengirim ke topic miliknya.
 
@@ -361,7 +360,6 @@ Bila ada pesan yang ditolak, alasannya tampil saat Anda membuka Thing dan pada h
 >Belum. Saat ini Phoenix hanya membaca data dari perangkat.
 
 <!--
-  * [TODO] Hapus catatan "Segera hadir" di [[#Phoenix Hub]] setelah layanannya dibuka, dan cocokkan lagi langkahnya dengan aplikasi.
   * [TODO] Tautkan kata Connection ke halaman komponennya setelah halaman itu ditulis (usulan: Docs/Modul Developer/Connection/Apa itu Connection).
 -->
 
