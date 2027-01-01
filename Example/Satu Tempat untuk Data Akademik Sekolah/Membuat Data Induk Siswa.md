@@ -48,7 +48,7 @@ Enum menyimpan daftar pilihan yang dipakai berulang. Dengan Enum Kelas, kelas si
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Membuat Data Induk Siswa/enum-kelas-terisi.png|Halaman kerja Enum Kelas berisi X-1 dan X-2 beserta wali kelas pada Value]]
 
 >**success** Dua kelas tersimpan
->Enum Kelas berisi dua baris, X-1 dan X-2. Setelah Anda klik [[^button|Refresh]], keterangan di bawah tabel menjadi "Show 50 of 2 items".
+>Enum Kelas berisi dua baris, X-1 dan X-2. Setelah Anda klik [[^button|Refresh]], keterangan di bawah tabel menjadi "Show 2 of 2 items".
 
 ## Membuat Enum Mata Pelajaran
 
@@ -83,7 +83,7 @@ Table Siswa adalah data induk siswa. Column [[^field/column|Nama Lengkap]] dijad
 | `Nama Lengkap` | [[^field|Short Text]] | N/A | `Nama sesuai dokumen resmi` | ✓ |
 | `Kelas` | [[^field|EnumData]] | Enum [[^field/enum|Kelas]] | `Kelas saat ini` | |
 
-4. Untuk Column Kelas, klik sel [[^field|Format]], gulir daftar ke kelompok paling bawah, lalu pilih [[^field|EnumData]]. Sel [[^field|Header]] berubah dari N/A menjadi Empty.
+4. Untuk Column Kelas, klik sel [[^field|Format]], ketik `EnumData`, lalu pilih [[^field|EnumData]]. Sel [[^field|Header]] berubah dari N/A menjadi Empty.
 5. Klik sel [[^field|Header]] pada Column Kelas. Daftar menampilkan semua Enum di Pro beserta lokasi foldernya. Pilih [[^field/enum|Kelas]] yang berlokasi `Data Induk/ Satu Tempat untuk Data Akademik Sekolah/`.
 6. Klik ikon bintang pada kolom [[^field|Alias]] baris [[^field/column|Nama Lengkap]] sampai bintangnya berwarna kuning.
 7. Klik [[^button|Create]].
@@ -119,7 +119,8 @@ Masukkan sepuluh siswa contoh, lima siswa per kelas.
 | `2026009` | `Intan Safitri` | [[^value/enumdata|X-2]] |
 | `2026010` | `Joko Santoso` | [[^value/enumdata|X-2]] |
 
-6. Klik [[^button|Refresh]] setelah semua baris tersimpan. Kolom ID baru terisi setelah Refresh.
+>**note** Baris tersimpan otomatis
+>Baris juga tersimpan sendiri beberapa saat setelah Anda berpindah ke baris lain. Tombol [[^button/save|Save]] yang berwarna abu-abu dan kolom ID yang terisi menandakan baris sudah tersimpan. Angka di samping Table pada Area Manajemen Folder ikut bertambah.
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Membuat Data Induk Siswa/table-siswa-terisi.png|Table Siswa berisi sepuluh siswa dari kelas X-1 dan X-2 dengan ID 1 sampai 10]]
 

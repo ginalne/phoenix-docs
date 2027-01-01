@@ -21,14 +21,10 @@ Kanban memakai Column berformat EnumData sebagai kolom papan. Dengan Column [[^f
 
 1. Klik kanan folder [[^field/folder|Akademik]] ➜ [[^field/add|Add]] ➜ [[^field|Interface]] ➜ [[^field/kanban|Kanban]].
 2. Isi [[^field|Name]] dengan `Papan Remedial` dan [[^field|Description]] dengan `Tindak lanjut nilai di bawah batas tuntas`.
-3. Pada [[^field|Table - Column]], pilih Table [[^field/table|Nilai]] dengan Column [[^field/column|Tindak Lanjut]].
+3. Pada [[^field|Table - Column]], ketik `tindak`, lalu pilih Column [[^field/column|Tindak Lanjut]] dari Table [[^field/table|Nilai]].
 4. Klik [[^button|Create]].
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Memantau Nilai dan Remedial/add-kanban-papan-remedial.png|Dialog Create Kanban dengan Table - Column Nilai - Tindak Lanjut]]
-
-<!--
-  * [TODO] Ganti placeholder dengan screenshot dialog Create Kanban yang sudah terisi. Anotasi: (1) Name, (2) Table - Column.
--->
 
 >**success** Papan Remedial tampil
 >Halaman kerja Kanban [[^field/kanban|Papan Remedial]] menampilkan kolom Perlu Remedial berisi empat kartu. Kolom Remedial Dijadwalkan dan Selesai masih kosong.
@@ -45,10 +41,6 @@ Tanpa pengaturan, kartu hanya menampilkan Alias Table Nilai (nama penilaian). At
 6. Klik [[^button|Update]].
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Memantau Nilai dan Remedial/setup-kanban-template.png|Modal Setup Kanban Template dengan Header Siswa, Body Mata Pelajaran dan Nilai, serta Footer Penilaian]]
-
-<!--
-  * [TODO] Ganti placeholder dengan screenshot modal Setup Kanban Template yang sudah terisi.
--->
 
 >**success** Kartu lebih informatif
 >Setiap kartu menampilkan nama siswa di bagian atas, mata pelajaran dan nilai di bagian tengah, serta nama penilaian di bagian bawah.
@@ -67,10 +59,6 @@ Anda juga dapat menyeret kartu (*drag and drop*) ke kolom tujuan.
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Memantau Nilai dan Remedial/kanban-papan-remedial.png|Kanban Papan Remedial dengan tiga kartu Perlu Remedial dan satu kartu Remedial Dijadwalkan]]
 
-<!--
-  * [TODO] Ganti placeholder dengan screenshot halaman kerja Kanban setelah satu kartu dipindahkan.
--->
-
 ## Membuat Table View Rekap Akademik
 
 Table View menampilkan beberapa Data dari Table berbeda dalam satu halaman. Rekap Akademik berisi dua Data: nilai dan kehadiran.
@@ -87,17 +75,13 @@ Table View menampilkan beberapa Data dari Table berbeda dalam satu halaman. Reka
 Setiap Data pada Table View memiliki satu [[Docs/Tipe Data/Query|Query]] berkaidah [[Docs/Query/Output/Table|Table Output]]. Selengkapnya lihat [[Docs/Modul Interface/Table View/Table View Data/Menambahkan Data]].
 
 1. Klik [[^button/add|Add Data]] di bagian bawah halaman. Data baru bernama `New Data (1)` tampil dengan Query kosong.
-2. Klik kanan judul Data ➜ [[^field|Rename]], isi `Nilai Siswa`, lalu klik [[^button/ok|Ok]].
+2. Klik kanan judul Data ➜ [[^field|Rename Data]], isi `Nilai Siswa`, lalu klik [[^button/ok|Ok]].
 3. Klik tombol [[^button/nolabel/q]] pada judul Data untuk membuka konfigurasi Query.
-4. Pilih Table [[^field/table|Nilai]] dan tampilkan Column [[^field/column|Siswa]], [[^field/column|Mata Pelajaran]], [[^field/column|Penilaian]], [[^field/column|Nilai]], dan [[^field/column|Tindak Lanjut]].
+4. Ubah jenis sumber menjadi [[^field|Table]], lalu pilih Table [[^field/table|Nilai]]. Semua Column langsung ditampilkan. Gunakan [[^field/add|Show]] bila hanya ingin menampilkan Column tertentu, atau [[^field/add|Hide]] untuk menyembunyikannya.
 5. Klik di luar popup untuk menutupnya. Query tersimpan otomatis.
-6. Ulangi langkah 1 sampai 5 untuk Data `Kehadiran Siswa` dengan Table [[^field/table|Kehadiran]] (Column Siswa, Tanggal, Status, Keterangan).
+6. Ulangi langkah 1 sampai 5 untuk Data `Kehadiran Siswa` dengan Table [[^field/table|Kehadiran]].
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Memantau Nilai dan Remedial/tableview-rekap-akademik.png|Table View Rekap Akademik dengan Data Nilai Siswa dan Kehadiran Siswa]]
-
-<!--
-  * [TODO] Ganti placeholder dengan screenshot halaman kerja Table View dengan dua Data. Anotasi: (1) judul Data dan jumlah baris, (2) tombol Q, (3) kolom Search TableView Data...
--->
 
 >**success** Rekap dalam satu halaman
 >Rekap Akademik menampilkan Data Nilai Siswa (10) dan Kehadiran Siswa (10). Ketik `Dimas` di kolom [[^field|Search TableView Data...]] untuk melihat nilai dan kehadiran Dimas sekaligus.

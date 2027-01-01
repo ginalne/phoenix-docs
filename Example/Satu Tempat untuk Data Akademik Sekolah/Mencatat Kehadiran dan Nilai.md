@@ -69,7 +69,7 @@ Setiap baris Table Kehadiran mencatat satu siswa pada satu tanggal.
 | `Status` | [[^field|EnumData]] | Enum [[^field/enum|Status Kehadiran]] | `Status presensi` | |
 | `Keterangan` | [[^field|Short Text]] | N/A | `Alasan bila tidak hadir` | |
 
-4. Format [[^field|Row]], [[^field|Date]], dan [[^field|EnumData]] berada di kelompok paling bawah daftar Format, jadi gulir daftar sampai ke bawah. Setelah Format Row atau EnumData dipilih, sel [[^field|Header]] berubah dari N/A menjadi Empty.
+4. Ketik nama Format, misalnya `Row`, `Date`, atau `EnumData`, untuk menyaring daftar Format. Setelah Format Row atau EnumData dipilih, sel [[^field|Header]] berubah dari N/A menjadi Empty.
 5. Klik sel [[^field|Header]] Column Siswa, lalu pilih Table [[^field/table|Siswa]] yang berlokasi `Data Induk/ Satu Tempat untuk Data Akademik Sekolah/`.
 6. Klik sel [[^field|Header]] Column Status, lalu pilih Enum [[^field/enum|Status Kehadiran]] yang berlokasi `Akademik/ Satu Tempat untuk Data Akademik Sekolah/`.
 7. Klik ikon bintang pada kolom [[^field|Alias]] baris [[^field/column|Tanggal]] sampai berwarna kuning.
@@ -106,8 +106,6 @@ Catat kehadiran sepuluh siswa pada tanggal 2 November 2026.
 | `8 - Hendra Wijaya` | 2 November 2026 | [[^value/enumdata|Alpa]] | |
 | `9 - Intan Safitri` | 2 November 2026 | [[^value/enumdata|Hadir]] | |
 | `10 - Joko Santoso` | 2 November 2026 | [[^value/enumdata|Hadir]] | |
-
-7. Klik [[^button|Refresh]] setelah semua baris tersimpan agar kolom ID terisi.
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Mencatat Kehadiran dan Nilai/table-kehadiran-terisi.png|Table Kehadiran berisi presensi sepuluh siswa pada 2 November 2026]]
 

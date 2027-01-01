@@ -25,6 +25,7 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 
 ## Enum dan Table
 ### Pencarian di kolom Format
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Daftar Format panjang dan kolom pencarian Format tidak memfilter. Format Row, Date, dan EnumData ada di kelompok paling bawah.
 - **Dampak:** Pengguna non-teknis harus menggulir panjang untuk format yang paling sering dipakai pada data relasional.
 - **Usulan:** Aktifkan filter ketik, atau tampilkan kelompok yang sering dipakai (Row, EnumData, Date) di atas.
@@ -37,6 +38,7 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 - **Prioritas:** Sedang
 
 ### ID baru tampil setelah Refresh
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Setelah Save, kolom ID baris baru kosong sampai Refresh.
 - **Dampak:** Pengguna ragu apakah baris benar tersimpan dan tidak dapat langsung merujuk ID.
 - **Usulan:** Isi ID dari respons server segera setelah Save.
@@ -50,6 +52,7 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 
 ## Akun dan peran
 ### Akun peran untuk pengujian
+- **Status 2027-01-01:** keempat peran sudah diuji dengan akun terpisah di Phoenix lokal. Usulan fitur "lihat sebagai" tetap berlaku.
 - **Temuan:** Pengujian hanya memakai satu akun (Group Administrator). Akun untuk peran guru, staf tata usaha, kepala sekolah, dan siswa tidak tersedia.
 - **Dampak:** Batasan akses per peran hanya dapat diverifikasi dari pengaturan Group dan Workspace, bukan dari sudut pandang pengguna.
 - **Usulan:** Sediakan fitur "lihat sebagai" (impersonate) Group atau akun uji per peran pada Pro testing.
@@ -57,6 +60,7 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 
 ## Flow
 ### Pemilih Column pada Flow Block
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Field Column pada TableData Getter dan Table Column tidak menampilkan pilihan karena aplikasi meminta `/data/column/undefined` (lihat `error.md`). Tidak ada cara lain (Change Type atau salin dari Table) untuk mengisi Column.
 - **Dampak:** Otomasi yang membaca atau mengubah isi Table tidak dapat dibuat sama sekali, padahal ini skenario Flow paling umum.
 - **Usulan:** Perbaiki pemilih agar mencari Column lintas Table dengan menampilkan lokasi `Folder/ Table` di atas nama Column, seperti pemilih Header di dialog Create Table. Pertimbangkan juga mengisi Table otomatis dari Table yang Event-nya terhubung ke Flow.
@@ -69,6 +73,7 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 - **Prioritas:** Rendah
 
 ### Judul dialog Create Flow
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Dialog pembuatan Flow berjudul "Create Table View".
 - **Dampak:** Pengguna ragu apakah memilih menu yang benar.
 - **Usulan:** Ganti judul menjadi "Create Flow".
@@ -88,13 +93,40 @@ title: Saran - Satu Tempat untuk Data Akademik Sekolah
 
 ## Variable
 ### Jalan masuk halaman Variable
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Halaman Variable hanya ditemukan lewat kartu New Variable di halaman Welcome. Item Variables tidak terlihat di Area Manajemen Folder, dan pencarian folder tidak memfilter.
 - **Dampak:** Pengguna yang membaca dokumentasi ("klik Variables di Area Manajemen Folder") tidak menemukan Variable.
 - **Usulan:** Tampilkan Variable sebagai item tetap di Area Manajemen Folder, atau samakan dokumentasi dengan jalan masuk yang ada.
 - **Prioritas:** Sedang
 
 ### Penyimpanan baris Variable
+- **Status 2027-01-01:** sudah diterapkan.
 - **Temuan:** Baris Variable tersimpan otomatis saat Type dipilih, disertai pesan "Error : Failed to save data", dan tampilan Type/Value kembali kosong.
 - **Dampak:** Pengguna mengira data gagal tersimpan lalu mengisi ulang, atau sebaliknya mengira semua kolom tersimpan.
 - **Usulan:** Simpan hanya saat Save diklik (seperti Enum dan Table), atau simpan otomatis tanpa pesan error dan tanpa mengosongkan tampilan.
 - **Prioritas:** Sedang
+
+### Block tanpa koneksi tidak berjalan
+- **Temuan:** Variable Value tidak pernah berjalan bila tidak ada block lain yang terhubung ke Trigger atau inputnya, dan Flow tetap berstatus Succeed.
+- **Dampak:** Pengguna melihat Flow berhasil tetapi nilai tidak ditandai, tanpa petunjuk penyebabnya.
+- **Usulan:** Jalankan block pembaca data (misalnya Variable Value) secara otomatis, atau tandai block yang tidak berjalan pada Blueprint dan Activity.
+- **Prioritas:** Tinggi
+
+## Akses
+### Komponen baru terbuka untuk semua Workspace
+- **Temuan:** Komponen yang dibuat setelah hak akses diatur diizinkan penuh di setiap Workspace yang menjangkau foldernya.
+- **Dampak:** Data baru dapat terlihat oleh siswa tanpa disadari administrator.
+- **Usulan:** Warisi hak dari folder induk, atau tanyakan hak akses saat komponen dibuat.
+- **Prioritas:** Tinggi
+
+### Tombol mengikuti hak akses
+- **Temuan:** Tombol Edit, Publish, Delete, dan Add Data tetap tampil bagi peran yang tidak berhak.
+- **Dampak:** Pengguna mencoba aksi yang pasti ditolak.
+- **Usulan:** Sembunyikan atau nonaktifkan tombol sesuai Component Access, Data Access, dan Function Access.
+- **Prioritas:** Sedang
+
+### Pemberitahuan di aplikasi
+- **Temuan:** Pesan berhasil dan gagal dari server dikumpulkan, tetapi tidak ditampilkan di mana pun.
+- **Dampak:** Sebagian kegagalan tidak diketahui pengguna.
+- **Usulan:** Tampilkan pesan singkat (toast) untuk setiap kegagalan.
+- **Prioritas:** Tinggi
