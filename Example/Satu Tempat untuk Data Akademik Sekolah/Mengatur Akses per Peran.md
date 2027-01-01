@@ -28,7 +28,7 @@ flowchart LR
 
 ## Membuat Workspace per Peran
 
-Workspace ditempatkan langsung di folder utama.
+Workspace ditempatkan langsung di folder utama. Workspace yang dibuat di dalam sebuah folder hanya menjangkau isi folder itu, jadi komponen lain di Pro tidak ikut terlihat.
 
 1. Klik kanan folder [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] ➜ [[^field/add|Add]] ➜ [[^field|Developer]] ➜ [[^field/workspace|Workspace]].
 2. Isi [[^field|Name]] dan [[^field|Description]] sesuai tabel berikut.
@@ -45,81 +45,9 @@ Workspace ditempatkan langsung di folder utama.
 >**success** Empat Workspace tersedia
 >Folder utama memuat Workspace [[^field/workspace|Ruang Tata Usaha]], [[^field/workspace|Ruang Guru]], [[^field/workspace|Ruang Kepala Sekolah]], dan [[^field/workspace|Ruang Siswa]].
 
-## Mengatur Hak Akses Setiap Workspace
-
-Halaman kerja Workspace menampilkan folder dan komponen di kolom kiri, serta toggle Component Access, Data Access, dan Function Access di kolom kanan. Setiap toggle tersimpan dan berlaku langsung tanpa tombol simpan. Selengkapnya lihat [[Docs/Modul Developer/Workspace/Antarmuka]].
-
-1. Buka Workspace yang akan diatur.
-2. Klik folder untuk membuka isinya.
-3. Atur toggle sesuai tabel Workspace tersebut. **Semua toggle yang tidak disebut pada tabel dimatikan (disallow).**
-
-Keterangan tabel: [[^field|Visible]] = folder atau komponen terlihat; [[^field|Add]], [[^field|Update]], [[^field|Delete]] pada Data Access = menambah, mengubah, menghapus isi data; [[^field|View Publish]] = melihat dan menyalin tautan Publish tanpa mengubah statusnya; tanda `-` = semua toggle pada kelompok itu dimatikan.
-
-### Ruang Tata Usaha
-
-| Folder atau Komponen | Component Access | Data Access | Function Access |
-|-|-|-|-|
-| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Data Induk]] | [[^field|Visible]] | - | - |
-| [[^field/enum|Kelas]], [[^field/enum|Mata Pelajaran]], [[^field/table|Siswa]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]], [[^field|Delete]] | - |
-| [[^field/folder|Akademik]] | - | - | - |
-| [[^field/folder|Informasi Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/table|Kalender Akademik]], [[^field/table|Pengumuman]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]], [[^field|Delete]] | - |
-| [[^field/timeline|Kalender Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/canvas|Papan Pengumuman]] | [[^field|Visible]] | - | [[^field|View Publish]] |
-| [[^field/folder|Pengaturan Akses]] dan keempat Workspace | - | - | - |
-
-### Ruang Guru
-
-| Folder atau Komponen | Component Access | Data Access | Function Access |
-|-|-|-|-|
-| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Data Induk]] beserta [[^field/enum|Kelas]], [[^field/enum|Mata Pelajaran]], [[^field/table|Siswa]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Akademik]] | [[^field|Visible]] | - | - |
-| [[^field/enum|Status Kehadiran]], [[^field/enum|Tindak Lanjut]] | [[^field|Visible]] | - | - |
-| [[^field/table|Kehadiran]], [[^field/table|Nilai]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]] | - |
-| [[^field/flow|Deteksi Remedial]] | - | - | - |
-| [[^field/kanban|Papan Remedial]], [[^field/tableview|Rekap Akademik]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Informasi Sekolah]] beserta seluruh isinya | [[^field|Visible]] | - | - |
-| [[^field/folder|Pengaturan Akses]] dan keempat Workspace | - | - | - |
-
-### Ruang Kepala Sekolah
-
-| Folder atau Komponen | Component Access | Data Access | Function Access |
-|-|-|-|-|
-| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Data Induk]], [[^field/folder|Akademik]], [[^field/folder|Informasi Sekolah]] beserta seluruh isinya | [[^field|Visible]] | - | - |
-| [[^field/folder|Pengaturan Akses]] dan keempat Workspace | - | - | - |
-
-### Ruang Siswa
-
-| Folder atau Komponen | Component Access | Data Access | Function Access |
-|-|-|-|-|
-| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Data Induk]], [[^field/folder|Akademik]] | - | - | - |
-| [[^field/folder|Informasi Sekolah]] | [[^field|Visible]] | - | - |
-| [[^field/table|Kalender Akademik]], [[^field/table|Pengumuman]] | - | - | - |
-| [[^field/timeline|Kalender Sekolah]], [[^field/canvas|Papan Pengumuman]] | [[^field|Visible]] | - | - |
-| [[^field/folder|Pengaturan Akses]] dan keempat Workspace | - | - | - |
-
-![[Example/Satu Tempat untuk Data Akademik Sekolah/Mengatur Akses per Peran/workspace-ruang-guru.png|Halaman kerja Workspace Ruang Guru dengan toggle hak akses]]
-
-<!--
-  * [TODO] Ganti placeholder dengan screenshot halaman kerja Workspace Ruang Guru. Anotasi: (1) kolom Folder/Component, (2) Component Access, (3) Data Access baris Nilai.
--->
-
->**success** Hak akses tersimpan
->Setiap Workspace menampilkan toggle sesuai tabelnya. Perubahan langsung berlaku bagi anggota yang sedang membuka Phoenix.
-
->**note** Visible tidak berjenjang
->Folder yang Visible-nya dimatikan beserta isinya tidak tampil di Area Manajemen Folder, tetapi komponen di dalamnya yang Visible-nya masih aktif tetap dapat dipilih pada isian Query. Karena itu, untuk Ruang Siswa matikan juga Visible pada Table Kalender Akademik dan Pengumuman, bukan hanya pada folder.
-
->**warning** Jangan mengunci diri sendiri
->Jangan mengubah hak akses Workspace [[^field/workspace|Origin]] yang dipakai Group Administrator. Tidak ada pengaman bawaan: mematikan Visible atau Update pada Workspace dan Group yang dipakai administrator dapat membuat pengelolaan akses terkunci.
-
 ## Membuat Group per Peran
 
-Group dibuat di folder [[^field/folder|Pengaturan Akses]] dengan [[^field|Parent]] Group [[^field/group|Administrator]]. Selengkapnya lihat [[Docs/Modul Developer/Group/Membuat Baru]].
+Buat Group sebelum mengatur hak akses, agar Group ikut tertutup bagi peran yang tidak berkepentingan. Group dibuat di folder [[^field/folder|Pengaturan Akses]] dengan [[^field|Parent]] Group [[^field/group|Administrator]]. Selengkapnya lihat [[Docs/Modul Developer/Group/Membuat Baru]].
 
 1. Klik kanan folder [[^field/folder|Pengaturan Akses]] ➜ [[^field/add|Add]] ➜ [[^field|Developer]] ➜ [[^field/group|Group]].
 2. Isi [[^field|Name]] dan [[^field|Description]] sesuai tabel berikut.
@@ -135,21 +63,98 @@ Group dibuat di folder [[^field/folder|Pengaturan Akses]] dengan [[^field|Parent
 | `Siswa` | `Siswa (600 orang)` |
 
 >**success** Empat Group tersedia
->Halaman kerja Group menampilkan Group Tata Usaha, Guru, Kepala Sekolah, dan Siswa di bawah Administrator, masing-masing dengan kolom User bertuliskan [[^field|(User Is Empty)]].
+>Folder Pengaturan Akses memuat empat Group. Halaman kerja Group [[^field/group|Administrator]] menampilkan Group Tata Usaha, Guru, Kepala Sekolah, dan Siswa di bawah Administrator, masing-masing dengan kolom User bertuliskan [[^field|(User Is Empty)]].
+
+>**note** Group Siswa dan Table Siswa
+>Keduanya bernama Siswa, tetapi isinya berbeda. Table Siswa menyimpan data siswa, sedangkan Group Siswa mengelompokkan akun yang boleh masuk ke Phoenix.
+
+## Mengatur Hak Akses Setiap Workspace
+
+Halaman kerja Workspace menampilkan folder dan komponen di kolom kiri, serta toggle Component Access, Data Access, dan Function Access di kolom kanan. Setiap toggle tersimpan dan berlaku langsung tanpa tombol simpan. Selengkapnya lihat [[Docs/Modul Developer/Workspace/Antarmuka]].
+
+1. Buka Workspace yang akan diatur, misalnya [[^field/workspace|Ruang Tata Usaha]].
+2. Klik kanan judul kolom tabel, lalu klik [[^field|Disallow All in Workspace]]. Semua toggle menjadi mati.
+3. Klik folder untuk membuka isinya.
+4. Nyalakan hanya toggle yang disebut pada tabel Workspace tersebut.
+5. Ulangi untuk ketiga Workspace lain.
+
+Klik kanan sebuah folder menyediakan [[^field|Allow All in Folder]] dan [[^field|Disallow All in Folder]] untuk mengubah folder itu beserta isinya sekaligus.
+
+Keterangan tabel: Component Access tertulis [[^field|Comp. Access]] di aplikasi; [[^field|Visible]] = folder atau komponen terlihat; [[^field|Add]], [[^field|Update]], [[^field|Delete]] pada Data Access = menambah, mengubah, menghapus isi data; [[^field|View Publish]] = melihat dan menyalin tautan Publish tanpa mengubah statusnya; tanda `-` = semua toggle pada kelompok itu dimatikan.
+
+### Ruang Tata Usaha
+
+| Folder atau Komponen | Component Access | Data Access | Function Access |
+|-|-|-|-|
+| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Data Induk]] | [[^field|Visible]] | - | - |
+| [[^field/enum|Kelas]], [[^field/enum|Mata Pelajaran]], [[^field/table|Siswa]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]], [[^field|Delete]] | - |
+| [[^field/folder|Akademik]] | - | - | - |
+| [[^field/folder|Informasi Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/table|Kalender Akademik]], [[^field/table|Pengumuman]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]], [[^field|Delete]] | - |
+| [[^field/timeline|Kalender Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/canvas|Papan Pengumuman]] | [[^field|Visible]] | - | [[^field|View Publish]] |
+| [[^field/folder|Pengaturan Akses]] beserta keempat Group, dan keempat Workspace | - | - | - |
+
+### Ruang Guru
+
+| Folder atau Komponen | Component Access | Data Access | Function Access |
+|-|-|-|-|
+| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Data Induk]] beserta [[^field/enum|Kelas]], [[^field/enum|Mata Pelajaran]], [[^field/table|Siswa]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Akademik]] | [[^field|Visible]] | - | - |
+| [[^field/enum|Status Kehadiran]], [[^field/enum|Tindak Lanjut]] | [[^field|Visible]] | - | - |
+| [[^field/table|Kehadiran]], [[^field/table|Nilai]] | [[^field|Visible]] | [[^field|Add]], [[^field|Update]] | - |
+| [[^field/flow|Deteksi Remedial]] | - | - | - |
+| [[^field/kanban|Papan Remedial]], [[^field/tableview|Rekap Akademik]] | [[^field|Visible]] | [[^field|Update]] | - |
+| [[^field/folder|Informasi Sekolah]] beserta seluruh isinya | [[^field|Visible]] | - | - |
+| [[^field/folder|Pengaturan Akses]] beserta keempat Group, dan keempat Workspace | - | - | - |
+
+>**note** Memindahkan kartu memerlukan Update pada Kanban
+>Hak [[^field|Update]] pada Table Nilai saja belum cukup. Guru dapat memindahkan kartu setelah Data Access [[^field|Update]] pada Papan Remedial dinyalakan, dan dapat mengubah baris di Rekap Akademik setelah [[^field|Update]] pada Table View itu dinyalakan.
+
+### Ruang Kepala Sekolah
+
+| Folder atau Komponen | Component Access | Data Access | Function Access |
+|-|-|-|-|
+| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Data Induk]], [[^field/folder|Akademik]], [[^field/folder|Informasi Sekolah]] beserta seluruh isinya | [[^field|Visible]] | - | - |
+| [[^field/folder|Pengaturan Akses]] beserta keempat Group, dan keempat Workspace | - | - | - |
+
+### Ruang Siswa
+
+| Folder atau Komponen | Component Access | Data Access | Function Access |
+|-|-|-|-|
+| [[^field/folder|Satu Tempat untuk Data Akademik Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Data Induk]], [[^field/folder|Akademik]] | - | - | - |
+| [[^field/folder|Informasi Sekolah]] | [[^field|Visible]] | - | - |
+| [[^field/table|Kalender Akademik]], [[^field/table|Pengumuman]] | - | - | - |
+| [[^field/timeline|Kalender Sekolah]], [[^field/canvas|Papan Pengumuman]] | [[^field|Visible]] | - | - |
+| [[^field/folder|Pengaturan Akses]] beserta keempat Group, dan keempat Workspace | - | - | - |
+
+![[Example/Satu Tempat untuk Data Akademik Sekolah/Mengatur Akses per Peran/workspace-ruang-guru.png|Halaman kerja Workspace Ruang Guru dengan toggle hak akses]]
+
+>**success** Hak akses tersimpan
+>Setiap Workspace menampilkan toggle sesuai tabelnya. Perubahan langsung berlaku bagi anggota yang sedang membuka Phoenix.
+
+>**note** Visible tidak berjenjang
+>Folder yang Visible-nya dimatikan beserta isinya tidak tampil di Area Manajemen Folder, tetapi komponen di dalamnya yang Visible-nya masih aktif tetap dapat dipilih pada isian Query. Karena itu, untuk Ruang Siswa matikan juga Visible pada Table Kalender Akademik dan Pengumuman, bukan hanya pada folder.
+
+>**warning** Komponen baru langsung terbuka untuk semua peran
+>Komponen yang dibuat setelah hak akses diatur memiliki semua toggle menyala di setiap Workspace yang menjangkau foldernya. Setiap kali menambah komponen, buka keempat Workspace dan matikan toggle yang tidak diperlukan.
+
+>**warning** Jangan mengunci diri sendiri
+>Jangan mengubah hak akses Workspace [[^field/workspace|Origin]] yang dipakai Group Administrator. Tidak ada pengaman bawaan: mematikan Visible atau Update pada Workspace dan Group yang dipakai administrator dapat membuat pengelolaan akses terkunci.
 
 ## Menghubungkan Workspace ke Group
 
 Group anak tidak mewarisi Workspace dari Group induknya, jadi setiap Group perlu diberi Workspace sendiri. Selengkapnya lihat [[Docs/Modul Developer/Group/Mengelola Workspace]].
 
-1. Buka halaman kerja Group, lalu buka Group Tata Usaha.
+1. Buka halaman kerja Group [[^field/group|Administrator]], lalu klik Group Tata Usaha untuk membuka kolom Workspace dan User.
 2. Pada kolom Workspace, klik [[^field|Search workspace to add...]] lalu pilih [[^field/workspace|Ruang Tata Usaha]].
 3. Ulangi untuk Group lain: Guru dengan Ruang Guru, Kepala Sekolah dengan Ruang Kepala Sekolah, Siswa dengan Ruang Siswa.
 
-![[Example/Satu Tempat untuk Data Akademik Sekolah/Mengatur Akses per Peran/group-per-peran.png|Halaman kerja Group dengan empat Group peran dan Workspace masing-masing]]
-
-<!--
-  * [TODO] Ganti placeholder dengan screenshot halaman kerja Group yang menampilkan empat Group beserta Workspace-nya.
--->
+![[Example/Satu Tempat untuk Data Akademik Sekolah/Mengatur Akses per Peran/group-per-peran.png|Halaman kerja Group dengan Group per peran beserta Workspace dan anggotanya]]
 
 >**success** Group terhubung ke Workspace
 >Setiap Group menampilkan satu Workspace pada kolom Workspace.
@@ -158,7 +163,7 @@ Group anak tidak mewarisi Workspace dari Group induknya, jadi setiap Group perlu
 
 Setiap pengguna hanya dapat berada di satu Group. Pengguna baru yang bergabung ke Pro otomatis masuk Group Administrator, sehingga perlu dipindahkan ke Group perannya. Selengkapnya lihat [[Docs/Modul Developer/Group/Mengelola User]].
 
-1. Buka halaman kerja Group.
+1. Buka halaman kerja Group [[^field/group|Administrator]], lalu buka Group tujuan.
 2. Seret (*drag and drop*) pengguna dari Group Administrator ke Group perannya.
 
 >**success** Anggota berada di Group perannya
@@ -169,10 +174,20 @@ Setiap pengguna hanya dapat berada di satu Group. Pengguna baru yang bergabung k
 
 ## Memeriksa Akses
 
-Bila tersedia akun untuk setiap peran, masuk dengan akun tersebut dan pastikan Area Manajemen Folder hanya menampilkan komponen sesuai tabel di atas. Bila akun belum tersedia, periksa ulang toggle pada setiap Workspace dan daftar Workspace pada setiap Group.
+Masuk dengan satu akun dari setiap peran, lalu cocokkan isi Area Manajemen Folder dengan tabel berikut. Bila akun belum tersedia, periksa ulang toggle pada setiap Workspace dan daftar Workspace pada setiap Group.
+
+| Peran | Yang terlihat di dalam folder utama | Yang dapat dilakukan |
+|-|-|-|
+| Staf tata usaha | Data Induk dan Informasi Sekolah | Mengelola siswa, kelas, mata pelajaran, kalender, dan pengumuman |
+| Guru | Data Induk, Akademik tanpa Flow, dan Informasi Sekolah | Mencatat nilai dan kehadiran, serta memindahkan kartu Papan Remedial |
+| Kepala sekolah | Data Induk, Akademik, dan Informasi Sekolah | Melihat semua data tanpa mengubahnya |
+| Siswa | Informasi Sekolah berisi Kalender Sekolah dan Papan Pengumuman | Melihat jadwal dan pengumuman |
+
+>**note** Tombol yang tetap tampil
+>Beberapa tombol, misalnya [[^button/delete|Delete]], tetap tampil walaupun haknya dimatikan. Saat tombol itu dipakai, Phoenix menolak perubahannya dengan pesan `Your Workspace does not allow this. Ask your Administrator for access.` dan data tidak berubah.
 
 >**success** Akses per peran siap
->Staf tata usaha mengelola data induk dan informasi, guru mencatat nilai dan kehadiran, kepala sekolah memantau, dan siswa hanya melihat kalender serta pengumuman.
+>Staf tata usaha mengelola data induk dan informasi, guru mencatat nilai dan kehadiran, kepala sekolah memantau, dan siswa hanya melihat kalender serta pengumuman. Penandaan remedial tetap berjalan saat guru mencatat nilai, walaupun guru tidak melihat Flow-nya.
 
 > **checkpoint**
 > [  ] Workspace Ruang Tata Usaha, Ruang Guru, Ruang Kepala Sekolah, dan Ruang Siswa tersedia di folder utama.

@@ -10,7 +10,7 @@
       tree:
         priority: 100
     components: variable enum table tableview kanban timeline canvas flow group workspace
-    updated: 2026-12-04
+    updated: 2027-01-01
     tags:
       - Education
       - School

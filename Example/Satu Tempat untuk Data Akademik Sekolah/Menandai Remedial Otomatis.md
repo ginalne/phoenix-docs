@@ -10,10 +10,6 @@ pageDecoration:
 
 Objektif halaman ini: menghubungkan Table [[^field/table|Nilai]] ke satu [[Docs/Modul Logic/Flow/Apa itu Flow|Flow]] yang menandai nilai di bawah batas tuntas. Setiap kali guru mencatat nilai baru, Flow membandingkannya dengan batas tuntas yang disimpan di [[Docs/Modul Data/Variable/Apa itu Variable|Variable]], lalu mengisi Column [[^field/column|Tindak Lanjut]] dengan [[^value/enumdata|Perlu Remedial]]. Wali kelas tidak perlu lagi merekap nilai menjelang rapor untuk mengetahui siapa yang perlu remedial.
 
-<!--
-  * [TODO] Pengujian 2026-12-04 berhenti di substep "Menambahkan Flow Block": field Column pada TableData Getter dan Table Column tidak menampilkan pilihan (error penghenti, lihat Example/Satu Tempat untuk Data Akademik Sekolah/note/error.md). Bagian "Menyimpan Batas Tuntas di Variable", "Membuat Flow Deteksi Remedial", dan "Menghubungkan Event Table Nilai" sudah diuji. Langkah TableData Getter (Column), Variable Value, If, Data Passer 2, TableData Setter, koneksinya, serta "Mencatat Nilai dan Memeriksa Hasil" belum diuji. Ganti placeholder flow-deteksi-remedial.png dan table-nilai-tertandai.png setelah pengujian dilanjutkan.
--->
-
 ## Sebelum Memulai
 
 - Tahap [[Example/Satu Tempat untuk Data Akademik Sekolah/Mencatat Kehadiran dan Nilai]] sudah selesai, dan Table Nilai masih kosong.
@@ -27,6 +23,7 @@ flowchart TB
   E -->|"&nbsp;**[Row]**&nbsp;"| B@{ shape: rounded, label: "**Data Branch 2**" }
   B -->|"&nbsp;**[Row]**&nbsp;<br>Output 1"| G@{ shape: rounded, label: "**TableData Getter**<br>Column Nilai" }
   G -->|"&nbsp;**[Number]**&nbsp;<br>TableData"| IN@{ shape: rounded, label: "**If**<br>Nilai < batas tuntas?" }
+  E -->|"&nbsp;Event&nbsp;"| V
   V@{ shape: rounded, label: "**Variable Value**<br>batas_tuntas" } -->|"&nbsp;**[Number]**&nbsp;<br>Value"| IN
   B -->|"&nbsp;**[Row]**&nbsp;<br>Output 2"| P@{ shape: rounded, label: "**Data Passer 2**" }
   IN -->|"&nbsp;True&nbsp;"| P
@@ -39,7 +36,7 @@ flowchart TB
 | 1 | [[Docs/Modul Logic/Flow/Flow Block/Event/Table Row Event|Table Row Event Block]] | Terpicu saat baris baru ditambahkan ke Table Nilai | Row nilai yang baru |
 | 2 | [[Docs/Modul Logic/Flow/Flow Block/Input dan Output/Branch|Branch Block]] (Data Branch 2) | Membagi Row ke dua block, karena satu output hanya dapat terhubung ke satu input | Row yang sama di dua output |
 | 3 | [[Docs/Modul Logic/Flow/Flow Block/Data Table/TableData Getter|TableData Getter Block]] | Mengambil isi Column Nilai dari Row | Angka nilai |
-| 4 | [[Docs/Modul Logic/Flow/Flow Block/Data Variable/Variable Value|Variable Value Block]] | Mengambil batas tuntas dari Variable | Angka batas tuntas |
+| 4 | [[Docs/Modul Logic/Flow/Flow Block/Data Variable/Variable Value|Variable Value Block]] | Mengambil batas tuntas dari Variable setiap kali Table Row Event terpicu | Angka batas tuntas |
 | 5 | [[Docs/Modul Logic/Flow/Flow Block/Operator/Boolean/If|If Operator Block]] | Membandingkan nilai dengan batas tuntas | Output True hanya keluar bila nilai di bawah batas |
 | 6 | [[Docs/Modul Logic/Flow/Flow Block/Input dan Output/Passer|Passer Block]] (Data Passer 2) | Menahan Row sampai If menghasilkan True | Row diteruskan hanya bila nilai di bawah batas |
 | 7 | [[Docs/Modul Logic/Flow/Flow Block/Data Table/TableData Setter|TableData Setter Block]] | Mengisi Tindak Lanjut pada Row tersebut | Tindak Lanjut menjadi Perlu Remedial |
@@ -51,22 +48,18 @@ Batas tuntas disimpan di Variable agar dapat diubah di satu tempat tanpa menyent
 1. Buka halaman awal Pro, yaitu halaman Welcome yang tampil saat Anda membuka alamat Pro dan berisi kartu New Variable, New Enum, New Table, dan seterusnya.
 2. Klik kartu [[^button/add|New Variable]]. Halaman kerja [[^field/variable|Variable]] terbuka dengan kolom Name, Type, Value, Description, Created At, Updated At, dan Action.
 3. Klik [[^button/add|Add Row]]. Baris baru muncul dengan [[^field|Name...]], [[^field|Select...]] pada Type, dan tulisan merah [[^field|N/A Type]] pada Value.
-4. Isi baris baru sesuai tabel berikut. Pilih [[^field|Number]] pada daftar Type yang tersusun menurut abjad.
+4. Isi baris baru sesuai tabel berikut. Pada Type, ketik `Number` lalu pilih [[^field|Number]].
 
 | Name | Type | Value | Description |
 |-|-|-|-|
 | `batas_tuntas` | [[^field|Number]] | `75` | `Batas nilai tuntas (contoh) untuk semua mata pelajaran` |
 
-5. Klik [[^button/save|Save]], lalu klik [[^button|Refresh]].
-6. Periksa baris `batas_tuntas`. Bila Value atau Description masih kosong setelah Refresh, isi kembali kolom yang kosong, klik [[^button/save|Save]], lalu klik [[^button|Refresh]] lagi.
+5. Klik [[^button/save|Save]]. Baris juga tersimpan sendiri beberapa saat setelah Anda meninggalkannya, selama Name dan Type sudah terisi.
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Menandai Remedial Otomatis/variable-batas-tuntas.png|Halaman kerja Variable dengan baris batas_tuntas bertipe Number bernilai 75]]
 
 >**success** Batas tuntas tersimpan
->Setelah Refresh, baris `batas_tuntas` menampilkan Type Number, Value 75, dan Description yang Anda isi. Tombol [[^button/save|Save]] pada baris itu berwarna abu-abu.
-
->**warning** Baris Variable dapat tersimpan sebelum Anda klik Save
->Saat Type dipilih atau kolom Value ditinggalkan, baris dapat langsung tersimpan sebagian dan muncul pesan "Error : Failed to save data". Tampilan Type dan Value juga dapat kembali ke Select... dan N/A Type. Klik [[^button|Refresh]] untuk melihat isi yang benar-benar tersimpan, lalu lengkapi kolom yang masih kosong.
+>Baris `batas_tuntas` menampilkan Type Number, Value 75, dan Description yang Anda isi. Tombol [[^button/save|Save]] pada baris itu berwarna abu-abu.
 
 >**note** Variable dipakai bersama di satu Pro
 >Halaman Variable memuat semua Variable di Pro, termasuk milik tim lain. Ubah hanya baris `batas_tuntas`. Bila batas berbeda per mata pelajaran, simpan batasnya pada [[^field|Value]] Enum Mata Pelajaran, lalu ambil nilainya di Flow.
@@ -74,7 +67,7 @@ Batas tuntas disimpan di Variable agar dapat diubah di satu tempat tanpa menyent
 ## Membuat Flow Deteksi Remedial
 
 1. Klik kanan folder [[^field/folder|Akademik]], klik [[^field/add|Add]], klik [[^field|Logic]], lalu klik [[^field/flow|Flow]].
-2. Dialog pembuatan terbuka dengan `Akademik` di bagian kiri baris [[^field|Name]]. Isi [[^field|Name...]] dengan `Deteksi Remedial` dan [[^field|Description]] dengan `Menandai nilai di bawah batas tuntas sebagai Perlu Remedial.`
+2. Dialog [[^field|Create Flow]] terbuka dengan `Akademik` di bagian kiri baris [[^field|Name]]. Isi [[^field|Name...]] dengan `Deteksi Remedial` dan [[^field|Description]] dengan `Menandai nilai di bawah batas tuntas sebagai Perlu Remedial.`
 3. Klik [[^button|Create]].
 
 >**success** Flow dibuat
@@ -90,20 +83,23 @@ Hapus kedua block contoh agar Blueprint hanya berisi alur remedial.
 
 Setiap Flow Block ditambahkan dengan klik kanan pada bagian kosong Blueprint, klik [[^field/add|Add]], lalu memilih kategori dan block. Block baru muncul di titik tempat Anda klik kanan, jadi klik kanan di area yang masih kosong. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Menambahkan]].
 
-Tambahkan tujuh block berikut dari kiri ke kanan, lalu atur isiannya.
+Tambahkan tujuh block berikut dalam empat kolom dari kiri ke kanan: block 1 di atas block 2, block 3 di atas block 4, block 5 di atas block 6, lalu block 7 paling kanan. Setelah itu atur isiannya. Lewati kolom isian yang tidak disebut pada tabel, karena isinya datang dari koneksi pada langkah berikutnya.
 
 | No | Jalur menu | Isian pada block |
 |-|-|-|
 | 1 | [[^field|Event]], lalu [[^field|Table Row Event]] | - |
-| 2 | [[^field|I/O]], [[^field|Branch]], lalu [[^field|Data Branch 2]] | Klik kanan tulisan N/A Type pada [[^input|Input]], klik [[^field|Change Type]], lalu pilih [[^field|Row]] |
-| 3 | [[^field|Data]], [[^field|Table]], lalu [[^field|TableData Getter]] | [[^input|Column]]: Column [[^field/column|Nilai]] dari Table Nilai |
+| 2 | [[^field|I/O]], [[^field|Branch]], lalu [[^field|Data Branch 2]] | - |
+| 3 | [[^field|Data]], [[^field|Table]], lalu [[^field|TableData Getter]] | [[^input|Column]]: ketik `nilai nilai`, lalu pilih Column [[^field/column|Nilai]] dari Table Nilai |
 | 4 | [[^field|Data]], [[^field|Variable]], lalu [[^field|Variable Value]] | [[^input|Variable]]: `batas_tuntas` |
 | 5 | [[^field|Operator]], [[^field|Boolean]], lalu [[^field|If]] | [[^input|Operator]] `<` |
-| 6 | [[^field|I/O]], [[^field|Passer]], lalu [[^field|Data Passer 2]] | Ubah tipe [[^input|Data 1]] menjadi Row dan [[^input|Data 2]] menjadi Boolean |
-| 7 | [[^field|Data]], [[^field|Table]], lalu [[^field|TableData Setter]] | [[^input|Column]]: Column [[^field/column|Tindak Lanjut]] dari Table Nilai. Ubah tipe [[^input|Value]] menjadi EnumData, lalu pilih [[^value/enumdata|Perlu Remedial]] |
+| 6 | [[^field|I/O]], [[^field|Passer]], lalu [[^field|Data Passer 2]] | - |
+| 7 | [[^field|Data]], [[^field|Table]], lalu [[^field|TableData Setter]] | [[^input|Column]]: ketik `nilai tindak`, lalu pilih Column [[^field/column|Tindak Lanjut]] dari Table Nilai. Klik kanan tulisan N/A Type pada [[^input|Value]], klik [[^field|Change Type]], pilih [[^field|EnumData]], lalu pilih [[^value/enumdata|Perlu Remedial]] |
+
+>**note** Mencari Column
+>Kolom [[^input|Column]] mencari nama Table dan nama Column sekaligus. Ketik nama Table diikuti nama Column, misalnya `nilai tindak`, lalu periksa lokasi yang tertulis di atas nama Column sebelum memilih.
 
 >**note** Tipe data input
->Input yang masih bertuliskan [[^field|N/A Type]] berwarna merah belum memiliki tipe data dan akan membuat block berstatus [[^flowstate/Fatal Error]]. Klik kanan tulisan N/A Type, klik [[^field|Change Type]], lalu pilih tipe data dari daftar yang tersusun menurut abjad. Setelah tipe dipilih, tulisan berubah menjadi Empty.
+>Input bertuliskan [[^field|N/A Type]] belum memiliki tipe data. Input yang terhubung ke output block lain mengikuti tipe output itu, jadi tipenya tidak perlu diubah. Hanya input yang Anda isi sendiri, seperti [[^input|Value]] pada TableData Setter, yang perlu [[^field|Change Type]].
 
 ## Menghubungkan Flow Block
 
@@ -115,18 +111,18 @@ Hubungkan output (titik hijau di sisi kanan block) ke input (segitiga di sisi ki
 | Data Branch 2, [[^output|Output 1]] | TableData Getter, [[^input|Row]] |
 | Data Branch 2, [[^output|Output 2]] | Data Passer 2, [[^input|Data 1]] |
 | TableData Getter, [[^output|TableData]] | If, [[^input|A]] |
+| Table Row Event, [[^output|Event]] | Variable Value, segitiga di judul block (Trigger) |
 | Variable Value, [[^output|Value]] | If, [[^input|B]] |
 | If, [[^output|True]] | Data Passer 2, [[^input|Data 2]] |
 | Data Passer 2, [[^output|Pass 1]] | TableData Setter, [[^input|Row]] |
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Menandai Remedial Otomatis/flow-deteksi-remedial.png|Blueprint Flow Deteksi Remedial dengan tujuh Flow Block yang sudah terhubung]]
 
-<!--
-  * [TODO] Ganti placeholder dengan screenshot Blueprint yang memuat tujuh block terhubung setelah pengujian dilanjutkan. Anotasi nomor 1 sampai 7 sesuai tabel Menambahkan Flow Block.
--->
-
 >**success** Alur tersusun
->Tujuh block saling terhubung seperti diagram di awal halaman dan tidak ada input yang masih [[^field|N/A Type]].
+>Delapan garis menghubungkan tujuh block seperti diagram di awal halaman.
+
+>**warning** Jangan lewatkan koneksi ke Trigger Variable Value
+>Block yang tidak menerima koneksi apa pun tidak pernah dijalankan. Tanpa koneksi dari [[^output|Event]] ke Trigger Variable Value, batas tuntas tidak sampai ke If, sehingga Flow selesai tanpa menandai nilai.
 
 >**note** Mengapa memakai Passer?
 >Sebuah block baru diproses setelah semua block yang terhubung ke inputnya selesai, dan output [[^output|True]] hanya keluar bila perbandingan benar. Karena Data 2 pada Passer terhubung ke True, TableData Setter hanya berjalan bila nilai di bawah batas tuntas. Selengkapnya lihat [[Docs/Modul Logic/Flow/Flow Block/Syarat Eksekusi]].
@@ -178,10 +174,6 @@ Sekarang masukkan sepuluh nilai Ulangan Harian 1. Biarkan Column [[^field/column
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Menandai Remedial Otomatis/table-nilai-tertandai.png|Table Nilai dengan empat baris bertanda Perlu Remedial]]
 
-<!--
-  * [TODO] Ganti placeholder dengan screenshot Table Nilai setelah Refresh, menonjolkan Column Tindak Lanjut, setelah pengujian dilanjutkan.
--->
-
 Untuk melihat jalannya Flow, buka Flow [[^field/flow|Deteksi Remedial]] lalu klik deretan angka Activity di sebelah [[^button|Refresh]] untuk membuka [[Docs/Modul Logic/Flow/Flow Activity]]. Setiap nilai yang disimpan menghasilkan satu Activity.
 
 >**note** Perubahan oleh Flow tidak memicu Flow kembali
@@ -192,6 +184,6 @@ Untuk melihat jalannya Flow, buka Flow [[^field/flow|Deteksi Remedial]] lalu kli
 
 > **checkpoint**
 > [  ] Variable batas_tuntas bernilai 75 tersedia.
-> [  ] Flow Deteksi Remedial berisi tujuh Flow Block yang terhubung tanpa N/A Type.
+> [  ] Flow Deteksi Remedial berisi tujuh Flow Block yang terhubung oleh delapan garis.
 > [  ] Event Create Table Nilai terhubung ke Table Row Event milik Flow Deteksi Remedial.
 > [  ] Sepuluh nilai tercatat dan empat di antaranya otomatis bertanda Perlu Remedial.

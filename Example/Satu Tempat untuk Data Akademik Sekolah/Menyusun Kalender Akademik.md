@@ -68,22 +68,18 @@ Timeline membutuhkan Column nama kegiatan dan Column waktu mulai. Column berform
 [[Docs/Modul Interface/Timeline/Timeline Data/Pengenalan|Timeline Data]] membaca Table lewat Query berkaidah Timeline Output: minimal Column Name dan Start, dengan Start dan End berformat waktu. Selengkapnya lihat [[Docs/Modul Interface/Timeline/Timeline Data/Mengatur Query]].
 
 1. Klik [[^button/add|Add Data]].
-2. Klik kanan judul Data baru ➜ [[^field|Rename Data]], isi `Kegiatan Semester Ganjil`, lalu simpan.
+2. Klik kanan judul Data baru ➜ [[^field|Rename Data]], isi `Kegiatan Semester Ganjil`, lalu klik [[^button/ok|Ok]].
 3. Klik tombol [[^button/nolabel/q]] pada judul Data.
-4. Pilih Table [[^field/table|Kalender Akademik]], lalu tampilkan Column [[^field/column|Kegiatan]] sebagai Name, [[^field/column|Mulai]] sebagai Start, dan [[^field/column|Selesai]] sebagai End.
-5. Klik di luar popup untuk menutupnya. Query tersimpan otomatis.
+4. Ubah jenis sumber menjadi [[^field|Table]], lalu pilih Table [[^field/table|Kalender Akademik]].
+5. Klik [[^field/add|Show]] tiga kali dan pilih Column secara berurutan: [[^field/column|Kegiatan]], [[^field/column|Mulai]], lalu [[^field/column|Selesai]]. Urutan ini menentukan Name, Start, dan End.
+6. Klik di luar popup untuk menutupnya. Query tersimpan otomatis.
+7. Klik kanan bagian kosong Timeline ➜ [[^field|Zoom]] ➜ [[^field|Month - Week]] agar satu semester terlihat sekaligus.
+8. Timeline terbuka pada hari ini. Bila kegiatan berada di luar layar, klik panah « atau » di tepi Timeline untuk melompat ke kegiatan tersebut.
 
 ![[Example/Satu Tempat untuk Data Akademik Sekolah/Menyusun Kalender Akademik/timeline-kalender-sekolah.png|Timeline Kalender Sekolah menampilkan enam kegiatan semester ganjil]]
 
-<!--
-  * [TODO] Ganti placeholder dengan screenshot Timeline dengan enam blok kegiatan. Anotasi: (1) judul Data dan jumlah baris, (2) penanda now, (3) blok Penilaian Akhir Semester.
--->
-
 >**success** Kalender tampil di Timeline
 >Data Kegiatan Semester Ganjil menampilkan enam blok kegiatan sesuai tanggalnya. Klik salah satu blok untuk melihat Start, End, Duration, dan Status (Upcoming, On Going, atau Finished).
-
->**note** Mengubah zoom waktu
->Klik kanan bagian kosong Timeline ➜ [[^field|Zoom]] untuk mengganti skala waktu, misalnya [[^field|Month - Week]] agar satu semester terlihat sekaligus.
 
 > **checkpoint**
 > [  ] Table Kalender Akademik memiliki Column Kegiatan (Alias), Mulai, Selesai, dan Peserta.

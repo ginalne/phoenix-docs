@@ -8,11 +8,10 @@ title: Progres - Satu Tempat untuk Data Akademik Sekolah
 - [x] Tahap 1: Skill (done) — `Example/.claude/skills/phoenix-example-skill/SKILL.md`
 - [x] Tahap 2: Menulis tutorial (done) — Ringkasan, 8 tahapan, Panduan Penggunaan, file group
 - [x] Tahap 3: Pemeriksaan awal (done) — semua wikilink Docs ada, frontmatter tanpa indentasi, priority 100/90–20/10. Perbaikan: Administrator ditulis `[[^field/group|Administrator]]`, label hak akses pada tabel Workspace ditulis `[[^field|Visible]]` dst., baris Administrator Struktur Hasil memakai folder, ekspektasi hasil ditambahkan pada "Menempatkan Anggota".
-- [ ] Tahap 4: Pengujian di browser (blocked — error penghenti 2026-12-04 01:00, lihat `note/error.md`)
-- [x] Tahap 5: Review akhir (done setelah error penghenti)
+- [x] Tahap 4: Pengujian di browser (done 2027-01-01, seluruh halaman dari Pro kosong di Phoenix lokal)
+- [x] Tahap 5: Review akhir (done 2027-01-01)
 
 ## Halaman dan substep
-### Ringkasan (todo)
 ### Menyiapkan Struktur Folder (done — diuji 2026-12-04)
 - [x] Membuat Folder Utama (done)
 - [x] Membuat Folder per Area (done)
@@ -31,22 +30,21 @@ title: Progres - Satu Tempat untuk Data Akademik Sekolah
 - [x] Mengisi Kehadiran (done)
 - [x] Membuat Table Nilai (done)
 - Checkpoint: [x] Status Kehadiran 4 baris · [x] Tindak Lanjut 3 baris · [x] Kehadiran 4 Column, 10 baris · [x] Nilai 5 Column, tanpa baris
-### Menandai Remedial Otomatis (blocked — diuji sebagian 2026-12-04)
-- [x] Menyimpan Batas Tuntas di Variable (done)
-- [x] Membuat Flow Deteksi Remedial (done; contoh Pulser dan Error Message bawaan sudah dihapus)
-- [ ] Menambahkan Flow Block (blocked) — sudah ada: Table Row Event, Data Branch 2 (Input Row), TableData Getter (Column kosong). Field Column tidak menampilkan pilihan (`/data/column/undefined` 404). Belum: Variable Value, If, Data Passer 2, TableData Setter
-- [ ] Menghubungkan Flow Block (blocked) — sudah: Row → Data Branch 2 Input, Output 1 → TableData Getter Row
-- [x] Menghubungkan Event Table Nilai (done; Create → "Deteksi Remedial : Table Row Event")
-- [ ] Mencatat Nilai dan Memeriksa Hasil (todo; jangan menambah baris Nilai sebelum Flow lengkap)
-- Checkpoint: [x] Variable batas_tuntas 75 · [ ] Flow tujuh block · [x] Event Create terhubung · [ ] sepuluh nilai, empat Perlu Remedial
-- Rancangan disederhanakan: If (Event) dan Passer 3 dihapus karena dialog Event Table memisahkan Create, Update, Delete (asumsi 7)
-### Memantau Nilai dan Remedial (todo)
-### Menyusun Kalender Akademik (todo)
-### Membagikan Pengumuman lewat Tautan (todo)
-### Mengatur Akses per Peran (todo)
-### Panduan Penggunaan (todo)
+### Menandai Remedial Otomatis (done — diuji 2027-01-01)
+- Checkpoint: [x] tujuh block dan delapan koneksi · [x] sepuluh nilai, empat Perlu Remedial
+### Memantau Nilai dan Remedial (done — diuji 2027-01-01)
+- Checkpoint: [x] Papan Remedial tiga kolom, satu kartu dipindahkan · [x] Rekap Akademik dengan dua Data
+### Menyusun Kalender Akademik (done — diuji 2027-01-01)
+- Checkpoint: [x] enam kegiatan tampil di Timeline
+### Membagikan Pengumuman lewat Tautan (done — diuji 2027-01-01)
+- Checkpoint: [x] Canvas berisi judul dan tiga pengumuman · [x] tautan publik terbuka tanpa masuk akun
+### Mengatur Akses per Peran (done — diuji 2027-01-01)
+- Checkpoint: [x] empat Workspace dan empat Group · [x] isi Area Manajemen Folder sesuai untuk keempat peran
+### Ringkasan dan Panduan Penggunaan (done — disinkronkan 2027-01-01)
 
 ## Komponen di Phoenix
+Komponen sampai Flow juga ada sebagian di Pro uji bersama (pengujian 2026-12-04). Versi lengkap ada di Phoenix lokal.
+
 | Nama | Jenis | Folder | Status |
 |-|-|-|-|
 | Satu Tempat untuk Data Akademik Sekolah | Folder | root | dibuat |
@@ -57,9 +55,14 @@ title: Progres - Satu Tempat untuk Data Akademik Sekolah
 | Status Kehadiran | Enum | Akademik | dibuat, 4 EnumData |
 | Tindak Lanjut | Enum | Akademik | dibuat, 3 EnumData |
 | Kehadiran | Table | Akademik | dibuat, 10 baris (2 November 2026) |
-| Nilai | Table | Akademik | dibuat, 0 baris (diisi di halaman Menandai Remedial Otomatis); Event Create → Deteksi Remedial |
+| Nilai | Table | Akademik | dibuat, 10 baris; Event Create → Deteksi Remedial |
 | batas_tuntas | Variable Data | halaman Variable (dibuka dari kartu New Variable) | dibuat, Number 75 |
-| Deteksi Remedial | Flow | Akademik | dibuat sebagian (flow/28): Table Row Event, Data Branch 2, TableData Getter |
+| Deteksi Remedial | Flow | Akademik | dibuat, tujuh block |
+| Papan Remedial, Rekap Akademik | Kanban, Table View | Akademik | dibuat |
+| Kalender Akademik, Kalender Sekolah | Table, Timeline | Informasi Sekolah | dibuat, enam kegiatan |
+| Pengumuman, Papan Pengumuman | Table, Canvas | Informasi Sekolah | dibuat, tiga pengumuman, Publish Active |
+| Ruang Tata Usaha, Ruang Guru, Ruang Kepala Sekolah, Ruang Siswa | Workspace | Satu Tempat untuk Data Akademik Sekolah | dibuat |
+| Tata Usaha, Guru, Kepala Sekolah, Siswa | Group | Pengaturan Akses | dibuat |
 
 ## Screenshot tersimpan
 - `Menyiapkan Struktur Folder/add-folder-utama.png`: dialog New Folder (root)
@@ -77,13 +80,15 @@ title: Progres - Satu Tempat untuk Data Akademik Sekolah
 - `Menandai Remedial Otomatis/note/column-picker-kosong.png`: bukti error penghenti
 - `Menandai Remedial Otomatis/note/flow-kondisi-terhenti.png`: kondisi Blueprint saat berhenti
 
-- `satu-tempat-untuk-data-akademik-sekolah.png` (root Example): cover sementara, salinan table-kehadiran-terisi.png (asumsi 13)
+- `Menandai Remedial Otomatis/flow-deteksi-remedial.png`, `table-nilai-tertandai.png`
+- `Memantau Nilai dan Remedial/add-kanban-papan-remedial.png`, `setup-kanban-template.png`, `kanban-papan-remedial.png`, `tableview-rekap-akademik.png`
+- `Menyusun Kalender Akademik/timeline-kalender-sekolah.png`
+- `Membagikan Pengumuman lewat Tautan/canvas-papan-pengumuman.png`, `publish-papan-pengumuman.png` (tautan disamarkan)
+- `Mengatur Akses per Peran/workspace-ruang-guru.png`, `group-per-peran.png`
+- `satu-tempat-untuk-data-akademik-sekolah.png` (root Example): sampul, Papan Remedial hasil akhir
 
 ## Akun peran
-Browser bawaan (built-in) belum login; pengujian memakai Claude in Chrome (akun pengguna yang sedang login, Group Administrator, Workspace Origin). Akun peran lain belum diperiksa karena pengujian berhenti sebelum halaman Mengatur Akses per Peran.
+Keempat peran diuji dengan akun terpisah di Phoenix lokal, termasuk percobaan aksi yang harus ditolak.
 
 ## Error terakhir
-2026-12-04 01:00 — Field Column pada Flow Block TableData Getter dan Table Column tidak menampilkan pilihan; permintaan `GET /phoenix/api/v1/data/column/undefined` berstatus 404. Detail dan cara melanjutkan di `note/error.md`.
-
-## Melanjutkan
-Setelah bug Column diperbaiki, ketik "lanjutkan". Mulai dari substep "Menambahkan Flow Block" halaman Menandai Remedial Otomatis: isi Column Nilai pada TableData Getter yang sudah ada, tambahkan Variable Value, If, Data Passer 2, TableData Setter, hubungkan, ambil screenshot flow-deteksi-remedial.png, catat sepuluh nilai, ambil table-nilai-tertandai.png. Lalu uji halaman Memantau Nilai dan Remedial sampai Mengatur Akses per Peran, Panduan Penggunaan, dan buat cover.
+Tidak ada. Error pemilih Column (2026-12-04) sudah teratasi, lihat `note/error.md`.

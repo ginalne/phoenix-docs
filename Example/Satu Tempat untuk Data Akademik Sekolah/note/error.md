@@ -4,7 +4,8 @@ title: Error Penghenti - Satu Tempat untuk Data Akademik Sekolah
 ---
 # Error Penghenti
 
-## Column tidak dapat dipilih pada Flow Block TableData Getter dan Table Column
+## Column tidak dapat dipilih pada Flow Block TableData Getter dan Table Column (teratasi 2027-01-01)
+- **Status:** teratasi. Pemilih Column kini mencari Column di seluruh Table dengan nama Table dan Column, lengkap dengan lokasi folder. Seluruh tutorial sudah dijalankan ulang dari Pro kosong sampai selesai.
 - **Tahapan dan langkah:** [[Example/Satu Tempat untuk Data Akademik Sekolah/Menandai Remedial Otomatis]], substep "Menambahkan Flow Block", langkah mengisi [[^input|Column]] pada TableData Getter.
 - **Waktu:** 2026-12-04 01:00
 - **Yang terjadi:** Saat field [[^input|Column]] pada TableData Getter diklik, daftar pilihan hanya bertuliskan "Empty.". Mengetik `Nilai` juga tidak memunculkan pilihan. Peramban mencatat permintaan `GET /phoenix/api/v1/data/column/undefined` dan `GET /phoenix/api/v1/data/column/undefined?search=Nilai`, keduanya berstatus **404**. Perilaku yang sama terjadi pada block Table Column (Data › Table › Table Column). Hasilnya tetap sama setelah:
